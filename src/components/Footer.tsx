@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { Linkedin, Youtube } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
 
 export default function Footer() {
@@ -163,12 +164,32 @@ export default function Footer() {
       </div>
 
       <div
-        className="ft-bottom px-6 py-5 max-w-6xl mx-auto w-full flex items-center justify-between flex-wrap gap-4 footer-inner"
+        className="ft-bottom px-6 py-5 max-w-6xl mx-auto w-full flex items-center justify-start flex-wrap gap-4 footer-inner"
         style={{ borderTop: "1px solid rgba(11,18,32,0.08)" }}
       >
         <div style={{ fontSize: "12px", color: "#6a7388" }}>
           © 2026 XSEE. All rights reserved.
         </div>
+        <nav aria-label="Social media" className="ft-social-links flex items-center gap-1">
+          <a
+            href="https://www.linkedin.com/company/xsee-cybersecurity/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="XSEE on LinkedIn (opens in a new tab)"
+            className="ft-social-link inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--color-text-secondary)] transition-colors hover:bg-[var(--brand-dim)] hover:text-[var(--color-primary-dark)]"
+          >
+            <Linkedin aria-hidden="true" focusable="false" size={20} />
+          </a>
+          <a
+            href="https://www.youtube.com/@xseecybersecurity"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="XSEE on YouTube (opens in a new tab)"
+            className="ft-social-link inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--color-text-secondary)] transition-colors hover:bg-[var(--brand-dim)] hover:text-[var(--color-primary-dark)]"
+          >
+            <Youtube aria-hidden="true" focusable="false" size={20} />
+          </a>
+        </nav>
       </div>
     </footer>
   );
