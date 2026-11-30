@@ -7,6 +7,7 @@ import HomeNav from "@/components/homepage/HomeNav";
 import HomeHero from "@/components/homepage/landing/HomeHero";
 import GraphShowcase from "@/components/homepage/landing/GraphShowcase";
 import ValueSection from "@/components/homepage/landing/ValueSection";
+import FounderSection from "@/components/homepage/FounderSection";
 import XseeFilm from "@/components/homepage/film/XseeFilm";
 import HomeFaq from "@/components/homepage/landing/HomeFaq";
 import ClosingInvite from "@/components/homepage/landing/ClosingInvite";
@@ -64,6 +65,7 @@ export default function Home() {
         <HomeHero />
         <GraphShowcase />
         <ValueSection />
+        <FounderSection />
         <XseeFilm />
         <HomeFaq />
         <ClosingInvite />
