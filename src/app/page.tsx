@@ -26,7 +26,10 @@ const structuredData = {
       slogan: "Trust Nothing. Prove Everything.",
       description:
         "XSEE is an early-stage cloud security company focused on attack-path validation for AWS.",
-      sameAs: ["https://www.linkedin.com/company/xsee-cybersecurity/"],
+      sameAs: [
+        "https://www.linkedin.com/company/xsee-cybersecurity/",
+        "https://www.youtube.com/@xseecybersecurity",
+      ],
       founder: { "@id": `${SITE_URL}/#founder` },
     },
     {

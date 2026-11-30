@@ -406,6 +406,10 @@
 }
 
 .hp-film-credits footer a:hover { color: var(--film-ink) !important; }
+.hp-film-credits footer a.ft-social-link:hover {
+  color: var(--film-magenta) !important;
+  background-color: rgba(255, 27, 141, 0.12);
+}
 
 .hp-film-credits footer h3,
 .hp-film-credits footer h4,
