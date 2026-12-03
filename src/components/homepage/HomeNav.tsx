@@ -16,8 +16,10 @@ export default function HomeNav() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 20);
-      const probe = 32;
-      const dark = Array.from(document.querySelectorAll("[data-nav-tone='dark']")).some((el) => {
+      const probe = 64;
+      const dark = Array.from(
+        document.querySelectorAll("[data-nav-tone='dark']"),
+      ).some((el) => {
         const rect = el.getBoundingClientRect();
         return rect.top <= probe && rect.bottom >= probe;
       });
@@ -58,8 +60,10 @@ export default function HomeNav() {
         className="v2-polish fixed inset-x-0 z-50 transition-all duration-300"
         style={{
           top: 0,
-          backdropFilter: scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
-          WebkitBackdropFilter: scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
+          backdropFilter:
+            scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
+          WebkitBackdropFilter:
+            scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
           // When the mobile panel is open the bar must be opaque so it reads as one surface with it.
           background: menuOpen
             ? "#FAFBFC"
@@ -68,35 +72,45 @@ export default function HomeNav() {
                 ? "rgba(5, 7, 12, 0.78)"
                 : "rgba(250, 251, 252, 0.9)"
               : "transparent",
-          borderBottom: scrolled && !menuOpen
-            ? dark
-              ? "1px solid rgba(255, 255, 255, 0.06)"
-              : "1px solid rgba(11, 18, 32, 0.08)"
-            : "1px solid transparent",
-          boxShadow: !dark && (scrolled || menuOpen) ? "0 4px 24px rgba(11, 18, 32, 0.06)" : "none",
+          borderBottom:
+            scrolled && !menuOpen
+              ? dark
+                ? "1px solid rgba(255, 255, 255, 0.06)"
+                : "1px solid rgba(11, 18, 32, 0.08)"
+              : "1px solid transparent",
+          boxShadow:
+            !dark && (scrolled || menuOpen)
+              ? "0 4px 24px rgba(11, 18, 32, 0.06)"
+              : "none",
         }}
         data-tone={dark ? "dark" : "light"}
       >
         <div className="mx-auto box-border flex h-[64px] max-w-[1400px] items-center justify-between gap-3 px-6 max-[420px]:px-4 lg:px-10">
-          <Link href="/#top" className="group flex shrink-0 items-center gap-2.5" aria-label="XSEE home">
-            {dark ? (
-              <Image src="/logo-primary-transparent.svg" width={85} height={27} alt="" priority className="h-[27px] w-[85px] shrink-0" />
-            ) : (
-              <>
-                <Image
-                  src="/logo-symbol-only.svg"
-                  width={22}
-                  height={22}
-                  alt=""
-                  className="h-[22px] w-[22px] shrink-0 transition-transform duration-300 group-hover:rotate-3"
-                  style={{ background: "transparent" }}
-                />
-                <span className="text-[15px] font-semibold tracking-tight text-[var(--v2-ink)]">xsee</span>
-              </>
-            )}
+          <Link
+            href="/#top"
+            className="inline-flex shrink-0 items-center gap-2 rounded-md"
+            aria-label="XSEE home"
+          >
+            <Image
+              src="/logo-symbol-only.svg"
+              width={30}
+              height={30}
+              alt=""
+              priority
+              className="h-[30px] w-[30px] shrink-0"
+            />
+            <span
+              className="text-[23px] font-semibold leading-none tracking-[-0.045em]"
+              style={{ color: dark ? "#f7f3fb" : "#2d2539" }}
+            >
+              Xsee
+            </span>
           </Link>
 
-          <nav className="hidden items-center gap-4 md:flex lg:gap-9" aria-label="Primary">
+          <nav
+            className="hidden items-center gap-4 md:flex lg:gap-9"
+            aria-label="Primary"
+          >
             {NAV_LINKS.map(({ href, label }) => (
               <Link
                 key={href}
@@ -121,7 +135,10 @@ export default function HomeNav() {
               onClick={() => Analytics.ctaClicked("nav", "request_demo")}
             >
               <span>Request a demo</span>
-              <ArrowRight className="h-3.5 w-3.5 shrink-0 max-[360px]:hidden" aria-hidden />
+              <ArrowRight
+                className="h-3.5 w-3.5 shrink-0 max-[360px]:hidden"
+                aria-hidden
+              />
             </Link>
             <button
               type="button"
@@ -131,7 +148,11 @@ export default function HomeNav() {
               aria-controls="mobile-nav-panel"
               className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--v2-line)] text-[var(--v2-ink)] transition-colors duration-200 md:hidden"
             >
-              {menuOpen ? <X className="h-5 w-5" aria-hidden /> : <Menu className="h-5 w-5" aria-hidden />}
+              {menuOpen ? (
+                <X className="h-5 w-5" aria-hidden />
+              ) : (
+                <Menu className="h-5 w-5" aria-hidden />
+              )}
             </button>
           </div>
         </div>
@@ -149,7 +170,10 @@ export default function HomeNav() {
             boxShadow: menuOpen ? "0 12px 28px rgba(11, 18, 32, 0.08)" : "none",
           }}
         >
-          <nav className="mx-auto flex max-w-[1400px] flex-col gap-1 px-6 py-4" aria-label="Mobile">
+          <nav
+            className="mx-auto flex max-w-[1400px] flex-col gap-1 px-6 py-4"
+            aria-label="Mobile"
+          >
             {NAV_LINKS.map(({ href, label }) => (
               <Link
                 key={href}

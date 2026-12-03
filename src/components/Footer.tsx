@@ -7,7 +7,12 @@ import { Analytics } from "@/lib/analytics";
 
 export default function Footer() {
   return (
-    <footer style={{ background: "#eef2f8", borderTop: "1px solid rgba(11,18,32,0.08)" }}>
+    <footer
+      style={{
+        background: "#eef2f8",
+        borderTop: "1px solid rgba(11,18,32,0.08)",
+      }}
+    >
       <div className="ft-grid max-w-6xl mx-auto w-full px-6 py-12 grid grid-cols-1 gap-10 footer-inner sm:grid-cols-2 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)]">
         <div>
           <Link
@@ -30,7 +35,13 @@ export default function Footer() {
                 style={{ background: "transparent" }}
               />
             </span>
-            <div style={{ display: "flex", flexDirection: "column", lineHeight: 1 }}>
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                lineHeight: 1,
+              }}
+            >
               <span
                 style={{
                   color: "#0b1220",
@@ -56,7 +67,7 @@ export default function Footer() {
             </div>
           </Link>
           <p className="text-base leading-relaxed max-w-md mb-5 text-[#3A4658]">
-            XSEE is an early-stage cloud security company focused on attack-path validation for AWS.
+            Xsee is a cloud attack validation platform.
           </p>
           <Link
             href="/security"
@@ -120,12 +131,17 @@ export default function Footer() {
             { label: "Security", href: "/security" },
             { label: "Request a demo", href: "/demo" },
             { label: "sales@xsee.io", href: "mailto:sales@xsee.io" },
-            { label: "LinkedIn", href: "https://www.linkedin.com/company/xsee-cybersecurity/" },
+            {
+              label: "LinkedIn",
+              href: "https://www.linkedin.com/company/xsee-cybersecurity/",
+            },
           ].map((link) => (
             <Link
               key={link.label}
               href={link.href}
-              {...(link.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              {...(link.href.startsWith("http")
+                ? { target: "_blank", rel: "noopener noreferrer" }
+                : {})}
               className="block mb-2.5 text-[13px] text-[#3A4658] transition-colors hover:text-[#0b1220] max-sm:min-h-[44px] max-sm:flex max-sm:items-center"
             >
               {link.label}
@@ -170,7 +186,10 @@ export default function Footer() {
         <div style={{ fontSize: "12px", color: "#6a7388" }}>
           © 2026 XSEE. All rights reserved.
         </div>
-        <nav aria-label="Social media" className="ft-social-links flex items-center gap-1">
+        <nav
+          aria-label="Social media"
+          className="ft-social-links flex items-center gap-1"
+        >
           <a
             href="https://www.linkedin.com/company/xsee-cybersecurity/"
             target="_blank"
