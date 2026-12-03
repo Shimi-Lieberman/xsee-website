@@ -30,13 +30,14 @@ export default function FounderSection() {
             controls
             playsInline
             preload="none"
+            poster="/videos/xsee-founder-poster.jpg"
             width={910}
             height={512}
             aria-label="Shimi Lieberman, Founder of XSEE, shares the vision for evidence-led cloud security"
           >
-            <source src="/xsee-founder-web.mp4" type="video/mp4" />
+            <source src="/videos/xsee-founder-intro.mp4" type="video/mp4" />
             Your browser does not support HTML video. You can also download the video at{" "}
-            <a href="/xsee-founder-web.mp4">this link</a>.
+            <a href="/videos/xsee-founder-intro.mp4">this link</a>.
           </video>
           <figcaption>
             <span>Shimi Lieberman</span>

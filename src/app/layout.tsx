@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   verification: {
     google: "pXNBoP04Acdko2NmE4Ks-ssGEPFuPCubz79TPxjMW8Q",
   },
-  title: "XSEE — AWS attack path analysis with evidence",
+  title: "Xsee | Cloud Attack Validation Platform",
   description:
-    "XSEE helps AWS security teams analyze attack paths across identities, permissions and network exposure, with each step labeled by what was checked. Read-only IAM, no agents.",
+    "Xsee is a cloud attack validation platform. Assess attack paths with evidence and reassess them after changes.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "48x48" },
@@ -47,13 +47,15 @@ export const metadata: Metadata = {
       { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
     ],
     shortcut: "/favicon.ico",
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
   },
   manifest: "/manifest.webmanifest",
   openGraph: {
-    title: "XSEE — AWS attack path analysis with evidence",
+    title: "Xsee | Cloud Attack Validation Platform",
     description:
-      "Analyze AWS attack paths with evidence labeled by what was checked. Read-only IAM role, no agents, revocable at any time.",
+      "Xsee is a cloud attack validation platform. Read-only assessment, with evidence labeled by what was checked.",
     url: "https://www.xsee.io",
     siteName: "XSEE",
     images: [
@@ -69,8 +71,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "XSEE — AWS attack path analysis with evidence",
-    description: "AWS attack path analysis with evidence labeled by what was checked. Read-only IAM, no agents.",
+    title: "Xsee | Cloud Attack Validation Platform",
+    description:
+      "Xsee is a cloud attack validation platform. Explore attack paths, evidence, and proposed fixes.",
     images: ["/og"],
   },
 };
@@ -81,7 +84,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fontVariables} ${instrumentSerif.variable} font-sans antialiased bg-[var(--bg-base)]`} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${fontVariables} ${instrumentSerif.variable} font-sans antialiased bg-[var(--bg-base)]`}
+      suppressHydrationWarning
+    >
       <body
         className={`${fontVariables} font-sans antialiased bg-[var(--bg-base)] text-[var(--text-primary)]`}
         suppressHydrationWarning

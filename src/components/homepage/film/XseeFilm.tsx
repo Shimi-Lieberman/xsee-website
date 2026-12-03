@@ -52,22 +52,22 @@ export default function XseeFilm() {
       </div>
 
       <div className="xf-copy">
-        <span className="xf-kicker">The film</span>
+        <span className="xf-kicker">The product demo</span>
         <h2 id="xf-heading" className="xf-heading">
-          From exposure to proof, in one story.
+          See the risk. Know your next move.
         </h2>
         <p className="xf-lede">
-          Discover the path. Prove it with evidence. Approve the fix. Verify it closed.
+          Explore connected AWS resources, follow an attack path, and review the evidence and proposed fix.
         </p>
         <div className="xf-actions">
           <button type="button" className="xf-watch" onClick={() => setOpen(true)} aria-haspopup="dialog">
             <span className="xf-watch-disc" aria-hidden="true">
               <Play />
             </span>
-            Watch the film
+            Watch the demo
             <span className="xf-watch-time">{formatFilmTime(FILM_DURATION)}</span>
           </button>
-          <span className="xf-note">Illustrative scenario · synthetic environment</span>
+          <span className="xf-note">Prism concept demo · illustrative data</span>
         </div>
       </div>
 
