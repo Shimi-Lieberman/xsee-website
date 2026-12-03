@@ -4,14 +4,19 @@ import { useState, useRef, useEffect } from "react";
 import { MessageCircle, X, Send } from "lucide-react";
 import Image from "next/image";
 
-const OPENING_MESSAGE =
-  "Hi! I'm XSEE's AI assistant. I can help you understand how XSEE shows which attack paths in your AWS environment are reachable, and the evidence behind each step. What would you like to know?";
+import {
+  XSEE_ASSISTANT_OPENING as OPENING_MESSAGE,
+  XSEE_ASSISTANT_QUESTIONS,
+} from "@/lib/xseeAssistant";
 
 type Message = { role: "user" | "assistant"; content: string };
 
 function TypingIndicator() {
   return (
-    <div className="chat-msg chat-msg-assistant" style={{ alignItems: "flex-start" }}>
+    <div
+      className="chat-msg chat-msg-assistant"
+      style={{ alignItems: "flex-start" }}
+    >
       <div className="chat-typing">
         <span />
         <span />
@@ -83,14 +88,17 @@ export default function ChatWidget() {
         fullContent += chunk;
         setStreamingContent(fullContent);
       }
-      setMessages((prev) => [...prev, { role: "assistant", content: fullContent }]);
+      setMessages((prev) => [
+        ...prev,
+        { role: "assistant", content: fullContent },
+      ]);
     } catch {
       setMessages((prev) => [
         ...prev,
         {
           role: "assistant",
           content:
-            "Sorry, I couldn't get a response. Please try again or reach out at contact@xsee.io.",
+            "Sorry, I couldn't get a response. Please try again or reach out at sales@xsee.io.",
         },
       ]);
     } finally {
@@ -99,15 +107,12 @@ export default function ChatWidget() {
     }
   }
 
-  const displayMessages = messages.length === 0 && open
-    ? [{ role: "assistant" as const, content: OPENING_MESSAGE }]
-    : messages;
+  const displayMessages =
+    messages.length === 0 && open
+      ? [{ role: "assistant" as const, content: OPENING_MESSAGE }]
+      : messages;
 
-  const QUICK_REPLIES = [
-    "How does validation work?",
-    "How is XSEE different from other tools?",
-    "Get a free risk assessment",
-  ];
+  const QUICK_REPLIES = XSEE_ASSISTANT_QUESTIONS;
 
   return (
     <>
@@ -122,7 +127,11 @@ export default function ChatWidget() {
       </button>
 
       {open && (
-        <div className="chat-panel" role="dialog" aria-label="XSEE AI assistant">
+        <div
+          className="chat-panel"
+          role="dialog"
+          aria-label="Xsee AI assistant"
+        >
           <div className="chat-header">
             <div className="chat-header-brand">
               <Image
@@ -132,7 +141,7 @@ export default function ChatWidget() {
                 height={28}
                 className="chat-logo"
               />
-              <span className="chat-header-title">Ask XSEE anything</span>
+              <span className="chat-header-title">Ask Xsee</span>
             </div>
             <button
               type="button"
@@ -194,7 +203,7 @@ export default function ChatWidget() {
                   handleSend();
                 }
               }}
-              placeholder="Ask about XSEE..."
+              placeholder="Ask about Xsee..."
               rows={1}
               disabled={isLoading}
               className="chat-input"
