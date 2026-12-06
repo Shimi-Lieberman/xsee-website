@@ -8,8 +8,8 @@
   --hp-overlay: #FFFFFF;
   --hp-ink: #0B1220;
   --hp-ink2: #3A4658;
-  --hp-ink3: #6B7688;
-  --hp-ink4: #6B7688;
+  --hp-ink3: #566174;
+  --hp-ink4: #566174;
   --hp-line: #E6EAF0;
   --hp-line2: #D8DEE8;
   --hp-brand: var(--color-primary-dark);
@@ -46,7 +46,7 @@
   --hp-overlay: #161b2c;
   --hp-ink: #f5f7fa;
   --hp-ink2: #a0a6b5;
-  --hp-ink3: #6a7388;
+  --hp-ink3: #8d96ab;
   --hp-ink4: #3c4358;
   --hp-line: #1e263a;
   --hp-line2: #2e3650;
@@ -72,7 +72,7 @@
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1681,7 +1681,7 @@
   --hp-overlay: #eef1f4;
   --hp-ink: #0a0d12;
   --hp-ink2: #424a57;
-  --hp-ink3: #7b8491;
+  --hp-ink3: #566174;
   --hp-ink4: #b3bac3;
   --hp-line: #dfe3e8;
   --hp-line2: #cbd1d9;
@@ -1990,7 +1990,7 @@
 }
 
 .xsee-request-section {
-  padding: clamp(40px, 7vw, 96px) 0 140px;
+  padding: clamp(40px, 7vw, 96px) clamp(20px, 4vw, 48px) 140px;
 }
 
 .xsee-request-expect { margin-top: 28px; max-width: 50ch; }
@@ -2297,4 +2297,14 @@
   .xsee-pilot-panel > .xsee-pilot-cta {
     width: 100%;
   }
+}
+
+
+/* Accessibility: AA contrast for the primary header action and a 12px floor
+   for interface text outside illustrative product mockups. */
+.btn-pink { color: #fff; }
+.xsee-form-footnote,
+.xsee-form-footnote a { color: var(--hp-ink2); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

@@ -66,7 +66,7 @@ export default function SecurityPage() {
         </section>
 
         <section className="xp-section xp-section--tint" aria-labelledby="sec-scope">
-          <div className="xp-wrap xp-row">
+          <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">Scope and data access</p>
               <h2 id="sec-scope">What assessment access can see.</h2>

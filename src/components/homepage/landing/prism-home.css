@@ -897,3 +897,18 @@
     transform: none;
   }
 }
+
+
+/* Accessibility: readable minimum size for kickers, captions and disclosures;
+   AA contrast where these sit on light surfaces. */
+.pr-kicker,
+.pr-story-link,
+.pr-product-caption,
+.pr-concept-label { font-size: 12px; }
+.pr-step-number,
+.pr-story-index,
+.pr-sample-note,
+.pr-investigation-footer { font-size: 12px; color: #4b5567; }
+.pr-story-bottom,
+.pr-story-bottom span { font-size: 13px; color: #4b5567; }
+.pr-story-bottom a { font-size: 13px; color: #a3004f; }

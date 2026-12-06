@@ -81,11 +81,11 @@ export default function Footer() {
           <div
             style={{
               fontFamily: "var(--font-mono)",
-              fontSize: "9px",
+              fontSize: "12px",
               fontWeight: 700,
               textTransform: "uppercase",
               letterSpacing: "0.2em",
-              color: "#6a7388",
+              color: "var(--ft-muted, #566174)",
               marginBottom: "16px",
             }}
           >
@@ -116,11 +116,11 @@ export default function Footer() {
           <div
             style={{
               fontFamily: "var(--font-mono)",
-              fontSize: "9px",
+              fontSize: "12px",
               fontWeight: 700,
               textTransform: "uppercase",
               letterSpacing: "0.2em",
-              color: "#6a7388",
+              color: "var(--ft-muted, #566174)",
               marginBottom: "16px",
             }}
           >
@@ -153,11 +153,11 @@ export default function Footer() {
           <div
             style={{
               fontFamily: "var(--font-mono)",
-              fontSize: "9px",
+              fontSize: "12px",
               fontWeight: 700,
               textTransform: "uppercase",
               letterSpacing: "0.2em",
-              color: "#6a7388",
+              color: "var(--ft-muted, #566174)",
               marginBottom: "16px",
             }}
           >
@@ -183,7 +183,7 @@ export default function Footer() {
         className="ft-bottom px-6 py-5 max-w-6xl mx-auto w-full flex items-center justify-start flex-wrap gap-4 footer-inner"
         style={{ borderTop: "1px solid rgba(11,18,32,0.08)" }}
       >
-        <div style={{ fontSize: "12px", color: "#6a7388" }}>
+        <div style={{ fontSize: "12px", color: "var(--ft-muted, #566174)" }}>
           © 2026 XSEE. All rights reserved.
         </div>
         <nav

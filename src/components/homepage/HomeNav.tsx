@@ -131,7 +131,7 @@ export default function HomeNav() {
             </Link>
             <Link
               href={DEMO_HREF}
-              className="btn-pink inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4 text-[13px] font-medium text-[var(--v2-ink)] max-[420px]:px-3 max-[420px]:text-[12px]"
+              className="btn-pink inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4 text-[13px] font-medium text-white max-[420px]:px-3 max-[420px]:text-[12px]"
               onClick={() => Analytics.ctaClicked("nav", "request_demo")}
             >
               <span>Book a walkthrough</span>
