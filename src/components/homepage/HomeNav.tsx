@@ -7,10 +7,10 @@ import { ArrowRight, Menu, X } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
 import { DEMO_HREF, LOGIN_URL, NAV_LINKS } from "@/lib/navigation";
 
-export default function HomeNav() {
+export default function HomeNav({ initialDark = false }: { initialDark?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [darkTone, setDarkTone] = useState(true);
+  const [darkTone, setDarkTone] = useState(initialDark);
   const dark = darkTone && !menuOpen;
 
   useEffect(() => {

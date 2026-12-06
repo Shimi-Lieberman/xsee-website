@@ -1,8 +1,8 @@
 export const FAQ_ITEMS = [
   {
-    question: "What is next for Xsee?",
+    question: "Which cloud environments does XSee support?",
     answer:
-      "Our roadmap expands Xsee’s attack validation capabilities to Google Cloud (GCP), Microsoft Azure, and air-gapped environments.",
+      "XSee currently supports AWS. Contact us to discuss your environment and assessment needs.",
   },
   {
     question: "What is XSEE?",

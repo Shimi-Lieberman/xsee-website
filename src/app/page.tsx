@@ -62,7 +62,7 @@ export default function Home() {
           __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
         }}
       />
-      <HomeNav />
+      <HomeNav initialDark />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <PrismHero />
         <ProductStory />
