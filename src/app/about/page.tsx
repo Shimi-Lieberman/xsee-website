@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import "../homepage.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 import { DEMO_HREF, SALES_EMAIL } from "@/lib/navigation";
 
 export const metadata: Metadata = pageMetadata({
@@ -70,6 +71,7 @@ export default function AboutPage() {
           </div>
         </section>
 
+        <SignalBridge quiet />
         <section className="xsee-journey-section xsee-about-contact" aria-labelledby="about-contact-title">
           <div className="hp-container">
             <div className="xsee-section-heading">

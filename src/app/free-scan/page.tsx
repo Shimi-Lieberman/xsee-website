@@ -7,6 +7,7 @@ import "../product/product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import { Analytics } from "@/lib/analytics";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 
 export default function FreeScanPage() {
   const [formData, setFormData] = useState({
@@ -66,6 +67,7 @@ export default function FreeScanPage() {
           </div>
         </section>
 
+        <SignalBridge quiet />
         <section className="xp-section" aria-labelledby="fs-flow">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
@@ -102,6 +104,7 @@ export default function FreeScanPage() {
           </div>
         </section>
 
+        <SignalBridge steps={["Connect", "Inspect"]} focus={1} />
         <section className="xp-band xp-band--navy free-scan-form-section" aria-label="Request form">
           <div className="container">
             <div className="form-box free-scan-form-box">

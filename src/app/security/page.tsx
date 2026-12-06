@@ -6,6 +6,7 @@ import "../homepage.css";
 import "../product/product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 import CopyEmailButton from "@/components/CopyEmailButton";
 
 export const metadata: Metadata = pageMetadata({
@@ -55,6 +56,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
+        <SignalBridge quiet />
         <section className="xp-section" aria-labelledby="sec-principles">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
@@ -72,6 +74,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
+        <SignalBridge steps={["Connect", "Inspect"]} focus={1} />
         <section className="xp-band xp-band--navy" aria-labelledby="sec-scope">
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
@@ -90,6 +93,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
+        <SignalBridge quiet />
         <section className="xp-section" aria-labelledby="sec-contact">
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">

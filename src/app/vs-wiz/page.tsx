@@ -6,6 +6,7 @@ import "../product/product.css";
 import "./alongside.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 
 // Unlisted pending sourced, dated competitor claims (see docs/internal/public-copy-review.md).
 export const metadata: Metadata = {
@@ -48,6 +49,7 @@ export default function AlongsidePage() {
           </div>
         </section>
 
+        <SignalBridge quiet />
         <section className="alongside-flow" aria-labelledby="alongside-flow-title">
           <div className="xsee-container">
             <h2 id="alongside-flow-title" className="sr-only">
@@ -71,6 +73,7 @@ export default function AlongsidePage() {
           </div>
         </section>
 
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} />
         <section className="alongside-cta">
           <div className="xsee-container alongside-cta-inner">
             <h2 className="text-balance">See it on a sample scenario.</h2>
