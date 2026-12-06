@@ -912,3 +912,16 @@
 .pr-story-bottom,
 .pr-story-bottom span { font-size: 13px; color: #4b5567; }
 .pr-story-bottom a { font-size: 13px; color: #a3004f; }
+
+/* Contrast corrections (WCAG AA) on the light product-story section */
+.pr-section-heading p:not(.pr-kicker),
+.pr-story-copy > p { color: #4b5568; }
+.pr-step-nav button { color: #4b5568; }
+.pr-step-nav button[aria-selected="true"],
+.pr-step-nav button[aria-pressed="true"] { color: #8a0a50; }
+.pr-sample-pill { color: #6b4a85; }
+.pr-path-item small { color: #5d6678; }
+.pr-status-observed { color: #1f6b5f; }
+.pr-status-simulated { color: #6d3d8c; }
+.pr-status-pending { color: #7a5a1f; }
+.pr-review-row small { color: #6b6478; }

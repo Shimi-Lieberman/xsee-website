@@ -122,7 +122,7 @@ export default function FreeScanPage() {
                     }
                   }}
                 >
-                  <p className="text-sm text-white/75 text-center mb-6">We&apos;ll contact you to schedule the assessment.</p>
+                  <p className="free-scan-form-sub">We&apos;ll contact you to schedule the assessment.</p>
                   <div className="honeypot" aria-hidden="true">
                     <label htmlFor="freescan-website">Website</label>
                     <input

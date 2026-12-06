@@ -30,13 +30,13 @@ export default function TermsPage() {
       <HomeNav />
       <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: 24, paddingBottom: 64 }}>
         <article style={wrap}>
-          <p style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "#7c8aa0", marginBottom: 12 }}>
+          <p style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "#566174", marginBottom: 12 }}>
             Legal
           </p>
           <h1 style={{ fontSize: 36, fontWeight: 800, color: "#0b1220", margin: "0 0 8px", letterSpacing: "-0.03em" }}>
             Terms of Service
           </h1>
-          <p style={{ fontSize: 13, color: "#7c8aa0", marginBottom: 32 }}>Last updated: April 2026</p>
+          <p style={{ fontSize: 13, color: "#566174", marginBottom: 32 }}>Last updated: April 2026</p>
 
           <section>
             <h2 style={h2}>Acceptance</h2>

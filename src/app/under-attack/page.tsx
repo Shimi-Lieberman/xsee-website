@@ -50,7 +50,7 @@ export default function UnderAttackPage() {
       <HomeNav />
       <main style={{ background: "#f7f9fc", minHeight: "100vh" }}>
         <div className="page-container-md">
-          <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#ff4fa8" }}>
+          <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#b4005f" }}>
             Incident support
           </p>
 
@@ -77,7 +77,7 @@ export default function UnderAttackPage() {
             <h2
               id="how-we-help"
               className="text-xs font-bold uppercase tracking-widest font-mono mb-6"
-              style={{ color: "#7c8aa0" }}
+              style={{ color: "#566174" }}
             >
               How we can help
             </h2>
@@ -103,7 +103,7 @@ export default function UnderAttackPage() {
             <h2
               id="general-steps"
               className="text-xs font-bold uppercase tracking-widest font-mono mb-2"
-              style={{ color: "#7c8aa0" }}
+              style={{ color: "#566174" }}
             >
               General first steps
             </h2>
