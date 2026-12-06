@@ -75,8 +75,8 @@ export default function CompleteLoopSection() {
             The only platform that closes all 7 stages.
           </h2>
           <p className="elite-attack-graph-sub" style={{ maxWidth: 520, margin: "0 auto" }}>
-            Every other tool stops at stage 1 or 2. XSee runs the full loop — automatically. One human decision at stage 5.
-            Everything else: XSee.
+            Every other tool stops at stage 1 or 2. Xsee runs the full loop — automatically. One human decision at stage 5.
+            Everything else: Xsee.
           </p>
         </div>
 
@@ -104,7 +104,7 @@ export default function CompleteLoopSection() {
                 <div className="elite-loop-name">{s.name}</div>
                 <div className="elite-loop-desc">{s.desc}</div>
                 <span className={`elite-loop-badge ${s.badge === "auto" ? "elite-loop-badge-auto" : "elite-loop-badge-human"}`}>
-                  {s.badge === "auto" ? "XSee auto" : "1 human approval"}
+                  {s.badge === "auto" ? "Xsee auto" : "1 human approval"}
                 </span>
               </div>
             </Fragment>

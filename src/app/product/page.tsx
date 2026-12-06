@@ -11,9 +11,9 @@ import ProductHeroVisual from "@/components/product/ProductHeroVisual";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "XSee Product | AWS Attack-Path Validation",
+  title: "Xsee Product | AWS Attack-Path Validation",
   description:
-    "From connected AWS exposures to an informed next step. XSee shows the evidence behind each path, leaves remediation decisions to your team, and reassesses after changes.",
+    "From connected AWS exposures to an informed next step. Xsee shows the evidence behind each path, leaves remediation decisions to your team, and reassesses after changes.",
   path: "/product",
 });
 
@@ -49,7 +49,7 @@ export default function ProductPage() {
                 From connected exposures to an <span className="xp-serif">informed</span> next step.
               </h1>
               <p className="xp-lede">
-                XSee helps security teams understand how AWS exposures connect, see the evidence behind each path, and decide what to fix first. Your team stays in control of every change.
+                Xsee helps security teams understand how AWS exposures connect, see the evidence behind each path, and decide what to fix first. Your team stays in control of every change.
               </p>
               <div className="xp-actions">
                 <Link href="/demo" className="xp-btn xp-btn--primary">
@@ -87,7 +87,7 @@ export default function ProductPage() {
             <div className="xp-copy">
               <p className="hp-eyebrow">1 · Connected AWS exposures</p>
               <h2 id="xp-connect">See how separate findings link into one path.</h2>
-              <p>XSee assesses your AWS environment and shows how individual exposures connect, so you can reason about a path rather than a pile of alerts.</p>
+              <p>Xsee assesses your AWS environment and shows how individual exposures connect, so you can reason about a path rather than a pile of alerts.</p>
               <p className="xp-benefit">Benefit: understand which exposures matter together.</p>
             </div>
             <figure className="xp-figure">
@@ -130,12 +130,12 @@ export default function ProductPage() {
             <div className="xp-copy">
               <p className="hp-eyebrow">3 · Team-controlled decisions</p>
               <h2 id="xp-decide">Decide what to fix first. Your team makes the change.</h2>
-              <p>XSee does not make changes in your AWS account. It gives your team the context to choose a priority and apply remediation through your own process.</p>
+              <p>Xsee does not make changes in your AWS account. It gives your team the context to choose a priority and apply remediation through your own process.</p>
               <p className="xp-benefit">Benefit: focused effort with no surprise changes.</p>
             </div>
             <div className="xp-lanes" role="group" aria-label="Who does what">
               <div className="xp-lane">
-                <h3>XSee</h3>
+                <h3 style={{ textTransform: 'none' }}>Xsee</h3>
                 <ul>
                   <li>Assesses with read-only access</li>
                   <li>Connects exposures into paths</li>
@@ -180,7 +180,7 @@ export default function ProductPage() {
                   <li>Permission link</li>
                   <li>Sensitive data store</li>
                 </ol>
-                <p>XSee checks whether the path has changed.</p>
+                <p>Xsee checks whether the path has changed.</p>
               </div>
             </div>
             <p className="xp-compare-note">Illustrative comparison, not a live result. Benefit: confirm changes did what you intended.</p>
@@ -221,7 +221,7 @@ export default function ProductPage() {
           <div className="xp-wrap">
             <div className="xp-close">
               <h2 id="xp-cta">See it with your team.</h2>
-              <p>Book a walkthrough to see how XSee fits your AWS environment and the questions your team is asking.</p>
+              <p>Book a walkthrough to see how Xsee fits your AWS environment and the questions your team is asking.</p>
               <div className="xp-actions">
                 <Link href="/demo" className="xp-btn xp-btn--primary">
                   Book a walkthrough <ArrowRight size={16} aria-hidden="true" />

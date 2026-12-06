@@ -9,17 +9,17 @@ import Footer from "@/components/Footer";
 import CopyEmailButton from "@/components/CopyEmailButton";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Security & Trust | XSee",
+  title: "Security & Trust | Xsee",
   description:
-    "How XSee assessment access works for AWS: team-controlled, read-only, no workload agents, revocable, and your team controls every change.",
+    "How Xsee assessment access works for AWS: team-controlled, read-only, no workload agents, revocable, and your team controls every change.",
   path: "/security",
 });
 
 const PRINCIPLES = [
   { title: "Access your team controls", text: "Your team creates the assessment access and decides its scope." },
   { title: "No workload agents", text: "Nothing is installed on your instances or deployed into your workloads." },
-  { title: "Revocable at any time", text: "Remove the access in your AWS account to end XSee access." },
-  { title: "Your team controls changes", text: "XSee does not make changes in your AWS account. Your team decides and applies any remediation." },
+  { title: "Revocable at any time", text: "Remove the access in your AWS account to end Xsee access." },
+  { title: "Your team controls changes", text: "Xsee does not make changes in your AWS account. Your team decides and applies any remediation." },
 ];
 
 export default function SecurityPage() {
@@ -35,7 +35,7 @@ export default function SecurityPage() {
                 Assessment access your team <span className="xp-serif">controls.</span>
               </h1>
               <p className="xp-lede">
-                XSee currently supports AWS. Access is granted by your team, requires no agents on your workloads, can be revoked at any time, and never changes your environment.
+                Xsee currently supports AWS. Access is granted by your team, requires no agents on your workloads, can be revoked at any time, and never changes your environment.
               </p>
               <div className="xp-actions">
                 <a href="mailto:security@xsee.io?subject=Security%20documentation%20request" className="xp-btn xp-btn--primary">
@@ -49,7 +49,7 @@ export default function SecurityPage() {
             <aside className="sx-note" style={{ background: "#0a1226", borderColor: "#1d2a4d" }} aria-label="Current scope">
               <h3>Current scope</h3>
               <p>
-                XSee currently supports AWS. If your team needs a narrower access scope, contact us before onboarding and we will work through it with you.
+                Xsee currently supports AWS. If your team needs a narrower access scope, contact us before onboarding and we will work through it with you.
               </p>
             </aside>
           </div>

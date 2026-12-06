@@ -154,7 +154,7 @@ export default function FreeScanPage() {
                   It does include some data-read permissions (for example, reading S3 objects). If you need a narrower
                   scope, ask us about a custom policy before you create the role.
                 </li>
-                <li>XSee does not apply changes in your account. Your team decides on and applies any fix.</li>
+                <li>Xsee does not apply changes in your account. Your team decides on and applies any fix.</li>
                 <li>You can revoke access at any time by deleting the role.</li>
               </ul>
             </div>

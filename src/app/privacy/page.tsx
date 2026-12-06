@@ -6,9 +6,9 @@ import Footer from "@/components/Footer";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Privacy Policy | XSee",
+  title: "Privacy Policy | Xsee",
   description:
-    "How XSee collects, stores, and protects your data.",
+    "How Xsee collects, stores, and protects your data.",
   path: "/privacy",
 });
 
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
             <h2 style={h2}>1. What we collect</h2>
             <p style={p}>
               AWS scan results and validated attack-path metadata from your connected accounts; account and billing
-              information you provide; and usage logs for the XSee service (sign-in, API requests, and support
+              information you provide; and usage logs for the Xsee service (sign-in, API requests, and support
               interactions).
             </p>
           </section>

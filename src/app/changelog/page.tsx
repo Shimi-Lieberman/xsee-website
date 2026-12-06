@@ -5,9 +5,9 @@ import ScrollProgressBar from "@/components/ScrollProgressBar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Changelog — XSee",
+  title: "Changelog — Xsee",
   description:
-    "What shipped in XSee. Public shiplog of platform releases.",
+    "What shipped in Xsee. Public shiplog of platform releases.",
   path: "/changelog",
 });
 
@@ -47,7 +47,7 @@ const releases: Release[] = [
       },
       {
         title: "Closure records",
-        body: "After your team applies a fix, XSee can re-check the same path and record the conditions tested and the time of the check. A record covers that path only.",
+        body: "After your team applies a fix, Xsee can re-check the same path and record the conditions tested and the time of the check. A record covers that path only.",
       },
     ],
   },
@@ -124,7 +124,7 @@ export default function ChangelogPage() {
               maxWidth: 560,
             }}
           >
-            What shipped. New capabilities and improvements to the XSee platform.
+            What shipped. New capabilities and improvements to the Xsee platform.
           </p>
 
           {releases.map((release, releaseIndex) => (

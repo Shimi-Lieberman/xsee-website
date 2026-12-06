@@ -61,7 +61,7 @@ export const FILM_ACTS: FilmAct[] = [
     id: "xsee",
     start: 36.6,
     end: 42.1,
-    step: "XSee",
+    step: "Xsee",
     title: "Know your next move",
     summary: "See the risk. Know your next move.",
   },
@@ -74,7 +74,7 @@ export const FILM_CAPTIONS: FilmCaption[] = [
   {
     start: 3.299,
     end: 4.01,
-    text: "Meet XSee.",
+    text: "Meet Xsee.",
   },
   {
     start: 4.401,
@@ -119,7 +119,7 @@ export const FILM_CAPTIONS: FilmCaption[] = [
   {
     start: 37.84,
     end: 38.423,
-    text: "XSee.",
+    text: "Xsee.",
   },
   {
     start: 38.778,

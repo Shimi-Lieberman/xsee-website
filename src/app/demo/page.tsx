@@ -8,9 +8,9 @@ import DemoRequestForm, { type RequestType } from "@/components/DemoRequestForm"
 import { PILOT_STAGES } from "@/components/homepage/PilotSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Book a walkthrough — XSee",
+  title: "Book a walkthrough — Xsee",
   description:
-    "Book an XSee walkthrough or discuss a focused pilot in your AWS environment.",
+    "Book an Xsee walkthrough or discuss a focused pilot in your AWS environment.",
   path: "/demo",
 });
 
@@ -32,12 +32,12 @@ export default async function DemoPage({
             <div className="xsee-request-copy">
               <p className="hp-eyebrow">{isPilot ? "Enterprise pilot" : "Book a walkthrough"}</p>
               <h1 id="request-title">
-                {isPilot ? "Evaluate XSee in your AWS environment." : "Book a walkthrough of XSee."}
+                {isPilot ? "Evaluate Xsee in your AWS environment." : "Book a walkthrough of Xsee."}
               </h1>
               <p>
                 {isPilot
                   ? "Tell us what your team wants to validate. We'll use it to start the scoping conversation."
-                  : "Share a little about your team and what you want to evaluate. The XSee team will follow up by email."}
+                  : "Share a little about your team and what you want to evaluate. The Xsee team will follow up by email."}
               </p>
               {isPilot ? (
                 <ol className="xsee-request-stages">
@@ -52,14 +52,14 @@ export default async function DemoPage({
                 <div className="xsee-request-expect">
                   <h2>What the walkthrough covers</h2>
                   <ul>
-                    <li>How XSee connects AWS exposures into attack paths.</li>
+                    <li>How Xsee connects AWS exposures into attack paths.</li>
                     <li>How evidence is labeled as observed, simulated or untested.</li>
                     <li>How your team decides on changes and reassesses afterward.</li>
                     <li>Your questions on access, scope and data handling.</li>
                   </ul>
                   <h2>After you submit</h2>
                   <p>
-                    The XSee team replies by email to arrange the walkthrough. Submitting the form does not require
+                    The Xsee team replies by email to arrange the walkthrough. Submitting the form does not require
                     you to connect an AWS account.
                   </p>
                 </div>

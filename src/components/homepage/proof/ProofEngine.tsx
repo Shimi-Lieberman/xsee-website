@@ -166,7 +166,7 @@ export default function ProofEngine() {
           <header className="pe-head">
             <p className="pe-kicker">
               <span className="pe-kicker-mark" aria-hidden />
-              XSee / Proof engine
+              Xsee / Proof engine
             </p>
             <div className="pe-copy">
               {STAGES.map((st, i) => (
@@ -177,7 +177,7 @@ export default function ProofEngine() {
                         The path is visible. <span>Now prove it.</span>
                       </h2>
                       <p className="pe-support text-pretty">
-                        XSee examines each step, separates evidence from assumptions, and reveals what the available proof actually supports.
+                        Xsee examines each step, separates evidence from assumptions, and reveals what the available proof actually supports.
                       </p>
                     </>
                   ) : (

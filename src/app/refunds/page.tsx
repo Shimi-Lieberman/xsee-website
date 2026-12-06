@@ -4,9 +4,9 @@ import LegalPageLayout from "@/components/LegalPageLayout";
 import { LegalSection } from "@/components/LegalSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Refund Policy | XSee",
+  title: "Refund Policy | Xsee",
   description:
-    "XSee 14-day refund policy. All plans.",
+    "Xsee 14-day refund policy. All plans.",
   path: "/refunds",
 });
 
@@ -27,12 +27,12 @@ export default function RefundsPage() {
       current="refunds"
     >
       <p className="legal-body" style={{ marginBottom: 24, fontSize: 15, color: "#48526b" }}>
-        XSee offers a 14-day refund policy on all plans.
+        Xsee offers a 14-day refund policy on all plans.
       </p>
 
       <LegalSection id="1" num="1" title="14-Day Refund Guarantee">
         <p>
-          If you are not satisfied with XSee within 14 days of your purchase, contact us for a full refund. No questions asked.
+          If you are not satisfied with Xsee within 14 days of your purchase, contact us for a full refund. No questions asked.
         </p>
       </LegalSection>
 

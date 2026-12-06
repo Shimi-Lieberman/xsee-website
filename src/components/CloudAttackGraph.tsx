@@ -50,7 +50,7 @@ export default function CloudAttackGraph() {
         </SectionFadeIn>
         <SectionFadeIn>
           <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-slate-500">
-            XSee maps your cloud into a live attack graph and reveals how
+            Xsee maps your cloud into a live attack graph and reveals how
             attackers can move through it.
           </p>
         </SectionFadeIn>

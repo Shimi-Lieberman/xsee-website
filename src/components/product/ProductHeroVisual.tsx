@@ -2,7 +2,7 @@ const STEPS = [
   { kind: "obs", label: "Observed", title: "Public-facing load balancer", detail: "Listener open to the internet" },
   { kind: "sim", label: "Simulated", title: "Application role", detail: "Policy allows a broader role to be assumed" },
   { kind: "unt", label: "Untested", title: "Customer data store", detail: "Access not evaluated, no result implied" },
-  { kind: "team", label: "Your team", title: "Decide and apply the change", detail: "XSee does not change your account" },
+  { kind: "team", label: "Your team", title: "Decide and apply the change", detail: "Xsee does not change your account" },
 ] as const;
 
 export default function ProductHeroVisual() {

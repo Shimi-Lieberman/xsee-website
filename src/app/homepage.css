@@ -2314,3 +2314,4 @@
 .hp-film-credits .brand-on-dark { display: block; }
 .xsee-about-page .hp-container { padding-inline: clamp(20px, 4vw, 40px); max-width: 1160px; }
 @media (prefers-reduced-motion: reduce) { .hp-page *, .hp-page *::before, .hp-page *::after { scroll-behavior: auto !important; } }
+.brand-name { text-transform: none; letter-spacing: inherit; }

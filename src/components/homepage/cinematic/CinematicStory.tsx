@@ -110,9 +110,9 @@ export default function CinematicStory() {
           </div>
           <p className="sr-only">
             Simulated story of attack path AP-12 in a fictional AWS environment: an internet-facing load balancer forwards to web-frontend,
-            whose task role can assume role-batch-ops and read the prod/orders-db secret. The path starts as a candidate. XSee validates it with
+            whose task role can assume role-batch-ops and read the prod/orders-db secret. The path starts as a candidate. Xsee validates it with
             read-only collection and IAM policy simulation under one stated assumption, and shows one untested branch and one blocked check. Your
-            team approves and applies a trust-policy fix in AWS, an XSee re-check verifies closure, and a later trust-policy change triggers
+            team approves and applies a trust-policy fix in AWS, an Xsee re-check verifies closure, and a later trust-policy change triggers
             reassessment that re-validates the path and revokes the closure record.
           </p>
         </div>
@@ -122,7 +122,7 @@ export default function CinematicStory() {
           <article id="act-invisible" className={actClass(0, " cs-act--hero")}>
             <div className="cs-act-inner">
               <p className="cs-eyebrow">
-                <span>XSee</span> Trust nothing. Prove everything.
+                <span>Xsee</span> Trust nothing. Prove everything.
               </p>
               <h1 id="cs-title" className="cs-h1 text-balance">
                 <span className="cs-h1-line">Attack paths are</span> <span className="cs-h1-line">just the beginning.</span>
@@ -189,7 +189,7 @@ export default function CinematicStory() {
               </p>
               <h2 className="cs-h2 text-balance">{"The fix isn't the finish line."}</h2>
               <p className="cs-lede cs-lede--strong cs-beat text-pretty">Verification is.</p>
-              <p className="cs-note">Your team approves and applies the change in AWS. XSee re-checks the path and records the result.</p>
+              <p className="cs-note">Your team approves and applies the change in AWS. Xsee re-checks the path and records the result.</p>
             </div>
           </article>
 
@@ -199,7 +199,7 @@ export default function CinematicStory() {
                 <span>05</span> Drift
               </p>
               <h2 className="cs-h2 text-balance">{"Yesterday's proof is not today's security."}</h2>
-              <p className="cs-lede cs-beat text-pretty">XSee keeps the evidence connected to a changing cloud.</p>
+              <p className="cs-lede cs-beat text-pretty">Xsee keeps the evidence connected to a changing cloud.</p>
               <p className="cs-note">
                 When ongoing monitoring is configured, a relevant change triggers reassessment. A closure record is revoked only when
                 the path re-validates.

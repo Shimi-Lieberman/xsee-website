@@ -40,7 +40,7 @@ export default function DetectionCoverageChart() {
               Your tools catch 1 in 3 attack steps.
             </h2>
             <p style={{ fontSize: 13, color: "#94a3b8", margin: 0, lineHeight: 1.5 }}>
-              XSee measures exactly how much of each attack chain your current tools can see. The average team is blind to 66% of what happens on their most critical paths. Now you have the number. Now you can fix it.
+              Xsee measures exactly how much of each attack chain your current tools can see. The average team is blind to 66% of what happens on their most critical paths. Now you have the number. Now you can fix it.
             </p>
           </div>
           <div className="elite-detect-badges">

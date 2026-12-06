@@ -151,7 +151,7 @@ export default function ChatWidget() {
         <div
           className="chat-panel"
           role="dialog"
-          aria-label="XSee AI assistant"
+          aria-label="Xsee AI assistant"
         >
           <div className="chat-header">
             <div className="chat-header-brand">
@@ -162,7 +162,7 @@ export default function ChatWidget() {
                 height={28}
                 className="chat-logo"
               />
-              <span className="chat-header-title">Ask XSee</span>
+              <span className="chat-header-title">Ask Xsee</span>
             </div>
             <button
               type="button"
@@ -224,7 +224,7 @@ export default function ChatWidget() {
                   handleSend();
                 }
               }}
-              placeholder="Ask about XSee..."
+              placeholder="Ask about Xsee..."
               rows={1}
               disabled={isLoading}
               className="chat-input"

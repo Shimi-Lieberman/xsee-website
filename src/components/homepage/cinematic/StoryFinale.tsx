@@ -37,9 +37,9 @@ export default function StoryFinale() {
 
   return (
     <section className="cx cx-finale" aria-labelledby="cx-finale-title" data-nav-tone="dark">
-      <p className="cx-finale-kicker">The XSee loop</p>
+      <p className="cx-finale-kicker">The Xsee loop</p>
 
-      <ol ref={loopRef} className={`fl-loop${lit ? " is-lit" : ""}`} aria-label="The XSee loop, repeating continuously">
+      <ol ref={loopRef} className={`fl-loop${lit ? " is-lit" : ""}`} aria-label="The Xsee loop, repeating continuously">
         {STAGES.map((stage, index) => (
           <li key={stage.name} className="fl-stage" style={{ "--fl-i": index } as React.CSSProperties}>
             <span className="fl-dot" aria-hidden />

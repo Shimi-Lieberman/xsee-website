@@ -5,7 +5,7 @@ export default function HeroSocialProofStats() {
     <div className="hero-social-proof">
       <div className="sp-stat min-w-0">
         <div className="sp-num hero-sp-num-magenta font-mono">1,000+</div>
-        <div className="sp-lbl">Attack patterns in XSee&apos;s engine</div>
+        <div className="sp-lbl">Attack patterns in Xsee&apos;s engine</div>
       </div>
       <div className="sp-stat min-w-0">
         <div className="sp-num font-mono" style={{ color: "var(--yellow-light)" }}>

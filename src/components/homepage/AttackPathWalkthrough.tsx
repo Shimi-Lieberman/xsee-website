@@ -190,7 +190,7 @@ export default function AttackPathWalkthrough() {
           <ClosureRecord state={state} />
 
           <p className="apd-disclosure">
-            Fictional account, resources, and timestamps. Results come from read-only collection and policy simulation in this illustration. XSee
+            Fictional account, resources, and timestamps. Results come from read-only collection and policy simulation in this illustration. Xsee
             does not change your AWS environment.
           </p>
         </div>

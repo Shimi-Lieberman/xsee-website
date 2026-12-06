@@ -191,7 +191,7 @@ export default function EvidenceConsole() {
           <span />
         </span>
         <span id="xsee-console-title" className="xsee-console-title">
-          XSee / Evidence Console
+          Xsee / Evidence Console
         </span>
       </div>
 

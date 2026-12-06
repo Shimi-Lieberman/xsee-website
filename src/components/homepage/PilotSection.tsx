@@ -16,7 +16,7 @@ export default function PilotSection() {
         <div className="xsee-pilot-panel">
           <div className="xsee-pilot-intro">
             <p className="xsee-pilot-eyebrow">Enterprise pilot</p>
-            <h2 id="pilot-title">Evaluate XSee in your AWS environment.</h2>
+            <h2 id="pilot-title">Evaluate Xsee in your AWS environment.</h2>
             <p>
               Explore a focused pilot to validate attack paths, review evidence, and evaluate remediation verification
               with your security team.

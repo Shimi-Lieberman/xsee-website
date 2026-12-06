@@ -1,4 +1,4 @@
-/* XSee editorial system: navy ink, magenta signal, hairline grid, one italic serif accent. */
+/* Xsee editorial system: navy ink, magenta signal, hairline grid, one italic serif accent. */
 .xsee-product-page { --xp-navy: #0a1226; --xp-navy2: #111b36; --xp-line-d: rgba(255, 255, 255, 0.12); --xp-mag: #b8005f; --xp-mag-l: #ff4fa8; --xp-obs: #8be0b5; --xp-sim: #ff9ccb; --xp-unt: #c3c8d4; }
 
 .xp-wrap { max-width: 1160px; margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); }

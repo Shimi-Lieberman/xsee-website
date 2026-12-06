@@ -6,9 +6,9 @@ import Footer from "@/components/Footer";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Terms of Service | XSee",
+  title: "Terms of Service | Xsee",
   description:
-    "Terms of Service for the XSee website and services.",
+    "Terms of Service for the Xsee website and services.",
   path: "/terms",
 });
 
@@ -41,7 +41,7 @@ export default function TermsPage() {
           <section>
             <h2 style={h2}>Acceptance</h2>
             <p style={p}>
-              By accessing or using XSee&apos;s website, trial, or paid services, you agree to these Terms. If you do
+              By accessing or using Xsee&apos;s website, trial, or paid services, you agree to these Terms. If you do
               not agree, do not use the services.
             </p>
           </section>
@@ -49,7 +49,7 @@ export default function TermsPage() {
           <section>
             <h2 style={h2}>Service description</h2>
             <p style={p}>
-              XSee provides cloud attack intelligence for AWS environments, including discovery, validation, simulation,
+              Xsee provides cloud attack intelligence for AWS environments, including discovery, validation, simulation,
               and related reporting, as described in product documentation at the time of use.
             </p>
           </section>
@@ -66,7 +66,7 @@ export default function TermsPage() {
           <section>
             <h2 style={h2}>Data ownership</h2>
             <p style={p}>
-              You retain ownership of your data. XSee processes your scan and account data only to provide and improve
+              You retain ownership of your data. Xsee processes your scan and account data only to provide and improve
               the service, as described in our Privacy Policy. Outputs generated for you are licensed for your internal
               use during your subscription or trial.
             </p>
@@ -75,7 +75,7 @@ export default function TermsPage() {
           <section>
             <h2 style={h2}>Limitation of liability</h2>
             <p style={p}>
-              To the maximum extent permitted by law, XSee is not liable for indirect, incidental, special,
+              To the maximum extent permitted by law, Xsee is not liable for indirect, incidental, special,
               consequential, or punitive damages, or for loss of profits, data, or goodwill. The service is provided
               &quot;as is&quot; without warranties except where expressly required by law.
             </p>

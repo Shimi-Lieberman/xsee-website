@@ -72,7 +72,7 @@ export default function CompetitiveDiff() {
       <div className="mx-auto max-w-5xl">
         <SectionFadeIn>
           <h2 className="text-center text-4xl font-semibold tracking-tight text-slate-900">
-            Where XSee Goes Further
+            Where Xsee Goes Further
           </h2>
         </SectionFadeIn>
 
@@ -85,7 +85,7 @@ export default function CompetitiveDiff() {
                     Feature
                   </th>
                   <th className="border-b border-slate-200 px-5 py-5 text-center text-lg font-bold text-[#FF1B8D]">
-                    XSee
+                    Xsee
                   </th>
                   <th className="border-b border-slate-200 px-5 py-5 text-center text-sm font-semibold text-slate-500">
                     Other tools
@@ -113,7 +113,7 @@ export default function CompetitiveDiff() {
 
         <SectionFadeIn>
           <p className="mt-10 text-center text-lg font-medium text-slate-600">
-            XSee validates attack paths with L2 (exploit-level) evidence and provides Terraform, CLI, or CloudFormation remediation.
+            Xsee validates attack paths with L2 (exploit-level) evidence and provides Terraform, CLI, or CloudFormation remediation.
           </p>
         </SectionFadeIn>
       </div>

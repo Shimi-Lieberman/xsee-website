@@ -17,7 +17,7 @@ export default function Footer() {
         <div>
           <BrandLogo href="/" tone="auto" height={36} tagline className="mb-5" />
           <p className="text-base leading-relaxed max-w-md mb-5 text-[#3A4658]">
-            XSee is a cloud attack validation platform.
+            Xsee is a cloud attack validation platform.
           </p>
           <Link
             href="/security"
@@ -134,7 +134,7 @@ export default function Footer() {
         style={{ borderTop: "1px solid rgba(11,18,32,0.08)" }}
       >
         <div style={{ fontSize: "12px", color: "var(--ft-muted, #566174)" }}>
-          © 2026 XSee. All rights reserved.
+          © 2026 Xsee. All rights reserved.
         </div>
         <nav
           aria-label="Social media"
@@ -144,7 +144,7 @@ export default function Footer() {
             href="https://www.linkedin.com/company/xsee-cybersecurity/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="XSee on LinkedIn (opens in a new tab)"
+            aria-label="Xsee on LinkedIn (opens in a new tab)"
             className="ft-social-link inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--color-text-secondary)] transition-colors hover:bg-[var(--brand-dim)] hover:text-[var(--color-primary-dark)]"
           >
             <Linkedin aria-hidden="true" focusable="false" size={20} />
@@ -153,7 +153,7 @@ export default function Footer() {
             href="https://www.youtube.com/@xseecybersecurity"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="XSee on YouTube (opens in a new tab)"
+            aria-label="Xsee on YouTube (opens in a new tab)"
             className="ft-social-link inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--color-text-secondary)] transition-colors hover:bg-[var(--brand-dim)] hover:text-[var(--color-primary-dark)]"
           >
             <Youtube aria-hidden="true" focusable="false" size={20} />

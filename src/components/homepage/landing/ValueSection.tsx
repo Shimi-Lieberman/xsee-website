@@ -1,7 +1,7 @@
 const POINTS = [
   {
     title: "Understand connected exposures.",
-    body: "XSee shows how individual AWS exposures link together, so priorities reflect what can be reached.",
+    body: "Xsee shows how individual AWS exposures link together, so priorities reflect what can be reached.",
   },
   {
     title: "Prioritize with evidence.",
@@ -9,7 +9,7 @@ const POINTS = [
   },
   {
     title: "Reassess after a change.",
-    body: "After your team applies a fix, XSee reassesses the relevant path and records the result.",
+    body: "After your team applies a fix, Xsee reassesses the relevant path and records the result.",
   },
 ];
 
@@ -18,7 +18,7 @@ export default function ValueSection() {
     <section id="value" className="lp-value" aria-labelledby="lp-value-title" data-nav-tone="dark">
       <div className="lp-value-inner">
         <div className="lp-value-head">
-          <p className="lp-eyebrow">What XSee gives your team</p>
+          <p className="lp-eyebrow">What <span className="brand-name">Xsee</span> gives your team</p>
           <h2 id="lp-value-title" className="lp-value-title text-balance">
             Clear decisions about which paths to close.
           </h2>

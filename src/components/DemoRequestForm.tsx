@@ -37,7 +37,7 @@ export default function DemoRequestForm({ requestType }: { requestType: RequestT
 
   const isPilot = requestType === "pilot";
   const submitLabel = isPilot ? "Discuss a pilot" : "Book a walkthrough";
-  const mailSubject = encodeURIComponent(isPilot ? "XSee pilot discussion" : "Book an XSee demo");
+  const mailSubject = encodeURIComponent(isPilot ? "Xsee pilot discussion" : "Book an Xsee demo");
 
   function update(field: keyof Fields, value: string) {
     setValues((prev) => ({ ...prev, [field]: value }));
@@ -94,7 +94,7 @@ export default function DemoRequestForm({ requestType }: { requestType: RequestT
           Request sent
         </h2>
         <p>
-          Thanks, {values.name.trim().split(" ")[0]}. The XSee team will reply to {values.email.trim()}.
+          Thanks, {values.name.trim().split(" ")[0]}. The Xsee team will reply to {values.email.trim()}.
         </p>
         <button
           type="button"

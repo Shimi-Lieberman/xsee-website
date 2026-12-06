@@ -267,7 +267,7 @@ function ApprovePanel({ state, dispatch }: Props) {
           <span className="apd-timeline-icon">{applied ? <Check aria-hidden /> : <CircleDashed aria-hidden />}</span>
           <div>
             <strong>{applied ? "Applied by your IaC pipeline" : "Apply in your pipeline"}</strong>
-            <small>{applied ? `${TIMESTAMPS.applied} · outside XSee` : approved ? "Applying outside XSee…" : "A separate event, run by your team"}</small>
+            <small>{applied ? `${TIMESTAMPS.applied} · outside Xsee` : approved ? "Applying outside Xsee…" : "A separate event, run by your team"}</small>
           </div>
         </li>
       </ol>

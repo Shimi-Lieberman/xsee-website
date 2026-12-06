@@ -15,13 +15,13 @@ export default function MarketingSiteShell({ children }: { children: React.React
       <a className="marketing-skip-link" href="#main">Skip to content</a>
       <header className="marketing-header">
         <div className="marketing-header-inner">
-          <Link href="/#top" className="marketing-brand" aria-label="XSee home">
+          <Link href="/#top" className="marketing-brand" aria-label="Xsee home">
             <span className="marketing-brand-mark" aria-hidden="true">X</span>
-            <span>XSee</span>
+            <span>Xsee</span>
           </Link>
           <nav className="marketing-nav" aria-label="Main navigation">
             <Link href="/#how-it-works">How it works</Link>
-            <Link href="/#value">Why XSee</Link>
+            <Link href="/#value">Why Xsee</Link>
             <Link href="/#coverage">Coverage roadmap</Link>
           </nav>
           <div className="marketing-header-actions">
@@ -52,7 +52,7 @@ export default function MarketingSiteShell({ children }: { children: React.React
         </div>
         <nav id="marketing-mobile-nav" className="marketing-mobile-nav" aria-label="Mobile navigation" hidden={!menuOpen}>
           <Link href="/#how-it-works" onClick={() => setMenuOpen(false)}>How it works</Link>
-          <Link href="/#value" onClick={() => setMenuOpen(false)}>Why XSee</Link>
+          <Link href="/#value" onClick={() => setMenuOpen(false)}>Why Xsee</Link>
           <Link href="/#coverage" onClick={() => setMenuOpen(false)}>Coverage roadmap</Link>
           <Link href={LOGIN_URL} onClick={() => setMenuOpen(false)}>Sign in</Link>
           <Link href="/assessment" onClick={() => setMenuOpen(false)}>Request an assessment</Link>
@@ -61,7 +61,7 @@ export default function MarketingSiteShell({ children }: { children: React.React
       <main id="main" className="marketing-main">{children}</main>
       <footer className="marketing-footer">
         <div className="marketing-footer-inner">
-          <Link className="marketing-footer-brand" href="/#top">XSee</Link>
+          <Link className="marketing-footer-brand" href="/#top">Xsee</Link>
           <p>Built for AWS. Deep, not wide.</p>
           <nav aria-label="Footer">
             <Link href="/#about">About</Link>

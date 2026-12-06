@@ -6,9 +6,9 @@ import ScrollProgressBar from "@/components/ScrollProgressBar";
 import GlobalScripts from "@/components/GlobalScripts";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Responding to an AWS incident — XSee",
+  title: "Responding to an AWS incident — Xsee",
   description:
-    "If you are responding to a suspected AWS incident, XSee can help your team map which identities and resources are reachable. Contact our team to discuss.",
+    "If you are responding to a suspected AWS incident, Xsee can help your team map which identities and resources are reachable. Contact our team to discuss.",
   path: "/under-attack",
 });
 
@@ -17,7 +17,7 @@ const CONTACT_URL = "mailto:security@xsee.io?subject=AWS%20incident%20%E2%80%94%
 const STEPS = [
   {
     title: "Contact our team",
-    detail: "Email us with what you can share. We will reply to discuss whether XSee is a fit for your situation.",
+    detail: "Email us with what you can share. We will reply to discuss whether Xsee is a fit for your situation.",
   },
   {
     title: "Connect a read-only IAM role",
@@ -26,11 +26,11 @@ const STEPS = [
   {
     title: "Review reachable paths",
     detail:
-      "XSee maps identities, permissions and network exposure, and labels each step by what was checked. It is not a forensic or intrusion-detection tool.",
+      "Xsee maps identities, permissions and network exposure, and labels each step by what was checked. It is not a forensic or intrusion-detection tool.",
   },
   {
     title: "Your team decides on containment",
-    detail: "XSee does not make changes in your account. Your responders choose and apply any actions.",
+    detail: "Xsee does not make changes in your account. Your responders choose and apply any actions.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function UnderAttackPage() {
           </h1>
 
           <p className="text-lg text-[#475569] mb-10 leading-relaxed text-pretty">
-            XSee can help your team see which identities, permissions and resources are reachable in the affected
+            Xsee can help your team see which identities, permissions and resources are reachable in the affected
             account, using a read-only IAM role. Contact us to discuss your situation.
           </p>
 

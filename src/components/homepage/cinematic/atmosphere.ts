@@ -5,7 +5,7 @@ export type Atmosphere = {
   depth: number;
   /** Electric-blue horizon light from the cloud estate. */
   blue: number;
-  /** XSee magenta key light: verification at work. */
+  /** Xsee magenta key light: verification at work. */
   magenta: number;
   /** Red underglow from the attack path. */
   red: number;

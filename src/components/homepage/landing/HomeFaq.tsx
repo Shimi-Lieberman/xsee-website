@@ -1,28 +1,28 @@
 export const FAQ_ITEMS = [
   {
-    question: "Which cloud environments does XSee support?",
+    question: "Which cloud environments does Xsee support?",
     answer:
-      "XSee currently supports AWS. Contact us to discuss your environment and assessment needs.",
+      "Xsee currently supports AWS. Contact us to discuss your environment and assessment needs.",
   },
   {
-    question: "What is XSee?",
+    question: "What is Xsee?",
     answer:
-      "XSee is a cloud attack validation platform that connects exposures, evaluates attack paths with evidence, and helps security teams prioritize remediation and reassess risk after changes.",
+      "Xsee is a cloud attack validation platform that connects exposures, evaluates attack paths with evidence, and helps security teams prioritize remediation and reassess risk after changes.",
   },
   {
-    question: "What does XSee help teams understand?",
+    question: "What does Xsee help teams understand?",
     answer:
-      "XSee helps teams understand how AWS identities, permissions and network exposures connect, so they can prioritize paths to review.",
+      "Xsee helps teams understand how AWS identities, permissions and network exposures connect, so they can prioritize paths to review.",
   },
   {
-    question: "Does XSee require agents?",
+    question: "Does Xsee require agents?",
     answer:
-      "XSee uses a read-only IAM role for assessment and does not require agents on your workloads.",
+      "Xsee uses a read-only IAM role for assessment and does not require agents on your workloads.",
   },
   {
-    question: "Does XSee make changes in my AWS account?",
+    question: "Does Xsee make changes in my AWS account?",
     answer:
-      "Your team decides on and applies remediation. XSee can reassess the relevant path after a change.",
+      "Your team decides on and applies remediation. Xsee can reassess the relevant path after a change.",
   },
 ] as const;
 

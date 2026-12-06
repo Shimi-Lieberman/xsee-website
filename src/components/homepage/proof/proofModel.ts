@@ -72,7 +72,7 @@ export const CLAIMS: Claim[] = [
     onRoute: true,
     evidence: { type: "Stated assumption", detail: "Code execution in the web-frontend task" },
     supports: "Nothing on its own. This is the stated starting assumption of the path.",
-    uncertainty: "XSee does not claim web-frontend is compromised.",
+    uncertainty: "Xsee does not claim web-frontend is compromised.",
     next: "Review web-frontend exposure to judge whether the assumption is realistic.",
   },
   {
