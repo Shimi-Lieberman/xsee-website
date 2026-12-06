@@ -28,7 +28,7 @@ const STEPS = [
   },
   {
     tag: "Your team",
-    title: "Decides, changes, re-checks",
+    title: "Decides and applies the fix",
     copy: "Xsee does not change your environment. After your team applies a change, Xsee reassesses the same path.",
   },
 ] as const;
