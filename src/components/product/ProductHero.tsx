@@ -58,7 +58,7 @@ export default function ProductHero() {
         <div className="ph-head">
           <div>
             <p className="hp-eyebrow">AWS ATTACK-PATH ASSESSMENT</p>
-            <h1 id="xp-title">See the path. Focus the fix.</h1>
+            <h1 id="xp-title">Cloud risk. Made clear.</h1>
           </div>
           <div className="ph-intro">
             <p>
