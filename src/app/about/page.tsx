@@ -59,7 +59,7 @@ export default function AboutPage() {
                 Xsee shows which AWS attack paths connect, what evidence supports each one, and where the gaps are. Your team picks the next fix and applies it; Xsee reassesses the path afterward.
               </p>
               <p>
-                Founded by Shimi Lieberman, Xsee is built for teams that need to cover more AWS exposure with fewer people, by starting from the paths that connect and the evidence behind them.
+                Founded by Shimi Lieberman, Xsee is built for lean security teams that need clear priorities backed by visible evidence.
               </p>
             </div>
             <ul className="xsee-about-facts">

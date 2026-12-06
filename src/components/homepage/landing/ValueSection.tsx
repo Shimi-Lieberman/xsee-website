@@ -28,7 +28,7 @@ export default function ValueSection() {
         <div className="lp-vx-head">
           <p className="lp-vx-eyebrow">What <span className="brand-name">Xsee</span> gives your team</p>
           <h2 id="lp-value-title" className="lp-vx-title text-balance">
-            Cover more AWS exposure with fewer people.
+            Clear priorities. A stronger next move.
           </h2>
         </div>
 
