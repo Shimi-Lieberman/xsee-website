@@ -48,9 +48,9 @@ export default function UnderAttackPage() {
     <div className="hp-page xsee-product-page min-h-screen">
       <GlobalScripts />
       <HomeNav />
-      <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: 24 }}>
+      <main style={{ background: "#f7f9fc", minHeight: "100vh" }}>
         <div className="page-container-md">
-          <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#b45309" }}>
+          <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#ff4fa8" }}>
             Incident support
           </p>
 
@@ -67,7 +67,7 @@ export default function UnderAttackPage() {
             <a
               href={CONTACT_URL}
               className="flex min-h-11 items-center justify-center gap-2 font-bold text-white px-7 py-3.5 rounded-xl text-base"
-              style={{ background: "#0b1220" }}
+              style={{ background: "#d6006f", color: "#ffffff" }}
             >
               Contact our team
             </a>

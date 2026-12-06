@@ -6,6 +6,7 @@ import "./globals.css";
 import "./xsee-elite.css";
 import "./legal-pages.css";
 import "./polish-v2-foundation.css";
+import "./site-signature.css";
 import ChatWidget from "@/components/ChatWidget";
 import { ClarityInit } from "@/components/ClarityInit";
 import { PostHogProvider } from "@/components/PostHogProvider";

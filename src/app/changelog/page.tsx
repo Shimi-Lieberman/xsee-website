@@ -103,6 +103,9 @@ export default function ChangelogPage() {
             boxSizing: "border-box",
           }}
         >
+          <p style={{ fontFamily: "var(--font-mono, ui-monospace, monospace)", fontSize: 12, letterSpacing: "0.12em", textTransform: "uppercase", color: "#d6006f", margin: "0 0 14px" }}>
+            Shipped
+          </p>
           <h1
             style={{
               color: "#0b1220",

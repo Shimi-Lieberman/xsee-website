@@ -1,0 +1,50 @@
+/* Shared Xsee signature: deep-ink heroes with the aperture symbol as a quiet watermark */
+.xp-hero,
+.xsee-about-page > .xsee-journey-section:first-child {
+  --hp-ink: #ffffff;
+  --hp-ink2: #aab3c5;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #070b14;
+  color: #fff;
+}
+.xp-hero::before,
+.xsee-about-page > .xsee-journey-section:first-child::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: max(-80px, calc((100vw - 1280px) / 2 - 40px));
+  top: auto; bottom: -40px;
+  width: clamp(200px, 24vw, 340px);
+  aspect-ratio: 1;
+  transform: none;
+  background: url("/brand/xsee-symbol.svg") center / contain no-repeat;
+  opacity: 0.07;
+  pointer-events: none;
+}
+.xp-hero h1,
+.xsee-about-title { color: #fff; }
+.xp-hero .hp-eyebrow,
+.xsee-about-page > .xsee-journey-section:first-child .hp-eyebrow {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  color: #ff4fa8;
+  letter-spacing: 0.12em;
+}
+.xp-hero .xp-btn--secondary {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.28);
+}
+.xsee-about-page > .xsee-journey-section:first-child p { color: #aab3c5; }
+.xsee-about-page > .xsee-journey-section:first-child .xsee-about-facts li {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #dfe4ee;
+}
+.xp-hero + .xp-section,
+.xp-hero + .xp-band { margin-top: 0; }
+@media (max-width: 880px) {
+  .xp-hero::before,
+  .xsee-about-page > .xsee-journey-section:first-child::before { opacity: 0.07; right: -120px; }
+}
