@@ -39,21 +39,27 @@ export default function ChatWidget() {
   const onRequestPage = pathname === "/demo";
   const [formInView, setFormInView] = useState(false);
 
-  // On the request page the launcher yields to the form so it can never sit over the submit button.
+  // The launcher yields to the request form, and on small screens to the About access pills,
+  // so it never sits over their content. It returns once they scroll out of view.
   useEffect(() => {
-    if (!onRequestPage) {
+    let selector: string | null = null;
+    if (pathname === "/demo") selector = ".xsee-form-card";
+    else if (pathname === "/about" && window.matchMedia("(max-width: 767px)").matches) {
+      selector = ".xsee-about-facts";
+    }
+    if (!selector) {
       setFormInView(false);
       return;
     }
-    const form = document.querySelector(".xsee-form-card");
-    if (!form) return;
+    const target = document.querySelector(selector);
+    if (!target) return;
     const observer = new IntersectionObserver(
       ([entry]) => setFormInView(entry.isIntersecting),
       { threshold: 0 },
     );
-    observer.observe(form);
+    observer.observe(target);
     return () => observer.disconnect();
-  }, [onRequestPage]);
+  }, [pathname]);
 
   useEffect(() => {
     if (open && messages.length === 0) {
