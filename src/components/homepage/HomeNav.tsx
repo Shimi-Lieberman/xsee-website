@@ -8,14 +8,12 @@ import { Analytics } from "@/lib/analytics";
 import { DEMO_HREF, LOGIN_URL, NAV_LINKS } from "@/lib/navigation";
 
 export default function HomeNav({ initialDark = false }: { initialDark?: boolean }) {
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [darkTone, setDarkTone] = useState(initialDark);
   const dark = darkTone && !menuOpen;
 
   useEffect(() => {
     const onScroll = () => {
-      setScrolled(window.scrollY > 20);
       const probe = 64;
       const dark = Array.from(
         document.querySelectorAll("[data-nav-tone='dark']"),
@@ -60,28 +58,9 @@ export default function HomeNav({ initialDark = false }: { initialDark?: boolean
         className="v2-polish fixed inset-x-0 z-50 transition-all duration-300"
         style={{
           top: 0,
-          backdropFilter:
-            scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
-          WebkitBackdropFilter:
-            scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
-          // When the mobile panel is open the bar must be opaque so it reads as one surface with it.
-          background: menuOpen
-            ? "#FAFBFC"
-            : scrolled
-              ? dark
-                ? "rgba(5, 7, 12, 0.78)"
-                : "rgba(250, 251, 252, 0.9)"
-              : "transparent",
-          borderBottom:
-            scrolled && !menuOpen
-              ? dark
-                ? "1px solid rgba(255, 255, 255, 0.06)"
-                : "1px solid rgba(11, 18, 32, 0.08)"
-              : "1px solid transparent",
-          boxShadow:
-            !dark && (scrolled || menuOpen)
-              ? "0 4px 24px rgba(11, 18, 32, 0.06)"
-              : "none",
+          background: menuOpen || !dark ? "#FAFBFC" : "#070B14",
+          borderBottom: dark && !menuOpen ? "1px solid rgba(255, 255, 255, 0.08)" : "1px solid rgba(11, 18, 32, 0.1)",
+          boxShadow: dark && !menuOpen ? "none" : "0 1px 0 rgba(11, 18, 32, 0.03), 0 6px 16px -10px rgba(11, 18, 32, 0.18)",
         }}
         data-tone={dark ? "dark" : "light"}
       >

@@ -8,6 +8,7 @@ import "./product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import AttackGraphCinematic from "@/components/homepage/AttackGraphCinematic";
 import ProductHeroVisual from "@/components/product/ProductHeroVisual";
+import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
@@ -22,12 +23,6 @@ const FLOW = [
   { n: "02", title: "Inspect", text: "Review connected exposures and the evidence behind each path." },
   { n: "03", title: "Decide", text: "Your team chooses what to fix and applies the changes." },
   { n: "04", title: "Reassess", text: "Check whether the path is closed after the change." },
-];
-
-const LEDGER = [
-  { tag: "obs", label: "Observed", text: "A setting was read from your AWS configuration." },
-  { tag: "sim", label: "Simulated", text: "A permission was evaluated against policy. It shows what is allowed, not that an attack was carried out." },
-  { tag: "unt", label: "Untested", text: "No result is implied. The gap is shown rather than hidden." },
 ];
 
 const RECEIVE = [
@@ -86,9 +81,8 @@ export default function ProductPage() {
           <div className="xp-wrap xp-row">
             <div className="xp-copy">
               <p className="hp-eyebrow">1 · Connected AWS exposures</p>
-              <h2 id="xp-connect">See how separate findings link into one path.</h2>
-              <p>Xsee assesses your AWS environment and shows how individual exposures connect, so you can reason about a path rather than a pile of alerts.</p>
-              <p className="xp-benefit">Benefit: understand which exposures matter together.</p>
+              <h2 id="xp-connect">Understand which exposures matter together.</h2>
+              <p>Xsee assesses your AWS environment and shows how individual exposures link into one path, so you can reason about a path rather than a pile of alerts.</p>
             </div>
             <figure className="xp-figure">
               <div className="xp-visual xp-visual--image">
@@ -111,17 +105,10 @@ export default function ProductPage() {
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">2 · Evidence with clear scope</p>
-              <h2 id="xp-evidence">Know what was observed, simulated or untested.</h2>
+              <h2 id="xp-evidence">See the gaps as clearly as the findings.</h2>
             </div>
-            <dl className="xp-ledger">
-              {LEDGER.map((l) => (
-                <div key={l.label} className="xp-ledger-row">
-                  <dt><em className={`xp-tag xp-tag--${l.tag}`}>{l.label}</em></dt>
-                  <dd>{l.text}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="xp-benefit xp-benefit--plain">Benefit: see the gaps as clearly as the findings.</p>
+            <p className="xp-lede-sm">Every step carries one of three labels. Choose one to see what it means in the sample scenario, and what it does not prove.</p>
+            <EvidenceExplorer />
           </div>
         </section>
 
@@ -129,9 +116,8 @@ export default function ProductPage() {
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">3 · Team-controlled decisions</p>
-              <h2 id="xp-decide">Decide what to fix first. Your team makes the change.</h2>
+              <h2 id="xp-decide">Focus effort without surprise changes.</h2>
               <p>Xsee does not make changes in your AWS account. It gives your team the context to choose a priority and apply remediation through your own process.</p>
-              <p className="xp-benefit">Benefit: focused effort with no surprise changes.</p>
             </div>
             <div className="xp-lanes" role="group" aria-label="Who does what">
               <div className="xp-lane">
@@ -158,7 +144,7 @@ export default function ProductPage() {
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">4 · Post-change reassessment</p>
-              <h2 id="xp-reassess">Check the result after every change.</h2>
+              <h2 id="xp-reassess">Confirm a change did what you intended.</h2>
             </div>
             <div className="xp-compare">
               <div className="xp-compare-col">
@@ -168,22 +154,30 @@ export default function ProductPage() {
                   <li>Permission link</li>
                   <li>Sensitive data store</li>
                 </ol>
-                <p>The connected path is present.</p>
+                <p>Every step connects to the next, so the path is present.</p>
               </div>
               <div className="xp-compare-mid" aria-hidden="true">
                 <span>Your team applies a change</span>
               </div>
               <div className="xp-compare-col xp-compare-col--after">
-                <span className="xp-compare-k">Reassess the same path</span>
+                <span className="xp-compare-k">Reassessment of the same path</span>
                 <ol className="xp-chain xp-chain--open">
                   <li>Public-facing resource</li>
-                  <li>Permission link</li>
-                  <li>Sensitive data store</li>
+                  <li className="xp-changed">
+                    Permission link
+                    <b>Changed</b>
+                  </li>
+                  <li className="xp-detached">Sensitive data store</li>
                 </ol>
-                <p>Xsee checks whether the path has changed.</p>
+                <p>The link no longer connects to the data store, so this path is shown as broken.</p>
               </div>
             </div>
-            <p className="xp-compare-note">Illustrative comparison, not a live result. Benefit: confirm changes did what you intended.</p>
+            <ul className="xp-legend" aria-label="Legend">
+              <li><i className="xp-key xp-key--solid" aria-hidden="true" />Connection present</li>
+              <li><i className="xp-key xp-key--gap" aria-hidden="true" />Connection not present</li>
+              <li><i className="xp-key xp-key--changed" aria-hidden="true" />Step your team changed</li>
+            </ul>
+            <p className="xp-compare-note">Illustrative comparison, not a live result. In a real reassessment, Xsee reports what it finds in your environment.</p>
           </div>
         </section>
 
