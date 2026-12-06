@@ -6,7 +6,8 @@ import "../homepage.css";
 import "./product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import AttackGraphCinematic from "@/components/homepage/AttackGraphCinematic";
-import ProductHeroVisual from "@/components/product/ProductHeroVisual";
+import ProductHero from "@/components/product/ProductHero";
+import "@/components/product/product-hero.css";
 import ConnectedPathDiagram from "@/components/product/ConnectedPathDiagram";
 import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
@@ -36,28 +37,7 @@ export default function ProductPage() {
     <div className="hp-page xsee-product-page min-h-screen">
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
-        <section className="xp-hero" aria-labelledby="xp-title">
-          <div className="xp-wrap xp-hero-grid">
-            <div className="xp-hero-copy">
-              <p className="hp-eyebrow">Product · AWS</p>
-              <h1 id="xp-title">
-                Connected context. Clear priorities. A <span className="xp-serif">confident</span> next fix.
-              </h1>
-              <p className="xp-lede">
-                Xsee links AWS exposures into paths, shows the evidence and gaps behind each one, and points your team to what to fix first. Your team makes every change; Xsee reassesses the path.
-              </p>
-              <div className="xp-actions">
-                <Link href="/demo" className="xp-btn xp-btn--primary">
-                  Book a walkthrough <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-                <a href="#sample-scenario" className="xp-btn xp-btn--secondary">
-                  See a sample scenario
-                </a>
-              </div>
-            </div>
-            <ProductHeroVisual />
-          </div>
-        </section>
+        <ProductHero />
 
         <section className="xp-section xp-section--flow" aria-labelledby="xp-how">
           <div className="xp-wrap">
