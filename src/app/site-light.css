@@ -340,3 +340,26 @@ body .xp-chain--open li:nth-child(2)::before { background: var(--sl-mag); }
 body .xp-legend { color: var(--sl-ink); border-color: var(--sl-line); }
 body .xp-key--solid { border-top-color: var(--sl-mag); }
 body .xp-key--changed { border-color: var(--sl-mag); background: #ffd9ea; }
+
+/* Warm/lilac elevation: no black drop shadows on the light palette */
+body .pr-tour-thumb { box-shadow: 0 14px 30px -20px rgba(120, 70, 170, 0.35); }
+body .pr-story-link { color: var(--sl-ink2); font-size: 13px; }
+body .pr-story-link:hover { color: var(--sl-mag); }
+body .hp { box-shadow: 0 28px 60px -30px rgba(120, 70, 170, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.6) inset; }
+body .elite-loop-card:hover,
+body .case-study-card:hover,
+body .testimonial-card:hover,
+body .home-certificate-card,
+body .pe-insp,
+body .apd-node,
+body .apd-node.is-selected { box-shadow: 0 18px 40px -26px rgba(120, 70, 170, 0.3); }
+body .xsee-founder-film { box-shadow: 0 24px 50px -32px rgba(120, 70, 170, 0.3); }
+body .sx-note,
+body .xsee-demo-page .xsee-request-copy,
+body .free-scan-form-section .form-box { box-shadow: 0 24px 50px -34px rgba(120, 70, 170, 0.28); }
+
+/* Secondary buttons and ledes on light heroes, any page */
+body .xp-btn--secondary,
+body .xp-hero .xp-btn--secondary { background: #fff; color: var(--sl-ink); border-color: var(--sl-line); }
+body .xp-btn--secondary:hover { border-color: var(--sl-mag); color: var(--sl-mag); }
+body .xp-lede { color: var(--sl-ink2); }

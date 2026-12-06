@@ -11,6 +11,7 @@ import FounderSection from "@/components/homepage/FounderSection";
 import HomeFaq from "@/components/homepage/landing/HomeFaq";
 import ClosingInvite from "@/components/homepage/landing/ClosingInvite";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -65,8 +66,11 @@ export default function Home() {
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <PrismHero />
+        <SignalBridge focus={0} />
         <ProductStory />
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} />
         <ValueSection />
+        <SignalBridge quiet />
         <FounderSection />
         <HomeFaq />
         <ClosingInvite />

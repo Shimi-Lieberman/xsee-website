@@ -11,6 +11,7 @@ import "@/components/product/product-hero.css";
 import ConnectedPathDiagram from "@/components/product/ConnectedPathDiagram";
 import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 
 export const metadata: Metadata = pageMetadata({
   title: "Xsee Product | AWS Attack-Path Assessment",
@@ -38,6 +39,7 @@ export default function ProductPage() {
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <ProductHero />
+        <SignalBridge focus={0} />
 
         <section className="xp-section xp-section--flow" aria-labelledby="xp-how">
           <div className="xp-wrap">
@@ -68,6 +70,7 @@ export default function ProductPage() {
           </div>
         </section>
 
+        <SignalBridge steps={["Connect", "Inspect"]} focus={1} />
         <section className="xp-section" aria-labelledby="xp-evidence">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
@@ -79,6 +82,7 @@ export default function ProductPage() {
           </div>
         </section>
 
+        <SignalBridge steps={["Inspect", "Decide"]} focus={1} />
         <section className="xp-section xp-section--tint" aria-labelledby="xp-decide">
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
@@ -107,6 +111,7 @@ export default function ProductPage() {
           </div>
         </section>
 
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} />
         <section className="xp-band xp-band--navy" aria-labelledby="xp-reassess">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
