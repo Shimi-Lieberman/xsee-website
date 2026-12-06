@@ -32,7 +32,6 @@ export default function HomeFaq() {
       id="faq"
       className="lp-value lp-faq"
       aria-labelledby="lp-faq-title"
-      data-nav-tone="dark"
     >
       <div className="lp-value-inner">
         <div className="lp-value-head">

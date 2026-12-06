@@ -19,7 +19,6 @@ export default function PrismHero() {
       id="top"
       className="pr-hero"
       aria-labelledby="pr-hero-title"
-      data-nav-tone="dark"
     >
       <div className="pr-hero-glow" aria-hidden="true" />
       <div className="pr-hero-grid">

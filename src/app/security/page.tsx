@@ -46,7 +46,7 @@ export default function SecurityPage() {
                 </Link>
               </div>
             </div>
-            <aside className="sx-note" style={{ background: "#0a1226", borderColor: "#1d2a4d" }} aria-label="Current scope">
+            <aside className="sx-note" aria-label="Current scope">
               <h3>Current scope</h3>
               <p>
                 Xsee currently supports AWS. If your team needs a narrower access scope, contact us before onboarding and we will work through it with you.

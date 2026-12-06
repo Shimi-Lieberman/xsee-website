@@ -1,0 +1,342 @@
+/*
+ * Site-wide light editorial pass. The /product hero is the reference:
+ * warm ivory -> blush -> soft lilac, ink text, restrained magenta.
+ * Loaded after every other stylesheet so these rules win at equal specificity.
+ */
+:root {
+  --sl-ivory: #fffaf7;
+  --sl-blush: #fdeff1;
+  --sl-blush-2: #fbe3ea;
+  --sl-lilac: #f1ecfb;
+  --sl-ink: #0b1220;
+  --sl-ink2: #444b5c;
+  --sl-ink3: #5d6577;
+  --sl-line: rgba(11, 18, 32, 0.12);
+  --sl-mag: #b8005f;
+  --sl-mag-soft: #fbd6e6;
+}
+
+/* Film tokens used by about / security / free-scan / vs-wiz now resolve to light values. */
+body .hp-page {
+  --film-void: var(--sl-ivory);
+  --film-panel: #ffffff;
+  --film-ink: var(--sl-ink);
+  --film-ink2: var(--sl-ink2);
+  --film-ink3: var(--sl-ink3);
+  --film-line: var(--sl-line);
+  --film-line-strong: rgba(11, 18, 32, 0.2);
+  --film-magenta: var(--sl-mag);
+  background: var(--sl-ivory);
+}
+body .hp-page .xsee-journey-section,
+body .hp-page .xsee-outcomes-section,
+body .hp-page .xsee-security-section,
+body .hp-page .xsee-pilot-section,
+body .hp-page .apd {
+  background: linear-gradient(180deg, var(--sl-ivory) 0%, var(--sl-blush) 100%);
+  color: var(--sl-ink);
+}
+body .hp-page .xsee-journey-section::before,
+body .hp-page .apd::before {
+  display: none;
+}
+
+/* Homepage tokens */
+body .lp-root {
+  --lp-bg: var(--sl-ivory);
+  --lp-surface: #ffffff;
+  --lp-ink: var(--sl-ink);
+  --lp-ink2: var(--sl-ink2);
+  --lp-line: var(--sl-line);
+  --lp-accent: var(--sl-mag);
+  background: var(--sl-ivory);
+  color: var(--sl-ink);
+}
+body .lp-root .lp-faq,
+body .lp-root .lp-closing {
+  background: var(--sl-ivory);
+}
+body .lp-root .lp-closing {
+  background: linear-gradient(180deg, var(--sl-blush) 0%, var(--sl-lilac) 100%);
+  border-top: 1px solid var(--sl-line);
+}
+body .lp-root .lp-closing-title,
+body .lp-root .lp-value-title,
+body .lp-root .lp-value-item h3 {
+  color: var(--sl-ink);
+}
+body .lp-root .lp-eyebrow {
+  color: var(--sl-mag);
+}
+body .lp-root .lp-btn--primary,
+body .lp-btn--primary {
+  background: var(--sl-mag);
+  border-color: var(--sl-mag);
+  color: #fff;
+  box-shadow: 0 8px 22px -10px rgba(184, 0, 95, 0.55);
+}
+
+/* Home hero: light, same palette as /product */
+body .pr-hero {
+  background: linear-gradient(180deg, var(--sl-ivory) 0%, var(--sl-blush) 100%);
+  color: var(--sl-ink);
+  border-bottom: 1px solid var(--sl-line);
+}
+body .pr-hero-glow {
+  background:
+    radial-gradient(ellipse at 84% 30%, rgba(184, 0, 95, 0.1), transparent 55%),
+    radial-gradient(ellipse at 6% 4%, rgba(125, 90, 220, 0.12), transparent 48%);
+}
+body .pr-kicker {
+  color: var(--sl-ink2);
+}
+body .pr-kicker > span {
+  background: var(--sl-mag);
+  box-shadow: none;
+}
+body .pr-hero h1 {
+  color: var(--sl-ink);
+}
+body .pr-hero h1 > span {
+  color: var(--sl-mag);
+}
+body .pr-hero-description {
+  color: var(--sl-ink2);
+}
+body .pr-button-primary {
+  background: var(--sl-mag);
+  border-color: var(--sl-mag);
+  box-shadow: 0 10px 24px -12px rgba(184, 0, 95, 0.6);
+}
+body .pr-button-secondary {
+  background: #fff;
+  border: 1px solid var(--sl-line);
+  color: var(--sl-ink);
+}
+body .pr-button-secondary:hover {
+  border-color: var(--sl-mag);
+}
+body .pr-hero-assurance {
+  color: var(--sl-ink2);
+  font-size: 13px;
+}
+body .pr-hero-assurance svg {
+  color: var(--sl-mag);
+}
+body .pr-product-topline {
+  color: var(--sl-ink2);
+}
+body .pr-tour-thumb {
+  background: #fff;
+  border: 1px solid var(--sl-line);
+  color: var(--sl-ink);
+}
+body .pr-tour-thumb:hover {
+  background: var(--sl-blush);
+  border-color: var(--sl-mag);
+}
+body .pr-tour-text small {
+  color: var(--sl-ink3);
+}
+
+/* Founder */
+body .xsee-founder-section {
+  --founder-navy: var(--sl-lilac);
+  --founder-panel: #ffffff;
+  --founder-white: var(--sl-ink);
+  --founder-muted: var(--sl-ink2);
+  --founder-accent: var(--sl-mag);
+  background: linear-gradient(180deg, var(--sl-lilac) 0%, var(--sl-ivory) 100%);
+  border-bottom: 1px solid var(--sl-line);
+  color: var(--sl-ink);
+}
+body .xsee-founder-section h2,
+body .xsee-founder-identity strong {
+  color: var(--sl-ink);
+}
+body .xsee-founder-section .xsee-founder-description,
+body .xsee-founder-identity span {
+  color: var(--sl-ink2);
+}
+body .xsee-founder-film {
+  border: 1px solid var(--sl-line);
+  background: #fff;
+  box-shadow: 0 30px 60px -36px rgba(11, 18, 32, 0.35);
+}
+body .xsee-founder-film figcaption {
+  color: var(--sl-ink2);
+  background: #fff;
+}
+
+/* Shared marketing page bands (product / security / free-scan) */
+body .xp-band--navy {
+  background: linear-gradient(180deg, var(--sl-lilac) 0%, var(--sl-blush) 100%);
+  color: var(--sl-ink);
+  --xp-sim: var(--sl-mag);
+}
+body .xp-band--navy .hp-eyebrow {
+  color: var(--sl-mag);
+}
+body .xp-band--navy h2,
+body .xp-band--navy .xp-copy h2,
+body .xp-band--navy .xp-head h2 {
+  color: var(--sl-ink);
+}
+body .xp-band--navy .xp-copy p,
+body .xp-band--navy .xp-caption,
+body .xp-band--navy .xp-caption strong {
+  color: var(--sl-ink2);
+}
+body .xp-band--navy .xp-benefit {
+  color: var(--sl-ink);
+}
+body .sx-note {
+  background: #fff;
+  border: 1px solid var(--sl-line);
+  box-shadow: 0 24px 50px -34px rgba(11, 18, 32, 0.3);
+}
+body .sx-note h3 {
+  color: var(--sl-mag);
+}
+body .sx-note p {
+  color: var(--sl-ink);
+}
+body .xp-hero {
+  background: linear-gradient(180deg, var(--sl-ivory) 0%, var(--sl-blush) 100%);
+}
+body .xp-hero h1 {
+  color: var(--sl-ink);
+  font-weight: 640;
+}
+body .xp-serif {
+  font-family: inherit;
+  font-style: normal;
+  color: var(--sl-mag);
+}
+
+/* Footer is light everywhere. */
+body footer {
+  background: var(--sl-lilac) !important;
+}
+
+/* Alongside / vs-wiz */
+body .alongside-hero {
+  background: linear-gradient(180deg, var(--sl-ivory) 0%, var(--sl-blush) 100%);
+  color: var(--sl-ink);
+}
+
+/* Focus visibility on light surfaces */
+body a:focus-visible,
+body button:focus-visible,
+body [role="tab"]:focus-visible {
+  outline: 3px solid var(--sl-mag);
+  outline-offset: 3px;
+}
+
+/* Demo request panel */
+body .xsee-demo-page .xsee-request-copy {
+  background: linear-gradient(180deg, #ffffff 0%, var(--sl-blush) 100%);
+  border: 1px solid var(--sl-line);
+  color: var(--sl-ink);
+  box-shadow: 0 30px 60px -38px rgba(11, 18, 32, 0.3);
+}
+body .xsee-demo-page .xsee-request-copy .hp-eyebrow,
+body .xsee-demo-page .xsee-request-expect h2,
+body .xsee-demo-page .xsee-request-stages span { color: var(--sl-mag); }
+body .xsee-demo-page .xsee-request-copy h1 { color: var(--sl-ink); }
+body .xsee-demo-page .xsee-request-copy > p:not(.hp-eyebrow),
+body .xsee-demo-page .xsee-request-expect p { color: var(--sl-ink2); }
+body .xsee-demo-page .xsee-request-expect ul,
+body .xsee-demo-page .xsee-request-stages { color: var(--sl-ink); border-color: var(--sl-line); }
+body .xsee-demo-page .xsee-request-expect li { border-color: var(--sl-line); }
+body .xsee-demo-page .xsee-request-stages span { border-color: rgba(184, 0, 95, 0.4); }
+
+/* Free-scan form band + card */
+body .free-scan-form-section,
+body .sec-navy.free-scan-form-section {
+  background: linear-gradient(180deg, var(--sl-lilac) 0%, var(--sl-blush) 100%);
+  color: var(--sl-ink);
+}
+body .free-scan-form-section .form-box {
+  background: #fff;
+  border: 1px solid var(--sl-line);
+  box-shadow: 0 30px 60px -38px rgba(11, 18, 32, 0.3);
+}
+body .free-scan-form-section .form-box h2,
+body .free-scan-form-section .form-box h3 { color: var(--sl-ink); }
+body .free-scan-form-section .form-label { color: var(--sl-ink2); }
+body .free-scan-form-section input {
+  border: 1px solid var(--sl-line);
+}
+body .free-scan-form-section .free-scan-note,
+body .free-scan-form-sub { color: var(--sl-ink2); }
+body .free-scan-form-section [class*="trust"],
+body .free-scan-form-section .form-box p { color: var(--sl-ink2); }
+body .free-scan-form-section .form-box button[type="submit"],
+body .free-scan-form-section .form-box button[type="submit"] * { color: #fff; }
+
+/* Hero leads, secondary buttons and kickers on light heroes */
+body .xp-hero p.xp-lede,
+body .xp-hero p { color: var(--sl-ink2); }
+body .xp-hero .xp-btn--secondary {
+  background: #fff;
+  color: var(--sl-ink);
+  border-color: var(--sl-line);
+}
+body .xp-hero .hp-eyebrow,
+body .xp-hero p.hp-eyebrow { color: var(--sl-mag); }
+
+/* vs-wiz */
+body .alongside-hero,
+body .alongside-flow { background: var(--sl-blush); color: var(--sl-ink); }
+body .alongside-flow { background: linear-gradient(180deg, var(--sl-blush) 0%, var(--sl-lilac) 100%); }
+body .alongside-title { color: var(--sl-ink); }
+body .alongside-label { color: var(--sl-mag); }
+body .alongside-lede,
+body .alongside-step p { color: var(--sl-ink2); }
+body .alongside-note { color: var(--sl-ink3); }
+body .alongside-step { background: #fff; border-color: var(--sl-line); }
+body .alongside-step.is-xsee { border-color: var(--sl-mag); background: #fff0f6; }
+body .alongside-step-tag { color: var(--sl-ink3); }
+body .alongside-step.is-xsee .alongside-step-tag { color: var(--sl-mag); }
+body .alongside-step h3 { color: var(--sl-ink); }
+
+/* Product: closing panel and team lane */
+body .xp-close {
+  background: linear-gradient(180deg, #ffffff 0%, var(--sl-blush-2) 100%);
+  color: var(--sl-ink);
+  border: 1px solid var(--sl-line);
+}
+body .xp-close h2 { color: var(--sl-ink); }
+body .xp-close p { color: var(--sl-ink2); }
+body .xp-close .xp-btn--primary { background: var(--sl-mag); border-color: var(--sl-mag); color: #fff; }
+body .xp-close .xp-btn--secondary { color: var(--sl-ink); border-color: var(--sl-line); background: #fff; }
+body .xp-lane--team { background: var(--sl-lilac); color: var(--sl-ink); }
+body .xp-lane--team h3 { color: var(--sl-mag); }
+body .xp-lane--team li { border-color: var(--sl-line); }
+
+/* Product: diagram internals that were drawn for a navy band */
+body .xp-band--navy { --xp-line-d: rgba(11, 18, 32, 0.16); }
+body .cp-kind, body .cp-note, body .cp-caption { color: var(--sl-ink2); }
+body .cp-name, body .cp-detail strong { color: var(--sl-ink); }
+body .cp-detail { color: var(--sl-ink); }
+body .cp-faint { color: var(--sl-ink3); border-color: var(--sl-line); }
+body .cp-tag--obs { background: #e0f4ea; color: #0b5d36; }
+body .cp-tag--sim { background: #fbd6e6; color: #8a0047; }
+body .cp-tag--unt { background: #e8eaf0; color: #3c4456; }
+body .xp-compare-col { background: #fff; border-color: var(--sl-line); }
+body .xp-compare-col--after { background: #fff0f6; border-color: rgba(184, 0, 95, 0.45); }
+body .xp-compare-k { color: var(--sl-mag); }
+body .xp-compare-col p, body .xp-compare-mid span, body .xp-compare-note { color: var(--sl-ink2); }
+body .xp-detached { color: var(--sl-ink3); }
+body .xp-band--navy .hp-eyebrow { color: var(--sl-mag); }
+
+/* Product: reassessment chain + legend */
+body .xp-chain li { background: #fff; border-color: var(--sl-line); color: var(--sl-ink); }
+body .xp-changed { background: #ffd9ea !important; border-color: var(--sl-mag) !important; }
+body .xp-changed b { background: var(--sl-mag); color: #fff; }
+body .xp-chain li + li::before { background: var(--sl-mag); }
+body .xp-chain--open li:nth-child(2)::before { background: var(--sl-mag); }
+body .xp-legend { color: var(--sl-ink); border-color: var(--sl-line); }
+body .xp-key--solid { border-top-color: var(--sl-mag); }
+body .xp-key--changed { border-color: var(--sl-mag); background: #ffd9ea; }

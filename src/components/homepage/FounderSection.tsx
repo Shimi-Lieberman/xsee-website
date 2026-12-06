@@ -6,7 +6,6 @@ export default function FounderSection() {
       id="founder"
       className="xsee-founder-section"
       aria-labelledby="xsee-founder-heading"
-      data-nav-tone="dark"
     >
       <div className="xsee-founder-inner">
         <div className="xsee-founder-intro">

@@ -6,7 +6,7 @@ import { Analytics } from "@/lib/analytics";
 
 export default function ClosingInvite() {
   return (
-    <section className="lp-closing" aria-labelledby="lp-closing-title" data-nav-tone="dark">
+    <section className="lp-closing" aria-labelledby="lp-closing-title">
       <h2 id="lp-closing-title" className="lp-closing-title text-balance">
         See Xsee with your team.
       </h2>

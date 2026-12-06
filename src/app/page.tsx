@@ -62,7 +62,7 @@ export default function Home() {
           __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
         }}
       />
-      <HomeNav initialDark />
+      <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <PrismHero />
         <ProductStory />
@@ -70,9 +70,7 @@ export default function Home() {
         <FounderSection />
         <HomeFaq />
         <ClosingInvite />
-        <div className="hp-film-credits" data-nav-tone="dark">
-          <Footer />
-        </div>
+        <Footer />
       </main>
     </div>
   );

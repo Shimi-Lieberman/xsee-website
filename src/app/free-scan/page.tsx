@@ -177,9 +177,9 @@ export default function FreeScanPage() {
                   </button>
                   <div
                     className="mt-3 flex items-start justify-center gap-2 text-center"
-                    style={{ fontSize: 13, color: "rgba(255,255,255,0.7)", lineHeight: 1.5 }}
+                    style={{ fontSize: 13, color: "#444b5c", lineHeight: 1.5 }}
                   >
-                    <ShieldCheck size={12} color="#4ade80" className="mt-0.5 shrink-0" aria-hidden />
+                    <ShieldCheck size={12} color="#0b5d36" className="mt-0.5 shrink-0" aria-hidden />
                     <span>You control access and can revoke it at any time.</span>
                   </div>
                   <p className="free-scan-note mt-4">
