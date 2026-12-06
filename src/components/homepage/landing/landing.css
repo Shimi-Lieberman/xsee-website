@@ -253,7 +253,7 @@
 }
 .lp-closing-title { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 650; }
 .lp-closing-lede { margin: 0 0 6px; max-width: 40ch; font-size: 17px; line-height: 1.55; color: var(--lp-ink2); }
-@media (min-width: 900px) { .lp-closing { padding: 112px 40px; } }
+@media (min-width: 900px) { .lp-closing { padding: 80px 40px; } }
 
 /* Compact footer on the homepage */
 .lp-root footer .ft-grid { padding-top: 40px !important; padding-bottom: 24px !important; gap: 28px !important; }
