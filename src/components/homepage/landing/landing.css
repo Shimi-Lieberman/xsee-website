@@ -275,3 +275,65 @@
   .lp-faq { padding-top: 0; }
   .lp-value-list.lp-faq-list { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Value: warm editorial section with original Xsee line illustrations */
+.lp-vx {
+  padding: 72px 24px;
+  background: #fbf3ef;
+  color: #0b1220;
+  border-top: 1px solid #f0dcd6;
+  border-bottom: 1px solid #f0dcd6;
+}
+.lp-vx-inner { display: flex; flex-direction: column; gap: 40px; max-width: 1120px; margin: 0 auto; }
+.lp-vx-head { display: flex; flex-direction: column; gap: 14px; }
+.lp-vx-eyebrow {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b0005f;
+}
+.lp-vx-title {
+  margin: 0;
+  max-width: 20ch;
+  font-size: clamp(1.875rem, 5vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 650;
+  color: #0b1220;
+}
+.lp-vx-list { display: flex; flex-direction: column; gap: 40px; margin: 0; padding: 0; list-style: none; }
+.lp-vx-item { display: flex; flex-direction: column; gap: 20px; }
+.lp-vx-art { width: 100%; max-width: 440px; }
+.lp-vx-svg { display: block; width: 100%; height: auto; }
+.lp-vx-copy { display: flex; flex-direction: column; gap: 10px; max-width: 46ch; }
+.lp-vx-copy h3 { margin: 0; font-size: 22px; line-height: 1.25; font-weight: 650; color: #0b1220; }
+.lp-vx-copy p { margin: 0; font-size: 17px; line-height: 1.6; color: #3a4658; }
+.lp-vx-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #0b1220;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+.lp-vx-link:hover { transform: translateY(-1px); }
+.lp-vx-link:focus-visible { outline: 2px solid #d4006e; outline-offset: 3px; }
+@media (min-width: 900px) {
+  .lp-vx { padding: 112px 40px; }
+  .lp-vx-inner { gap: 64px; }
+  .lp-vx-list { gap: 72px; }
+  .lp-vx-item { flex-direction: row; align-items: center; gap: 72px; }
+  .lp-vx-item:nth-child(even) { flex-direction: row-reverse; }
+  .lp-vx-item:nth-child(2) { padding-left: 48px; }
+  .lp-vx-art { flex: 0 0 440px; }
+  .lp-vx-copy { flex: 1; }
+}

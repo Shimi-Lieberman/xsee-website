@@ -61,11 +61,11 @@
 @media (max-width: 880px) {
   .xsee-about-page > .xsee-journey-section:first-child::before,
   .xp-hero::before {
-    top: 16px;
+    top: 8px;
     bottom: auto;
-    right: -72px;
+    right: -150px;
     width: 180px;
-    opacity: 0.05;
+    opacity: 0.045;
   }
 }
 
