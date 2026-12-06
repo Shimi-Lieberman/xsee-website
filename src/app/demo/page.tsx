@@ -10,7 +10,7 @@ import { PILOT_STAGES } from "@/components/homepage/PilotSection";
 export const metadata: Metadata = pageMetadata({
   title: "Book a walkthrough — Xsee",
   description:
-    "Book an Xsee walkthrough or discuss a focused pilot in your AWS environment.",
+    "Book a walkthrough of Xsee's AWS attack-path assessment, or discuss a focused pilot with your team.",
   path: "/demo",
 });
 
@@ -37,7 +37,7 @@ export default async function DemoPage({
               <p>
                 {isPilot
                   ? "Tell us what your team wants to validate. We'll use it to start the scoping conversation."
-                  : "Share a little about your team and what you want to evaluate. The Xsee team will follow up by email."}
+                  : "Tell us about your team and the AWS questions you want answered. The Xsee team follows up by email."}
               </p>
               {isPilot ? (
                 <ol className="xsee-request-stages">

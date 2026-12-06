@@ -11,7 +11,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Xsee alongside your existing cloud security tooling",
   description:
-    "Keep the tools your team already uses. Xsee adds an evidence-labeled assessment of connected AWS exposures, with your team in control of every change.",
+    "Keep the tools your team already uses. Xsee adds an evidence-labeled AWS attack-path assessment of connected exposures, with your team in control of every change.",
   robots: { index: false, follow: false },
 };
 
@@ -43,8 +43,7 @@ export default function AlongsidePage() {
             <p className="alongside-label">Alongside your tooling</p>
             <h1 className="alongside-title text-balance">Keep your tools. Add the path view.</h1>
             <p className="alongside-lede text-pretty">
-              Xsee is a focused AWS assessment. It does not replace the cloud security tools your team already runs. It
-              adds one thing: how separate exposures connect, with evidence you can inspect.
+              Xsee is a focused AWS attack-path assessment. It does not replace the cloud security tools your team already runs. It adds one thing: how separate exposures connect, with the evidence and gaps behind each path.
             </p>
           </div>
         </section>

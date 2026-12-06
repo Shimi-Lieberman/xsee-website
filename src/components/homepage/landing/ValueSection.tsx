@@ -6,17 +6,17 @@ import { ConnectedArt, EvidenceArt, ReassessArt } from "./ValueArt";
 const POINTS = [
   {
     title: "Understand connected exposures.",
-    body: "Xsee shows how individual AWS exposures link together, so priorities reflect what can be reached.",
+    body: "Xsee links individual AWS exposures into one path, so you rank what connects instead of a pile of alerts.",
     Art: ConnectedArt,
   },
   {
     title: "Prioritize with evidence.",
-    body: "Each path includes the evidence behind it, with any gaps clearly marked.",
+    body: "Each path shows the evidence behind it and marks the gaps, so a small team knows what to fix first.",
     Art: EvidenceArt,
   },
   {
     title: "Reassess after a change.",
-    body: "After your team applies a fix, Xsee reassesses the relevant path and records the result.",
+    body: "Your team applies the fix. Xsee reassesses the path and records what changed.",
     Art: ReassessArt,
   },
 ];
@@ -28,7 +28,7 @@ export default function ValueSection() {
         <div className="lp-vx-head">
           <p className="lp-vx-eyebrow">What <span className="brand-name">Xsee</span> gives your team</p>
           <h2 id="lp-value-title" className="lp-vx-title text-balance">
-            Clear decisions about which paths to close.
+            Cover more AWS exposure with fewer people.
           </h2>
         </div>
 

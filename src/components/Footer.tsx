@@ -17,7 +17,7 @@ export default function Footer() {
         <div>
           <BrandLogo href="/" tone="auto" height={36} tagline className="mb-5" />
           <p className="text-base leading-relaxed max-w-md mb-5 text-[#3A4658]">
-            Xsee is a cloud attack validation platform.
+            AWS attack-path assessment for lean security teams.
           </p>
           <Link
             href="/security"

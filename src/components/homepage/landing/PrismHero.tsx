@@ -1,8 +1,7 @@
 "use client";
-import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { ArrowRight, ArrowUpRight, Play, ShieldCheck } from "lucide-react";
+import { ArrowRight, Play, ShieldCheck } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
 import HeroPathArt from "./HeroPathArt";
 import FilmDialog from "../film/FilmDialog";
@@ -26,38 +25,35 @@ export default function PrismHero() {
       <div className="pr-hero-grid">
         <div className="pr-hero-copy">
           <p className="pr-kicker">
-            <span /> Cloud Attack Validation Platform
+            <span /> AWS attack-path assessment
           </p>
           <h1 id="pr-hero-title">
-            See the path.
+            Small team.
             <br />
-            <span>
-              Know your
-              <br className="pr-title-break" /> next move.
-            </span>
+            <span>Bigger security impact.</span>
           </h1>
           <p className="pr-hero-description">
-            Xsee is a cloud attack validation platform for AWS. Connect
-            exposures, inspect the evidence, decide what to fix first, and
-            reassess after your team makes changes.
+            Connect AWS exposures, inspect the evidence and gaps, and focus your
+            next fix. Your team makes the change; Xsee reassesses the path.
           </p>
           <div className="pr-hero-actions">
+            <a
+              className="pr-button pr-button-primary"
+              href="#product-story"
+              onClick={() => Analytics.ctaClicked("hero", "explore_sample_path")}
+            >
+              Explore a sample path{" "}
+              <ArrowRight size={17} aria-hidden="true" />
+            </a>
             <button
               type="button"
-              className="pr-button pr-button-primary"
+              className="pr-button pr-button-secondary"
               onClick={watch}
               aria-haspopup="dialog"
             >
-              <Play size={16} fill="currentColor" aria-hidden="true" /> Watch
+              <Play size={15} fill="currentColor" aria-hidden="true" /> Watch
               product tour <span>0:42</span>
             </button>
-            <Link
-              className="pr-button pr-button-secondary"
-              href="/demo"
-              onClick={() => Analytics.ctaClicked("hero", "book_walkthrough")}
-            >
-              Book a walkthrough <ArrowUpRight size={17} aria-hidden="true" />
-            </Link>
           </div>
           <div className="pr-hero-assurance">
             <ShieldCheck size={15} aria-hidden="true" />
@@ -96,7 +92,7 @@ export default function PrismHero() {
         </div>
       </div>
       <a href="#product-story" className="pr-story-link">
-        Follow one connected story <ArrowRight size={15} aria-hidden="true" />
+        Follow one sample path <ArrowRight size={15} aria-hidden="true" />
       </a>
       <FilmDialog open={open} onClose={() => setOpen(false)} />
     </section>

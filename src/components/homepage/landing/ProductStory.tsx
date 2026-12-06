@@ -31,7 +31,7 @@ const STEPS = [
     body: "Review the policy observation and permission simulation behind the route. Keep the gap visible: permission to perform an action is not proof that an attacker successfully performed it.",
     focus: "The evidence",
     takeaway:
-      "Configuration observed. Permission simulated. Runtime execution untested.",
+      "Configuration observed. Permission simulated. Runtime conditions untested.",
   },
   {
     label: "Review the fix",
@@ -43,11 +43,11 @@ const STEPS = [
       "A proposed change, with its tradeoffs visible. Your team remains in control.",
   },
   {
-    label: "Verify the outcome",
+    label: "Reassess the path",
     icon: ShieldCheck,
-    title: "A proposed fix is the start of verification.",
+    title: "Your team changes it. Xsee reassesses the path.",
     body: "After your team changes the policy, reassess the relevant path. Record what was checked, what changed, and anything still unresolved before treating the work as complete.",
-    focus: "The outcome",
+    focus: "The reassessment",
     takeaway: "This example is awaiting reassessment. Closure is not assumed.",
   },
 ];
@@ -71,7 +71,7 @@ export default function ProductStory() {
     >
       <div className="pr-section-inner">
         <div className="pr-section-heading">
-          <p className="pr-kicker">One path. A clearer decision.</p>
+          <p className="pr-kicker">One sample path. Four steps.</p>
           <h2 id="pr-story-title">
             From connected permissions
             <br />
@@ -196,7 +196,7 @@ export default function ProductStory() {
                       <CircleHelp size={17} aria-hidden="true" />
                     </span>
                     <div>
-                      <strong>Successful runtime execution</strong>
+                      <strong>Runtime conditions</strong>
                       <small>Additional conditions require investigation</small>
                     </div>
                     <span className="pr-status pr-status-pending">

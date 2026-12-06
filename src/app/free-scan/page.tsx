@@ -58,11 +58,10 @@ export default function FreeScanPage() {
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xp-hero" aria-labelledby="fs-title">
           <div className="xp-wrap">
-            <p className="hp-eyebrow">Free attack-path assessment</p>
-            <h1 id="fs-title">Request your free attack-path assessment.</h1>
+            <p className="hp-eyebrow">Free AWS attack-path assessment</p>
+            <h1 id="fs-title">Request your free AWS attack-path assessment.</h1>
             <p className="xp-lede">
-              Tell us about your team. We review scope and access with you first, then our team runs the assessment and
-              sends you a ranked report.
+              Tell us about your team. We agree scope and access with you first, then run the assessment and send a ranked report of connected paths and their evidence.
             </p>
           </div>
         </section>

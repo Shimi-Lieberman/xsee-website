@@ -12,7 +12,7 @@ import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Xsee Product | AWS Attack-Path Validation",
+  title: "Xsee Product | AWS Attack-Path Assessment",
   description:
     "From connected AWS exposures to an informed next step. Xsee shows the evidence behind each path, leaves remediation decisions to your team, and reassesses after changes.",
   path: "/product",
@@ -41,10 +41,10 @@ export default function ProductPage() {
             <div className="xp-hero-copy">
               <p className="hp-eyebrow">Product · AWS</p>
               <h1 id="xp-title">
-                From connected exposures to an <span className="xp-serif">informed</span> next step.
+                Connected context. Clear priorities. A <span className="xp-serif">confident</span> next fix.
               </h1>
               <p className="xp-lede">
-                Xsee helps security teams understand how AWS exposures connect, see the evidence behind each path, and decide what to fix first. Your team stays in control of every change.
+                Xsee links AWS exposures into paths, shows the evidence and gaps behind each one, and points your team to what to fix first. Your team makes every change; Xsee reassesses the path.
               </p>
               <div className="xp-actions">
                 <Link href="/demo" className="xp-btn xp-btn--primary">
@@ -63,7 +63,7 @@ export default function ProductPage() {
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">How it works</p>
-              <h2 id="xp-how">Four steps, one connected story.</h2>
+              <h2 id="xp-how">Four steps, one sample path.</h2>
             </div>
             <ol className="xp-flow">
               {FLOW.map((s) => (
@@ -131,7 +131,7 @@ export default function ProductPage() {
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">4 · Post-change reassessment</p>
-              <h2 id="xp-reassess">Confirm a change did what you intended.</h2>
+              <h2 id="xp-reassess">Reassess the path after your team changes it.</h2>
             </div>
             <div className="xp-compare">
               <div className="xp-compare-col">
@@ -172,7 +172,7 @@ export default function ProductPage() {
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">What teams receive</p>
-              <h2 id="xp-receive">Clear outputs your team can act on.</h2>
+              <h2 id="xp-receive">Outputs a small team can act on.</h2>
             </div>
             <ul className="xp-receive">
               {RECEIVE.map((r) => (

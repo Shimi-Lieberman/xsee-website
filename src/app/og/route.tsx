@@ -27,7 +27,7 @@ export async function GET() {
             From connected exposures to an informed next step.
           </div>
           <div style={{ fontSize: "28px", color: "#A9B1C3" }}>
-            AWS attack-path validation with evidence your team can act on.
+            AWS attack-path assessment. Small team, bigger security impact.
           </div>
         </div>
         <div style={{ display: "flex", height: "4px", width: "120px", background: "#FF1B8D" }} />

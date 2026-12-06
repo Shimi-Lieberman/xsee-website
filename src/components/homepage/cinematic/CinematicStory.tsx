@@ -128,7 +128,7 @@ export default function CinematicStory() {
                 <span className="cs-h1-line">Attack paths are</span> <span className="cs-h1-line">just the beginning.</span>
               </h1>
               <p className="cs-support text-pretty">
-                Discover what matters. Prove what is reachable. Act with confidence. Verify the outcome.
+                Discover what matters. Prove what is reachable. Act with confidence. Reassess the path.
               </p>
               <div className="cs-actions">
                 <a

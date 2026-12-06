@@ -7,12 +7,12 @@ export const FAQ_ITEMS = [
   {
     question: "What is Xsee?",
     answer:
-      "Xsee is a cloud attack validation platform that connects exposures, evaluates attack paths with evidence, and helps security teams prioritize remediation and reassess risk after changes.",
+      "Xsee is an AWS attack-path assessment. It connects exposures into paths, shows the evidence and gaps behind each one, and reassesses the path after your team makes a change.",
   },
   {
-    question: "What does Xsee help teams understand?",
+    question: "What will my team see?",
     answer:
-      "Xsee helps teams understand how AWS identities, permissions and network exposures connect, so they can prioritize paths to review.",
+      "How AWS identities, permissions and network exposures connect, so you can pick which path to review first.",
   },
   {
     question: "Does Xsee require agents?",
