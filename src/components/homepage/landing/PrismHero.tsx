@@ -2,14 +2,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Play,
-  ScanLine,
-  ShieldCheck,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, Play, ShieldCheck } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
+import HeroPathArt from "./HeroPathArt";
 import FilmDialog from "../film/FilmDialog";
 import "../film/xsee-film.css";
 import "./prism-home.css";
@@ -72,41 +67,32 @@ export default function PrismHero() {
           </div>
         </div>
         <div id="experience" className="pr-product-stage">
-          <div className="pr-product-topline">
-            <span>
-              <ScanLine size={14} aria-hidden="true" /> Inside Xsee
-            </span>
-            <span>Illustrative product view</span>
-          </div>
+          <HeroPathArt />
           <button
             type="button"
-            className="pr-product-window"
+            className="pr-tour-thumb"
             onClick={watch}
             aria-label="Watch the 42-second Xsee product concept demo"
             aria-haspopup="dialog"
           >
-            <Image
-              src="/videos/prism-attack-intelligence.jpg"
-              alt="Xsee attack intelligence interface with a magenta sidebar and connected AWS resource paths"
-              width={1600}
-              height={1000}
-              priority
-              sizes="(max-width: 900px) 94vw, 58vw"
-            />
-            <span className="pr-product-play">
-              <span>
-                <Play size={18} fill="currentColor" aria-hidden="true" />
-              </span>{" "}
-              See how it connects <ArrowRight size={16} aria-hidden="true" />
+            <span className="pr-tour-image">
+              <Image
+                src="/videos/prism-attack-intelligence.jpg"
+                alt=""
+                width={160}
+                height={100}
+                sizes="120px"
+              />
+              <span className="pr-tour-play">
+                <Play size={12} fill="currentColor" aria-hidden="true" />
+              </span>
             </span>
+            <span className="pr-tour-text">
+              <strong>See the interface in the product tour</strong>
+              <small>Concept interface, illustrative data</small>
+            </span>
+            <ArrowRight size={16} aria-hidden="true" />
           </button>
-          <div className="pr-product-caption">
-            <span className="pr-caption-dot" /> Attack paths. Evidence.
-            Decisions.
-            <span className="pr-concept-label">
-              Concept interface · illustrative data
-            </span>
-          </div>
         </div>
       </div>
       <a href="#product-story" className="pr-story-link">
