@@ -57,7 +57,7 @@ function AttackPathDemo() {
   return (
     <div className="flex flex-col gap-8 px-6 py-8 md:px-10 md:py-10">
       <p className="text-center text-sm font-medium text-slate-500">
-        XSEE automatically discovers the full attack path from internet entry to crown jewel.
+        XSee automatically discovers the full attack path from internet entry to crown jewel.
       </p>
       <div className="relative w-full">
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row md:gap-4">
@@ -218,7 +218,7 @@ export default function DemoMoment() {
                 <>
                   <Image
                     src="/platform-screenshot.png"
-                    alt="XSEE Cloud Attack Intelligence Platform - Overview dashboard"
+                    alt="XSee Cloud Attack Intelligence Platform - Overview dashboard"
                     fill
                     className="object-contain object-top"
                     sizes="(max-width: 1280px) 100vw, 1280px"

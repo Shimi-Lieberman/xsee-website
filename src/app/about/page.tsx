@@ -8,9 +8,9 @@ import Footer from "@/components/Footer";
 import { DEMO_HREF, SALES_EMAIL } from "@/lib/navigation";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About XSEE | AWS Cloud Security",
+  title: "About XSee | AWS Cloud Security",
   description:
-    "XSEE is an early-stage cloud security company founded by Shimi Lieberman, focused on evidence-led attack-path validation for AWS.",
+    "XSee is an early-stage cloud security company founded by Shimi Lieberman, focused on evidence-led attack-path validation for AWS.",
   path: "/about",
 });
 
@@ -25,14 +25,14 @@ const CONTACTS = [
   },
   {
     title: "Investment conversations",
-    copy: "For investor inquiries, email the XSEE team directly.",
+    copy: "For investor inquiries, email the XSee team directly.",
     href: mail("Investment conversation"),
     action: SALES_EMAIL,
   },
   {
     title: "Joining the team",
     copy: "We don't list open roles on this site. If you'd like to work with us, send a short note.",
-    href: mail("Joining the XSEE team"),
+    href: mail("Joining the XSee team"),
     action: SALES_EMAIL,
   },
   {
@@ -51,17 +51,17 @@ export default function AboutPage() {
         <section className="xsee-journey-section" aria-labelledby="about-title">
           <div className="hp-container">
             <div className="xsee-section-heading">
-              <p className="hp-eyebrow">About XSEE</p>
+              <p className="hp-eyebrow">About XSee</p>
               <h1 id="about-title" className="xsee-about-title">
                 Attack-path validation for AWS security teams.
               </h1>
               <p>
-                XSEE helps security teams validate whether AWS attack paths are reachable, prioritize what to review,
+                XSee helps security teams validate whether AWS attack paths are reachable, prioritize what to review,
                 and re-check a path after their team applies a change, with evidence they can revisit as the
                 environment evolves.
               </p>
               <p>
-                Founded by Shimi Lieberman, XSEE is developing an evidence-led approach to AWS attack-path validation,
+                Founded by Shimi Lieberman, XSee is developing an evidence-led approach to AWS attack-path validation,
                 helping security teams understand connected exposures and prioritize what to review.
               </p>
             </div>
@@ -77,7 +77,7 @@ export default function AboutPage() {
           <div className="hp-container">
             <div className="xsee-section-heading">
               <p className="hp-eyebrow">Contact</p>
-              <h2 id="about-contact-title">Talk with the XSEE team.</h2>
+              <h2 id="about-contact-title">Talk with the XSee team.</h2>
             </div>
             <ul className="xsee-contact-grid">
               {CONTACTS.map((c) => (

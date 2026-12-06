@@ -9,17 +9,17 @@ import Footer from "@/components/Footer";
 import CopyEmailButton from "@/components/CopyEmailButton";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Security & Trust | XSEE",
+  title: "Security & Trust | XSee",
   description:
-    "How XSEE assessment access works for AWS: team-controlled, read-only, no workload agents, revocable, and your team controls every change.",
+    "How XSee assessment access works for AWS: team-controlled, read-only, no workload agents, revocable, and your team controls every change.",
   path: "/security",
 });
 
 const PRINCIPLES = [
   { title: "Access your team controls", text: "Your team creates the assessment access and decides its scope." },
   { title: "No workload agents", text: "Nothing is installed on your instances or deployed into your workloads." },
-  { title: "Revocable at any time", text: "Remove the access in your AWS account to end XSEE access." },
-  { title: "Your team controls changes", text: "XSEE does not make changes in your AWS account. Your team decides and applies any remediation." },
+  { title: "Revocable at any time", text: "Remove the access in your AWS account to end XSee access." },
+  { title: "Your team controls changes", text: "XSee does not make changes in your AWS account. Your team decides and applies any remediation." },
 ];
 
 export default function SecurityPage() {
@@ -28,33 +28,40 @@ export default function SecurityPage() {
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xp-hero" aria-labelledby="sec-title">
-          <div className="xp-wrap">
-            <p className="hp-eyebrow">Security &amp; trust</p>
-            <h1 id="sec-title">Assessment access your team controls.</h1>
-            <p className="xp-lede">
-              XSEE currently supports AWS. Access is granted by your team, requires no agents on your workloads, can be revoked at any time, and never changes your environment.
-            </p>
-            <div className="xp-actions">
-              <a
-                href="mailto:security@xsee.io?subject=Security%20documentation%20request"
-                className="xp-btn xp-btn--primary"
-              >
-                Request security documentation
-              </a>
-              <Link href="/demo" className="xp-btn xp-btn--secondary">
-                Book a walkthrough
-              </Link>
+          <div className="xp-wrap xp-hero-grid">
+            <div className="xp-hero-copy">
+              <p className="hp-eyebrow">Security &amp; trust</p>
+              <h1 id="sec-title">
+                Assessment access your team <span className="xp-serif">controls.</span>
+              </h1>
+              <p className="xp-lede">
+                XSee currently supports AWS. Access is granted by your team, requires no agents on your workloads, can be revoked at any time, and never changes your environment.
+              </p>
+              <div className="xp-actions">
+                <a href="mailto:security@xsee.io?subject=Security%20documentation%20request" className="xp-btn xp-btn--primary">
+                  Request security documentation
+                </a>
+                <Link href="/demo" className="xp-btn xp-btn--secondary">
+                  Book a walkthrough
+                </Link>
+              </div>
             </div>
+            <aside className="sx-note" style={{ background: "#0a1226", borderColor: "#1d2a4d" }} aria-label="Current scope">
+              <h3>Current scope</h3>
+              <p>
+                XSee currently supports AWS. If your team needs a narrower access scope, contact us before onboarding and we will work through it with you.
+              </p>
+            </aside>
           </div>
         </section>
 
         <section className="xp-section" aria-labelledby="sec-principles">
           <div className="xp-wrap">
-            <div className="xp-head">
+            <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">What you can rely on</p>
               <h2 id="sec-principles">Four commitments about how access works.</h2>
             </div>
-            <ul className="xp-receive" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))" }}>
+            <ul className="sx-principles">
               {PRINCIPLES.map((p) => (
                 <li key={p.title}>
                   <h3>{p.title}</h3>
@@ -65,7 +72,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
-        <section className="xp-section xp-section--tint" aria-labelledby="sec-scope">
+        <section className="xp-band xp-band--navy" aria-labelledby="sec-scope">
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">Scope and data access</p>
@@ -74,9 +81,8 @@ export default function SecurityPage() {
                 The assessment uses read-only access to your AWS account to analyze configuration and permission information. Read-only access can be broader than configuration alone and may allow some stored data to be read. If your team needs a narrower scope, contact us before onboarding.
               </p>
             </div>
-            <div className="xp-copy">
-              <p className="hp-eyebrow">Hosting, encryption and retention</p>
-              <h2>Detailed documentation, shared privately.</h2>
+            <div className="sx-note">
+              <h3>Hosting, encryption and retention</h3>
               <p>
                 We share detailed security documentation directly with your team on request, rather than publishing it here.
               </p>
@@ -85,7 +91,7 @@ export default function SecurityPage() {
         </section>
 
         <section className="xp-section" aria-labelledby="sec-contact">
-          <div className="xp-wrap xp-row">
+          <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">Contact</p>
               <h2 id="sec-contact">Security questions and responsible disclosure.</h2>
@@ -93,20 +99,11 @@ export default function SecurityPage() {
                 Ask for security documentation or a data processing agreement, or report a vulnerability. We review every report and reply to coordinate next steps. Please allow reasonable time to investigate before any public disclosure. A PGP key is available on request.
               </p>
             </div>
-            <div className="xp-receive" style={{ display: "flex", flexDirection: "column", gap: 12, margin: 0 }}>
-              <div className="xp-close" style={{ padding: 24 }}>
-                <p style={{ margin: 0, fontSize: 14, color: "#c3c8d4" }}>Email</p>
-                <a href="mailto:security@xsee.io" style={{ display: "inline-block", marginTop: 6, color: "#ff9ccb", fontSize: 18, fontWeight: 600 }}>
-                  security@xsee.io
-                </a>
-                <div style={{ marginTop: 14 }}>
-                  <CopyEmailButton email="security@xsee.io" />
-                </div>
-              </div>
-              <a
-                href="mailto:security@xsee.io?subject=Data%20processing%20agreement%20request"
-                className="xp-btn xp-btn--secondary"
-              >
+            <div className="sx-disclosure">
+              <span className="hp-eyebrow">Email</span>
+              <a className="sx-mail" href="mailto:security@xsee.io">security@xsee.io</a>
+              <CopyEmailButton email="security@xsee.io" />
+              <a href="mailto:security@xsee.io?subject=Data%20processing%20agreement%20request" className="xp-btn xp-btn--secondary">
                 Request a data processing agreement <ArrowRight size={16} aria-hidden="true" />
               </a>
             </div>

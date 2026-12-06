@@ -7,12 +7,13 @@ import "../homepage.css";
 import "./product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import AttackGraphCinematic from "@/components/homepage/AttackGraphCinematic";
+import ProductHeroVisual from "@/components/product/ProductHeroVisual";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "XSEE Product | AWS Attack-Path Validation",
+  title: "XSee Product | AWS Attack-Path Validation",
   description:
-    "From connected AWS exposures to an informed next step. XSEE shows the evidence behind each path, leaves remediation decisions to your team, and reassesses after changes.",
+    "From connected AWS exposures to an informed next step. XSee shows the evidence behind each path, leaves remediation decisions to your team, and reassesses after changes.",
   path: "/product",
 });
 
@@ -21,6 +22,12 @@ const FLOW = [
   { n: "02", title: "Inspect", text: "Review connected exposures and the evidence behind each path." },
   { n: "03", title: "Decide", text: "Your team chooses what to fix and applies the changes." },
   { n: "04", title: "Reassess", text: "Check whether the path is closed after the change." },
+];
+
+const LEDGER = [
+  { tag: "obs", label: "Observed", text: "A setting was read from your AWS configuration." },
+  { tag: "sim", label: "Simulated", text: "A permission was evaluated against policy. It shows what is allowed, not that an attack was carried out." },
+  { tag: "unt", label: "Untested", text: "No result is implied. The gap is shown rather than hidden." },
 ];
 
 const RECEIVE = [
@@ -35,26 +42,31 @@ export default function ProductPage() {
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xp-hero" aria-labelledby="xp-title">
-          <div className="xp-wrap">
-            <p className="hp-eyebrow">Product · AWS</p>
-            <h1 id="xp-title">From connected exposures to an informed next step.</h1>
-            <p className="xp-lede">
-              XSEE helps security teams understand how AWS exposures connect, see the evidence behind each path, and decide what to fix first. Your team stays in control of every change.
-            </p>
-            <div className="xp-actions">
-              <Link href="/demo" className="xp-btn xp-btn--primary">
-                Book a walkthrough <ArrowRight size={16} aria-hidden="true" />
-              </Link>
-              <a href="#sample-scenario" className="xp-btn xp-btn--secondary">
-                See a sample scenario
-              </a>
+          <div className="xp-wrap xp-hero-grid">
+            <div className="xp-hero-copy">
+              <p className="hp-eyebrow">Product · AWS</p>
+              <h1 id="xp-title">
+                From connected exposures to an <span className="xp-serif">informed</span> next step.
+              </h1>
+              <p className="xp-lede">
+                XSee helps security teams understand how AWS exposures connect, see the evidence behind each path, and decide what to fix first. Your team stays in control of every change.
+              </p>
+              <div className="xp-actions">
+                <Link href="/demo" className="xp-btn xp-btn--primary">
+                  Book a walkthrough <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+                <a href="#sample-scenario" className="xp-btn xp-btn--secondary">
+                  See a sample scenario
+                </a>
+              </div>
             </div>
+            <ProductHeroVisual />
           </div>
         </section>
 
-        <section className="xp-section" aria-labelledby="xp-how">
+        <section className="xp-section xp-section--flow" aria-labelledby="xp-how">
           <div className="xp-wrap">
-            <div className="xp-head">
+            <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">How it works</p>
               <h2 id="xp-how">Four steps, one connected story.</h2>
             </div>
@@ -70,16 +82,16 @@ export default function ProductPage() {
           </div>
         </section>
 
-        <section className="xp-section" aria-labelledby="xp-connect">
+        <section className="xp-band xp-band--navy" aria-labelledby="xp-connect">
           <div className="xp-wrap xp-row">
             <div className="xp-copy">
               <p className="hp-eyebrow">1 · Connected AWS exposures</p>
               <h2 id="xp-connect">See how separate findings link into one path.</h2>
-              <p>XSEE assesses your AWS environment and shows how individual exposures connect, so you can reason about a path rather than a pile of alerts.</p>
+              <p>XSee assesses your AWS environment and shows how individual exposures connect, so you can reason about a path rather than a pile of alerts.</p>
               <p className="xp-benefit">Benefit: understand which exposures matter together.</p>
             </div>
             <figure className="xp-figure">
-              <div className="xp-visual">
+              <div className="xp-visual xp-visual--image">
                 <Image
                   src="/images/exposure-path.webp"
                   alt="Abstract network of resources with one highlighted path connecting several nodes"
@@ -95,80 +107,89 @@ export default function ProductPage() {
           </div>
         </section>
 
-        <section className="xp-section xp-section--tint" aria-labelledby="xp-evidence">
-          <div className="xp-wrap xp-row xp-row--flip">
-            <div className="xp-copy">
+        <section className="xp-section" aria-labelledby="xp-evidence">
+          <div className="xp-wrap">
+            <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">2 · Evidence with clear scope</p>
               <h2 id="xp-evidence">Know what was observed, simulated or untested.</h2>
-              <p>
-                Each step is labeled. Observed means a setting was read from your AWS configuration. Simulated means a permission was evaluated against policy, which shows what is allowed, not that an attack was carried out. Untested means no result is implied.
-              </p>
-              <p className="xp-benefit">Benefit: see the gaps as clearly as the findings.</p>
             </div>
-            <figure className="xp-figure">
-              <div className="xp-visual xp-diagram" role="img" aria-label="Concept diagram of three steps labeled observed, simulated and untested">
-                <div className="xp-node"><span>Network rule on a public-facing resource</span><em className="xp-tag--obs">Observed</em></div>
-                <span className="xp-link" aria-hidden="true" />
-                <div className="xp-node"><span>Role permission evaluated against policy</span><em className="xp-tag--sim">Simulated</em></div>
-                <span className="xp-link" aria-hidden="true" />
-                <div className="xp-node"><span>Access to a sensitive data store</span><em className="xp-tag--unt">Untested</em></div>
-              </div>
-              <figcaption className="xp-caption">
-                <strong>Concept diagram</strong> · illustrative labels, not customer data
-              </figcaption>
-            </figure>
+            <dl className="xp-ledger">
+              {LEDGER.map((l) => (
+                <div key={l.label} className="xp-ledger-row">
+                  <dt><em className={`xp-tag xp-tag--${l.tag}`}>{l.label}</em></dt>
+                  <dd>{l.text}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="xp-benefit xp-benefit--plain">Benefit: see the gaps as clearly as the findings.</p>
           </div>
         </section>
 
-        <section className="xp-section" aria-labelledby="xp-decide">
-          <div className="xp-wrap xp-row">
+        <section className="xp-section xp-section--tint" aria-labelledby="xp-decide">
+          <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">3 · Team-controlled decisions</p>
               <h2 id="xp-decide">Decide what to fix first. Your team makes the change.</h2>
-              <p>XSEE does not make changes in your AWS account. It gives your team the context to choose a priority and apply remediation through your own process.</p>
+              <p>XSee does not make changes in your AWS account. It gives your team the context to choose a priority and apply remediation through your own process.</p>
               <p className="xp-benefit">Benefit: focused effort with no surprise changes.</p>
             </div>
-            <figure className="xp-figure">
-              <div className="xp-visual xp-diagram" role="img" aria-label="Concept diagram of a team reviewing paths, choosing a priority and applying a change">
-                <div className="xp-node"><span>Review connected paths</span><em className="xp-tag--unt">XSEE</em></div>
-                <span className="xp-link" aria-hidden="true" />
-                <div className="xp-node"><span>Choose what to fix first</span><em className="xp-tag--obs">Your team</em></div>
-                <span className="xp-link" aria-hidden="true" />
-                <div className="xp-node"><span>Apply the change in AWS</span><em className="xp-tag--obs">Your team</em></div>
+            <div className="xp-lanes" role="group" aria-label="Who does what">
+              <div className="xp-lane">
+                <h3>XSee</h3>
+                <ul>
+                  <li>Assesses with read-only access</li>
+                  <li>Connects exposures into paths</li>
+                  <li>Shows the evidence behind each step</li>
+                </ul>
               </div>
-              <figcaption className="xp-caption">
-                <strong>Concept diagram</strong> · illustrative workflow
-              </figcaption>
-            </figure>
+              <div className="xp-lane xp-lane--team">
+                <h3>Your team</h3>
+                <ul>
+                  <li>Chooses what to fix first</li>
+                  <li>Applies the change in AWS</li>
+                  <li>Owns every change, end to end</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
 
-        <section className="xp-section xp-section--tint" aria-labelledby="xp-reassess">
-          <div className="xp-wrap xp-row xp-row--flip">
-            <div className="xp-copy">
+        <section className="xp-band xp-band--navy" aria-labelledby="xp-reassess">
+          <div className="xp-wrap">
+            <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">4 · Post-change reassessment</p>
               <h2 id="xp-reassess">Check the result after every change.</h2>
-              <p>After your team remediates, reassess the same path to see whether it has changed, so follow-up is based on evidence rather than assumption.</p>
-              <p className="xp-benefit">Benefit: confirm changes did what you intended.</p>
             </div>
-            <figure className="xp-figure">
-              <div className="xp-visual xp-diagram" role="img" aria-label="Concept diagram comparing a path before and after a change">
-                <div className="xp-node"><span>Before change: path present</span><em className="xp-tag--sim">Before</em></div>
-                <span className="xp-link" aria-hidden="true" />
-                <div className="xp-node"><span>Team applies remediation</span><em className="xp-tag--unt">Change</em></div>
-                <span className="xp-link" aria-hidden="true" />
-                <div className="xp-node"><span>Reassess the same path</span><em className="xp-tag--obs">After</em></div>
+            <div className="xp-compare">
+              <div className="xp-compare-col">
+                <span className="xp-compare-k">Before the change</span>
+                <ol className="xp-chain">
+                  <li>Public-facing resource</li>
+                  <li>Permission link</li>
+                  <li>Sensitive data store</li>
+                </ol>
+                <p>The connected path is present.</p>
               </div>
-              <figcaption className="xp-caption">
-                <strong>Concept diagram</strong> · illustrative, not a live result
-              </figcaption>
-            </figure>
+              <div className="xp-compare-mid" aria-hidden="true">
+                <span>Your team applies a change</span>
+              </div>
+              <div className="xp-compare-col xp-compare-col--after">
+                <span className="xp-compare-k">Reassess the same path</span>
+                <ol className="xp-chain xp-chain--open">
+                  <li>Public-facing resource</li>
+                  <li>Permission link</li>
+                  <li>Sensitive data store</li>
+                </ol>
+                <p>XSee checks whether the path has changed.</p>
+              </div>
+            </div>
+            <p className="xp-compare-note">Illustrative comparison, not a live result. Benefit: confirm changes did what you intended.</p>
           </div>
         </section>
 
         <section className="xp-section" aria-labelledby="xp-receive">
-          <div className="xp-wrap">
-            <div className="xp-head">
+          <div className="xp-wrap xp-row xp-row--top">
+            <div className="xp-copy">
               <p className="hp-eyebrow">What teams receive</p>
               <h2 id="xp-receive">Clear outputs your team can act on.</h2>
             </div>
@@ -200,7 +221,7 @@ export default function ProductPage() {
           <div className="xp-wrap">
             <div className="xp-close">
               <h2 id="xp-cta">See it with your team.</h2>
-              <p>Book a walkthrough to see how XSEE fits your AWS environment and the questions your team is asking.</p>
+              <p>Book a walkthrough to see how XSee fits your AWS environment and the questions your team is asking.</p>
               <div className="xp-actions">
                 <Link href="/demo" className="xp-btn xp-btn--primary">
                   Book a walkthrough <ArrowRight size={16} aria-hidden="true" />

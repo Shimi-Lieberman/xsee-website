@@ -74,12 +74,12 @@ export default function SeeWhatXSEEFinds() {
       <div className="mx-auto max-w-4xl">
         <SectionFadeIn>
           <h2 className="text-center text-4xl font-semibold tracking-tight text-white">
-            See What XSEE Would Discover in Your Cloud
+            See What XSee Would Discover in Your Cloud
           </h2>
         </SectionFadeIn>
         <SectionFadeIn>
           <p className="mx-auto mt-4 max-w-2xl text-center text-slate-400">
-            Simulate how XSEE analyzes your infrastructure and identifies attack
+            Simulate how XSee analyzes your infrastructure and identifies attack
             paths.
           </p>
         </SectionFadeIn>
@@ -242,7 +242,7 @@ export default function SeeWhatXSEEFinds() {
                 {/* Step 4 — CTA */}
                 <div className="mt-8 border-t border-slate-700/80 pt-8 text-center">
                   <p className="mb-4 text-lg text-slate-300">
-                    Run a real analysis with XSEE
+                    Run a real analysis with XSee
                   </p>
                   <div className="flex flex-wrap justify-center gap-4">
                     <Link

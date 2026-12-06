@@ -18,7 +18,7 @@ const structuredData = {
     {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      name: "XSEE",
+      name: "XSee",
       url: SITE_URL,
       logo: `${SITE_URL}/icon-512.png`,
       slogan: "Trust Nothing. Prove Everything.",
@@ -39,7 +39,7 @@ const structuredData = {
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
-      name: "XSEE",
+      name: "XSee",
       url: SITE_URL,
       publisher: { "@id": `${SITE_URL}/#organization` },
     },

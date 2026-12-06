@@ -45,7 +45,7 @@ export default function CTABanner() {
             <p className="hp-eyebrow text-[var(--hp-ink3)] mb-3">FULL PLATFORM</p>
             <h3 className="text-xl font-semibold text-[var(--hp-ink)] mb-3">Request access</h3>
             <p className="text-[14px] text-[var(--hp-ink2)] leading-[1.6] mb-6">
-              We onboard founding customers personally. Request access to the XSEE platform and its planned capabilities — view Starter and Pro plans below.{" "}
+              We onboard founding customers personally. Request access to the XSee platform and its planned capabilities — view Starter and Pro plans below.{" "}
               <Link href="#pricing" className="text-[var(--hp-brand)] underline underline-offset-2">
                 view plans
               </Link>

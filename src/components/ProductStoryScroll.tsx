@@ -16,22 +16,22 @@ const STEPS = [
   {
     step: 1,
     title: "Cloud Discovery",
-    body: "XSEE discovers your cloud environment and maps infrastructure assets.",
+    body: "XSee discovers your cloud environment and maps infrastructure assets.",
   },
   {
     step: 2,
     title: "Attack Graph",
-    body: "XSEE builds relationships between resources—network access, permissions, dependencies.",
+    body: "XSee builds relationships between resources—network access, permissions, dependencies.",
   },
   {
     step: 3,
     title: "Attack Path Detection",
-    body: "XSEE identifies real breach paths attackers could exploit.",
+    body: "XSee identifies real breach paths attackers could exploit.",
   },
   {
     step: 4,
     title: "Stop the Attack",
-    body: "XSEE neutralizes the path and blocks the breach before it happens.",
+    body: "XSee neutralizes the path and blocks the breach before it happens.",
   },
 ];
 
@@ -93,7 +93,7 @@ export default function ProductStoryScroll() {
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
-            How XSEE Discovers and Stops Attacks
+            How XSee Discovers and Stops Attacks
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-base text-slate-400 md:text-lg">
             Scroll to see how the platform discovers infrastructure, builds the

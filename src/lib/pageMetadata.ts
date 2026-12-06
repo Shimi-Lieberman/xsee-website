@@ -6,7 +6,7 @@ const SOCIAL_IMAGE = {
   url: "/og",
   width: 1200,
   height: 630,
-  alt: "XSEE — Trust Nothing. Prove Everything.",
+  alt: "XSee — Trust Nothing. Prove Everything.",
 };
 
 type PageMetadataInput = {
@@ -29,7 +29,7 @@ export function pageMetadata({ title, description, path }: PageMetadataInput): M
       title,
       description,
       url,
-      siteName: "XSEE",
+      siteName: "XSee",
       locale: "en_US",
       type: "website",
       images: [SOCIAL_IMAGE],

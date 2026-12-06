@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "XSEE — AWS attack path analysis with evidence",
-    short_name: "XSEE",
+    name: "XSee — AWS attack path analysis with evidence",
+    short_name: "XSee",
     description:
       "AWS attack path analysis with evidence labeled by what was checked. Read-only IAM, no agents.",
     start_url: "/",

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
+import "./demo.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
 import DemoRequestForm, { type RequestType } from "@/components/DemoRequestForm";
 import { PILOT_STAGES } from "@/components/homepage/PilotSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Book a walkthrough — XSEE",
+  title: "Book a walkthrough — XSee",
   description:
-    "Book an XSEE walkthrough or discuss a focused pilot in your AWS environment.",
+    "Book an XSee walkthrough or discuss a focused pilot in your AWS environment.",
   path: "/demo",
 });
 
@@ -23,7 +24,7 @@ export default async function DemoPage({
   const isPilot = requestType === "pilot";
 
   return (
-    <div className="hp-page min-h-screen">
+    <div className="hp-page xsee-demo-page min-h-screen">
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xsee-request-section" aria-labelledby="request-title">
@@ -31,12 +32,12 @@ export default async function DemoPage({
             <div className="xsee-request-copy">
               <p className="hp-eyebrow">{isPilot ? "Enterprise pilot" : "Book a walkthrough"}</p>
               <h1 id="request-title">
-                {isPilot ? "Evaluate XSEE in your AWS environment." : "Book a walkthrough of XSEE."}
+                {isPilot ? "Evaluate XSee in your AWS environment." : "Book a walkthrough of XSee."}
               </h1>
               <p>
                 {isPilot
                   ? "Tell us what your team wants to validate. We'll use it to start the scoping conversation."
-                  : "Share a little about your team and what you want to evaluate. The XSEE team will follow up by email."}
+                  : "Share a little about your team and what you want to evaluate. The XSee team will follow up by email."}
               </p>
               {isPilot ? (
                 <ol className="xsee-request-stages">
@@ -51,14 +52,14 @@ export default async function DemoPage({
                 <div className="xsee-request-expect">
                   <h2>What the walkthrough covers</h2>
                   <ul>
-                    <li>How XSEE connects AWS exposures into attack paths.</li>
+                    <li>How XSee connects AWS exposures into attack paths.</li>
                     <li>How evidence is labeled as observed, simulated or untested.</li>
                     <li>How your team decides on changes and reassesses afterward.</li>
                     <li>Your questions on access, scope and data handling.</li>
                   </ul>
                   <h2>After you submit</h2>
                   <p>
-                    The XSEE team replies by email to arrange the walkthrough. Submitting the form does not require
+                    The XSee team replies by email to arrange the walkthrough. Submitting the form does not require
                     you to connect an AWS account.
                   </p>
                 </div>

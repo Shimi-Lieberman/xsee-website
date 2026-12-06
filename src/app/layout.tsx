@@ -57,13 +57,13 @@ export const metadata: Metadata = {
     description:
       "Xsee is a cloud attack validation platform. Read-only assessment, with evidence labeled by what was checked.",
     url: "https://www.xsee.io",
-    siteName: "XSEE",
+    siteName: "XSee",
     images: [
       {
         url: "/og",
         width: 1200,
         height: 630,
-        alt: "XSEE — Trust Nothing. Prove Everything.",
+        alt: "XSee — Trust Nothing. Prove Everything.",
       },
     ],
     locale: "en_US",

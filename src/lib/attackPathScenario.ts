@@ -76,7 +76,7 @@ export const NODES: ScenarioNode[] = [
     typeLabel: "Analysis assumption",
     tag: "Assumption",
     summary:
-      "A hypothetical starting point: an attacker can run code inside a web-frontend task. XSEE does not test or demonstrate this; it is the condition the path is evaluated under.",
+      "A hypothetical starting point: an attacker can run code inside a web-frontend task. XSee does not test or demonstrate this; it is the condition the path is evaluated under.",
   },
   {
     id: "role-web",

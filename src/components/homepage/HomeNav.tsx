@@ -89,7 +89,7 @@ export default function HomeNav({ initialDark = false }: { initialDark?: boolean
           <Link
             href="/#top"
             className="inline-flex shrink-0 items-center gap-2 rounded-md"
-            aria-label="XSEE home"
+            aria-label="XSee home"
           >
             <Image
               src="/logo-symbol-only.svg"

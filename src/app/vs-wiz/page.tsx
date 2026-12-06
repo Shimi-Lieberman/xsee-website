@@ -6,7 +6,7 @@ import ScrollProgressBar from "@/components/ScrollProgressBar";
 
 // Unlisted pending sourced, dated competitor claims (see docs/internal/public-copy-review.md).
 export const metadata: Metadata = {
-  title: "XSEE alongside your cloud security platform",
+  title: "XSee alongside your cloud security platform",
   robots: { index: false, follow: false },
 };
 
@@ -16,12 +16,12 @@ const FIT = [
     copy: "Posture, configuration and vulnerability findings stay where your team already manages them.",
   },
   {
-    title: "XSEE asks whether a path is reachable",
-    copy: "From read-only configuration, XSEE assesses whether findings connect into a path to something that matters.",
+    title: "XSee asks whether a path is reachable",
+    copy: "From read-only configuration, XSee assesses whether findings connect into a path to something that matters.",
   },
   {
     title: "Your team decides and applies the change",
-    copy: "XSEE proposes a fix and re-checks the path afterwards. It does not make changes in your AWS environment.",
+    copy: "XSee proposes a fix and re-checks the path afterwards. It does not make changes in your AWS environment.",
   },
 ] as const;
 
@@ -35,9 +35,9 @@ export default function VsWizPage() {
           <div className="xsee-container xsee-section">
             <div className="mx-auto max-w-3xl text-center">
               <span className="eyebrow mb-4 inline-block">Working together</span>
-              <h1 className="display-lg mb-6 text-balance">XSEE works alongside your cloud security platform.</h1>
+              <h1 className="display-lg mb-6 text-balance">XSee works alongside your cloud security platform.</h1>
               <p className="text-lg leading-relaxed text-slate-400 text-pretty">
-                Platforms like Wiz and Prisma Cloud answer what is misconfigured or vulnerable. XSEE answers a narrower
+                Platforms like Wiz and Prisma Cloud answer what is misconfigured or vulnerable. XSee answers a narrower
                 question: which of those findings combine into a path an attacker could follow, and whether a fix
                 actually closed it.
               </p>
@@ -54,7 +54,7 @@ export default function VsWizPage() {
 
             <div className="mx-auto mt-12 flex max-w-3xl flex-col items-center gap-3 text-center">
               <p className="leading-relaxed text-slate-400">
-                How XSEE fits your existing tooling is covered in a private technical walkthrough.
+                How XSee fits your existing tooling is covered in a private technical walkthrough.
               </p>
               <Link href="/demo" className="btn btn-primary inline-flex min-h-11 items-center px-6">
                 Request a private technical walkthrough

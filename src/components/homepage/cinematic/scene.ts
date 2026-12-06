@@ -309,7 +309,7 @@ export const FIX_STEPS = [
   { title: "Validated exposure", detail: "AP-12 reaches prod/orders-db under one assumption." },
   { title: "Proposed change", detail: "Narrow role-batch-ops trust to its pipeline only." },
   { title: "Approved by your team", detail: "A person on your team reviews and approves it." },
-  { title: "Applied in your AWS", detail: "Your pipeline makes the change. XSEE stays read-only." },
-  { title: "XSEE re-check", detail: "Policy simulation re-runs sts:AssumeRole against the new trust policy." },
+  { title: "Applied in your AWS", detail: "Your pipeline makes the change. XSee stays read-only." },
+  { title: "XSee re-check", detail: "Policy simulation re-runs sts:AssumeRole against the new trust policy." },
   { title: "Verification record", detail: "AssumeRole denied. AP-12 recorded as closed." },
 ] as const;

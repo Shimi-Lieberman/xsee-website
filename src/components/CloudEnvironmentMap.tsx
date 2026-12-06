@@ -89,7 +89,7 @@ export default function CloudEnvironmentMap() {
         </SectionFadeIn>
         <SectionFadeIn>
           <p className="mx-auto mt-4 max-w-2xl text-center text-body-lg text-slate-400">
-            XSEE builds a real-time graph of your cloud infrastructure and identifies the paths attackers could use to reach critical assets.
+            XSee builds a real-time graph of your cloud infrastructure and identifies the paths attackers could use to reach critical assets.
           </p>
         </SectionFadeIn>
 
