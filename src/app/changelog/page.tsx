@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
-import Nav from "@/components/Nav";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
@@ -83,14 +84,13 @@ const releases: Release[] = [
 
 export default function ChangelogPage() {
   return (
-    <>
-      <ScrollProgressBar />
-      <Nav />
+    <div className="hp-page xsee-product-page min-h-screen">
+      <HomeNav />
       <main
         style={{
           background: "#f7f9fc",
           minHeight: "100vh",
-          paddingTop: 88,
+          paddingTop: 24,
           paddingBottom: 48,
         }}
       >
@@ -192,6 +192,6 @@ export default function ChangelogPage() {
         </div>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

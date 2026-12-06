@@ -231,3 +231,14 @@
 .cp-caption { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #aeb4c2; }
 @media (min-width: 640px) { .cp-faint { display: block; } }
 @media (prefers-reduced-motion: reduce) { .cp-node { transition: none; } }
+
+.fs-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; counter-reset: fs; }
+.fs-flow li { position: relative; border: 1px solid var(--hp-line, #dfe4ee); border-radius: 14px; background: #fff; padding: 24px; counter-increment: fs; }
+.fs-flow li::before { content: counter(fs); display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 999px; background: #0a1226; color: #fff; font-size: 13px; font-weight: 600; margin-bottom: 16px; }
+.fs-flow h3 { font-size: 18px; font-weight: 620; letter-spacing: -0.02em; color: var(--hp-ink); }
+.fs-flow p { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--hp-ink2); }
+.fs-note { margin-top: 24px; border-radius: 14px; background: #eef1f7; padding: 24px; }
+.fs-note h3 { font-size: 16px; font-weight: 620; color: var(--hp-ink); }
+.fs-note ul { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 8px; font-size: 15px; line-height: 1.6; color: var(--hp-ink2); }
+.free-scan-form-section { padding-block: clamp(48px, 7vw, 88px); }
+@media (max-width: 760px) { .fs-flow { grid-template-columns: 1fr; } }

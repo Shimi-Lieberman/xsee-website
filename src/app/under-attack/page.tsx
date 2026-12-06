@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
-import Nav from "@/components/Nav";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
 import GlobalScripts from "@/components/GlobalScripts";
 
 export const metadata: Metadata = pageMetadata({
@@ -44,11 +45,10 @@ const CONTAINMENT_STEPS = [
 
 export default function UnderAttackPage() {
   return (
-    <>
-      <ScrollProgressBar />
+    <div className="hp-page xsee-product-page min-h-screen">
       <GlobalScripts />
-      <Nav />
-      <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: "80px" }}>
+      <HomeNav />
+      <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: 24 }}>
         <div className="page-container-md">
           <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#b45309" }}>
             Incident support
@@ -121,6 +121,6 @@ export default function UnderAttackPage() {
         </div>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
 import Link from "next/link";
-import Nav from "@/components/Nav";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy | Xsee",
@@ -25,10 +26,9 @@ const p = { fontSize: 15, lineHeight: 1.65, color: "#48526b", margin: "0 0 12px"
 
 export default function PrivacyPage() {
   return (
-    <>
-      <ScrollProgressBar />
-      <Nav />
-      <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: 88, paddingBottom: 64 }}>
+    <div className="hp-page xsee-product-page min-h-screen">
+      <HomeNav />
+      <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: 24, paddingBottom: 64 }}>
         <article style={wrap}>
           <p style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "#7c8aa0", marginBottom: 12 }}>
             Legal
@@ -50,7 +50,7 @@ export default function PrivacyPage() {
           <section>
             <h2 style={h2}>2. How stored</h2>
             <p style={p}>
-              Data is stored in encrypted AWS RDS databases in <strong style={{ color: "#0b1220" }}>us-east-1</strong>.
+              Data is stored encrypted at rest.
               Encryption in transit uses TLS. Access is restricted to authorized operations staff under least privilege.
             </p>
           </section>
@@ -83,6 +83,6 @@ export default function PrivacyPage() {
         </article>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

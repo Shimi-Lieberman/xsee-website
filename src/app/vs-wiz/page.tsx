@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Nav from "@/components/Nav";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
 
 // Unlisted pending sourced, dated competitor claims (see docs/internal/public-copy-review.md).
 export const metadata: Metadata = {
@@ -27,10 +28,9 @@ const FIT = [
 
 export default function VsWizPage() {
   return (
-    <>
-      <ScrollProgressBar />
-      <Nav />
-      <main className="w-full" style={{ paddingTop: 72 }}>
+    <div className="hp-page xsee-product-page min-h-screen">
+      <HomeNav />
+      <main className="w-full" style={{ paddingTop: 24 }}>
         <section className="section sec-navy" style={{ paddingTop: 48, paddingBottom: 64 }}>
           <div className="xsee-container xsee-section">
             <div className="mx-auto max-w-3xl text-center">
@@ -64,6 +64,6 @@ export default function VsWizPage() {
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
