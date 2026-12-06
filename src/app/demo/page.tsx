@@ -7,9 +7,9 @@ import DemoRequestForm, { type RequestType } from "@/components/DemoRequestForm"
 import { PILOT_STAGES } from "@/components/homepage/PilotSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Book a demo — XSEE",
+  title: "Book a walkthrough — XSEE",
   description:
-    "Request an XSEE demo or discuss a focused pilot in your AWS environment.",
+    "Book an XSEE walkthrough or discuss a focused pilot in your AWS environment.",
   path: "/demo",
 });
 
@@ -29,9 +29,9 @@ export default async function DemoPage({
         <section className="xsee-request-section" aria-labelledby="request-title">
           <div className="hp-container xsee-request-layout">
             <div className="xsee-request-copy">
-              <p className="hp-eyebrow">{isPilot ? "Enterprise pilot" : "Book a demo"}</p>
+              <p className="hp-eyebrow">{isPilot ? "Enterprise pilot" : "Book a walkthrough"}</p>
               <h1 id="request-title">
-                {isPilot ? "Evaluate XSEE in your AWS environment." : "See how XSEE validates an attack path."}
+                {isPilot ? "Evaluate XSEE in your AWS environment." : "Book a walkthrough of XSEE."}
               </h1>
               <p>
                 {isPilot
@@ -47,7 +47,22 @@ export default async function DemoPage({
                     </li>
                   ))}
                 </ol>
-              ) : null}
+              ) : (
+                <div className="xsee-request-expect">
+                  <h2>What the walkthrough covers</h2>
+                  <ul>
+                    <li>How XSEE connects AWS exposures into attack paths.</li>
+                    <li>How evidence is labeled as observed, simulated or untested.</li>
+                    <li>How your team decides on changes and reassesses afterward.</li>
+                    <li>Your questions on access, scope and data handling.</li>
+                  </ul>
+                  <h2>After you submit</h2>
+                  <p>
+                    The XSEE team replies by email to arrange the walkthrough. Submitting the form does not require
+                    you to connect an AWS account.
+                  </p>
+                </div>
+              )}
             </div>
             <DemoRequestForm requestType={requestType} />
           </div>

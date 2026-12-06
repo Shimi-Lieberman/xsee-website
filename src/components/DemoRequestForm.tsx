@@ -36,7 +36,7 @@ export default function DemoRequestForm({ requestType }: { requestType: RequestT
   const startedRef = useRef(false);
 
   const isPilot = requestType === "pilot";
-  const submitLabel = isPilot ? "Discuss a pilot" : "Book a demo";
+  const submitLabel = isPilot ? "Discuss a pilot" : "Book a walkthrough";
   const mailSubject = encodeURIComponent(isPilot ? "XSEE pilot discussion" : "Book an XSEE demo");
 
   function update(field: keyof Fields, value: string) {

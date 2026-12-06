@@ -19,9 +19,9 @@ const mail = (subject: string) => `mailto:${SALES_EMAIL}?subject=${encodeURIComp
 const CONTACTS = [
   {
     title: "Enterprise evaluation",
-    copy: "Book a demo or discuss a focused pilot in your AWS environment.",
+    copy: "Book a walkthrough or discuss a focused pilot in your AWS environment.",
     href: DEMO_HREF,
-    action: "Book a demo",
+    action: "Book a walkthrough",
   },
   {
     title: "Investment conversations",

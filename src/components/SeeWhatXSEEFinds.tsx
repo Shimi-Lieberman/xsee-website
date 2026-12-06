@@ -249,7 +249,7 @@ export default function SeeWhatXSEEFinds() {
                       href="#contact"
                       className="inline-flex h-12 min-w-[180px] items-center justify-center rounded-xl bg-[#FF1B8D] px-6 text-base font-semibold text-white shadow-[0_4px_14px_rgba(255, 27, 141,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D4006E] hover:shadow-[0_8px_24px_rgba(255, 27, 141,0.45)]"
                     >
-                      Request Demo
+                      Book a walkthrough
                     </Link>
                     <button
                       type="button"

@@ -1990,8 +1990,19 @@
 }
 
 .xsee-request-section {
-  padding: clamp(40px, 7vw, 96px) 0;
+  padding: clamp(40px, 7vw, 96px) 0 140px;
 }
+
+.xsee-request-expect { margin-top: 28px; max-width: 50ch; }
+.xsee-request-expect h2 { margin: 0 0 10px; color: var(--hp-ink); font-size: 16px; font-weight: 600; }
+.xsee-request-expect h2:not(:first-child) { margin-top: 22px; }
+.xsee-request-expect ul { margin: 0; padding-left: 20px; color: var(--hp-ink2); font-size: 15px; line-height: 1.6; }
+.xsee-request-expect li + li { margin-top: 6px; }
+.xsee-request-expect p { margin: 0; color: var(--hp-ink2); font-size: 15px; line-height: 1.6; }
+
+.chat-fab--request { bottom: 20px; }
+.chat-fab--yield { opacity: 0; pointer-events: none; transform: scale(0.9); transition: opacity 160ms ease, transform 160ms ease; }
+@media (prefers-reduced-motion: reduce) { .chat-fab--yield { transition: none; } }
 
 .xsee-request-layout {
   display: grid;

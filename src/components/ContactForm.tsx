@@ -103,7 +103,7 @@ export default function ContactForm() {
         <div className="contact-grid grid grid-cols-1 lg:grid-cols-2 gap-12 lg:items-stretch">
           <div className="reveal-left">
             <span className="badge badge-blue badge-dot eyebrow block mb-5">
-              Request Demo
+              Book a walkthrough
             </span>
             <h2 className="display-lg mb-3.5">
               Get your free Risk Assessment.
@@ -265,7 +265,7 @@ export default function ContactForm() {
                     style={{ width: "100%", justifyContent: "center" }}
                   >
                     <span className="relative z-[2]">
-                      {status === "loading" ? "Sending..." : "Request Demo →"}
+                      {status === "loading" ? "Sending..." : "Book a walkthrough →"}
                     </span>
                   </button>
                   <p

@@ -12,7 +12,7 @@ export default function ClosingInvite() {
       </h2>
       <p className="lp-closing-lede text-pretty">A private walkthrough, scoped to the questions your team is asking.</p>
       <Link href="/demo" className="lp-btn lp-btn--primary" onClick={() => Analytics.ctaClicked("closing", "request_demo")}>
-        Request a demo <ArrowRight size={16} aria-hidden />
+        Book a walkthrough <ArrowRight size={16} aria-hidden />
       </Link>
     </section>
   );

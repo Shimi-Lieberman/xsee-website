@@ -20,7 +20,7 @@ export default function HomeHero() {
         </p>
         <div className="lp-hero-actions">
           <Link href="/demo" className="lp-btn lp-btn--primary" onClick={() => Analytics.ctaClicked("hero", "request_demo")}>
-            Request a demo <ArrowRight size={16} aria-hidden />
+            Book a walkthrough <ArrowRight size={16} aria-hidden />
           </Link>
         </div>
       </div>

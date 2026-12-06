@@ -129,7 +129,7 @@ export default function Footer() {
           {[
             { label: "About", href: "/about" },
             { label: "Security", href: "/security" },
-            { label: "Request a demo", href: "/demo" },
+            { label: "Book a walkthrough", href: "/demo" },
             { label: "sales@xsee.io", href: "mailto:sales@xsee.io" },
             {
               label: "LinkedIn",

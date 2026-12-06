@@ -134,7 +134,7 @@ export default function HomeNav() {
               className="btn-pink inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4 text-[13px] font-medium text-[var(--v2-ink)] max-[420px]:px-3 max-[420px]:text-[12px]"
               onClick={() => Analytics.ctaClicked("nav", "request_demo")}
             >
-              <span>Request a demo</span>
+              <span>Book a walkthrough</span>
               <ArrowRight
                 className="h-3.5 w-3.5 shrink-0 max-[360px]:hidden"
                 aria-hidden

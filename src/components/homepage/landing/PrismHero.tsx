@@ -42,9 +42,9 @@ export default function PrismHero() {
             </span>
           </h1>
           <p className="pr-hero-description">
-            Xsee is a cloud attack validation platform. Understand connected
-            exposures, validate attack paths with evidence, and make confident
-            remediation decisions.
+            Xsee is a cloud attack validation platform for AWS. Connect
+            exposures, inspect the evidence, decide what to fix first, and
+            reassess after your team makes changes.
           </p>
           <div className="pr-hero-actions">
             <button
@@ -54,7 +54,7 @@ export default function PrismHero() {
               aria-haspopup="dialog"
             >
               <Play size={16} fill="currentColor" aria-hidden="true" /> Watch
-              the demo <span>0:42</span>
+              product tour <span>0:42</span>
             </button>
             <Link
               className="pr-button pr-button-secondary"
