@@ -67,7 +67,7 @@ export default function XseeFilm() {
             Watch product tour
             <span className="xf-watch-time">{formatFilmTime(FILM_DURATION)}</span>
           </button>
-          <span className="xf-note">Prism concept demo · illustrative data</span>
+          <span className="xf-note">Concept demo · illustrative data</span>
         </div>
       </div>
 

@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   verification: {
     google: "pXNBoP04Acdko2NmE4Ks-ssGEPFuPCubz79TPxjMW8Q",
   },
-  title: "Xsee | Cloud Attack Validation Platform",
+  title: "XSee | Cloud Attack Validation Platform",
   description:
-    "Xsee is a cloud attack validation platform. Assess attack paths with evidence and reassess them after changes.",
+    "XSee is a cloud attack validation platform. Assess attack paths with evidence and reassess them after changes.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "48x48" },
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.webmanifest",
   openGraph: {
-    title: "Xsee | Cloud Attack Validation Platform",
+    title: "XSee | Cloud Attack Validation Platform",
     description:
-      "Xsee is a cloud attack validation platform. Read-only assessment, with evidence labeled by what was checked.",
+      "XSee is a cloud attack validation platform. Read-only assessment, with evidence labeled by what was checked.",
     url: "https://www.xsee.io",
     siteName: "XSee",
     images: [
@@ -71,9 +71,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Xsee | Cloud Attack Validation Platform",
+    title: "XSee | Cloud Attack Validation Platform",
     description:
-      "Xsee is a cloud attack validation platform. Explore attack paths, evidence, and proposed fixes.",
+      "XSee is a cloud attack validation platform. Explore attack paths, evidence, and proposed fixes.",
     images: ["/og"],
   },
 };

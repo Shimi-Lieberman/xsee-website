@@ -42,7 +42,7 @@ export default function PrismHero() {
             </span>
           </h1>
           <p className="pr-hero-description">
-            Xsee is a cloud attack validation platform for AWS. Connect
+            XSee is a cloud attack validation platform for AWS. Connect
             exposures, inspect the evidence, decide what to fix first, and
             reassess after your team makes changes.
           </p>
@@ -74,20 +74,20 @@ export default function PrismHero() {
         <div id="experience" className="pr-product-stage">
           <div className="pr-product-topline">
             <span>
-              <ScanLine size={14} aria-hidden="true" /> Inside Xsee
+              <ScanLine size={14} aria-hidden="true" /> Inside XSee
             </span>
-            <span>Prism design preview</span>
+            <span>Illustrative product view</span>
           </div>
           <button
             type="button"
             className="pr-product-window"
             onClick={watch}
-            aria-label="Watch the 42-second Xsee Prism concept demo"
+            aria-label="Watch the 42-second XSee product concept demo"
             aria-haspopup="dialog"
           >
             <Image
               src="/videos/prism-attack-intelligence.jpg"
-              alt="Prism Attack Intelligence interface with a magenta sidebar and connected AWS resource paths"
+              alt="XSee attack intelligence interface with a magenta sidebar and connected AWS resource paths"
               width={1600}
               height={1000}
               priority

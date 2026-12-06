@@ -22,7 +22,7 @@ const structuredData = {
       url: SITE_URL,
       logo: `${SITE_URL}/icon-512.png`,
       slogan: "Trust Nothing. Prove Everything.",
-      description: "Xsee is a cloud attack validation platform.",
+      description: "XSee is a cloud attack validation platform.",
       sameAs: [
         "https://www.linkedin.com/company/xsee-cybersecurity/",
         "https://www.youtube.com/@xseecybersecurity",
@@ -47,9 +47,9 @@ const structuredData = {
 };
 
 export const metadata: Metadata = pageMetadata({
-  title: "Xsee | Cloud Attack Validation Platform",
+  title: "XSee | Cloud Attack Validation Platform",
   description:
-    "Xsee is a cloud attack validation platform. Understand connected exposures, validate attack paths with evidence, and make confident remediation decisions.",
+    "XSee is a cloud attack validation platform. Understand connected exposures, validate attack paths with evidence, and make confident remediation decisions.",
   path: "/",
 });
 

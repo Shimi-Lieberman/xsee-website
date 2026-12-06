@@ -99,7 +99,7 @@ export default function FilmDialog({ open, onClose }: { open: boolean; onClose: 
     <dialog
       ref={dialogRef}
       className="xf-dialog"
-      aria-label="Xsee product demo"
+      aria-label="XSee product demo"
       onClose={onClose}
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
@@ -124,7 +124,7 @@ export default function FilmDialog({ open, onClose }: { open: boolean; onClose: 
             onEnded={() => setPlaying(false)}
             onVolumeChange={(e) => setMuted(e.currentTarget.muted)}
             onLoadedMetadata={(e) => setDuration(e.currentTarget.duration)}
-            aria-label="Xsee Prism product demo"
+            aria-label="XSee product demo"
           />
           <p className="xf-caption" aria-live="off">
             {caption ? <span>{caption.text}</span> : null}

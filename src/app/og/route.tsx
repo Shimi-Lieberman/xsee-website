@@ -2,126 +2,37 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 
-const STATS = ["3 Critical Paths Found", "$18.5M Avg Exposure", "<30 Min First Proof"] as const;
+const LOGO = "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20148.7%2048%22%20width%3D%22446%22%20height%3D%22144%22%20role%3D%22img%22%20aria-label%3D%22XSee%22%3E%3Ctitle%3EXSee%3C/title%3E%3Cpath%20fill%3D%22%23FF1B8D%22%20d%3D%22M48%200V5.5L5.5%2048H0V42.5L42.5%200Z%22/%3E%3Cpath%20fill%3D%22%23F5F7FA%22%20d%3D%22M0%200H5.5L22.5%2017L17%2022.5L0%205.5Z%20M48%2048H42.5L25.5%2031L31%2025.5L48%2042.5Z%22/%3E%3Cpath%20fill%3D%22%23F5F7FA%22%20transform%3D%22translate%2862%2036.5%29%22%20d%3D%22M0.46%200%208.87%20-12.54%200.53%20-25H5.88L11.69%20-16.02L17.36%20-25H22.68L14.37%20-12.61L22.78%200H17.46L11.62%20-9.12L5.77%200Z%20M34.65%200.56Q31.55%200.56%2029.3%20-0.53Q27.04%20-1.62%2025.76%20-3.57Q24.47%20-5.53%2024.26%20-8.13L28.91%20-8.42Q29.23%20-5.99%2030.67%20-4.68Q32.11%20-3.38%2034.72%20-3.38Q36.94%20-3.38%2038.15%20-4.21Q39.37%20-5.04%2039.37%20-6.62Q39.37%20-7.57%2038.91%20-8.31Q38.45%20-9.05%2037.15%20-9.68Q35.85%20-10.32%2033.27%20-10.92Q30.18%20-11.62%2028.31%20-12.52Q26.44%20-13.42%2025.6%20-14.77Q24.75%20-16.13%2024.75%20-18.17Q24.75%20-20.35%2025.85%20-22.02Q26.94%20-23.7%2028.94%20-24.63Q30.95%20-25.56%2033.77%20-25.56Q36.76%20-25.56%2038.86%20-24.49Q40.95%20-23.42%2042.13%20-21.55Q43.31%20-19.68%2043.59%20-17.25L38.98%20-17.04Q38.73%20-19.08%2037.39%20-20.35Q36.06%20-21.62%2033.7%20-21.62Q31.73%20-21.62%2030.58%20-20.7Q29.44%20-19.79%2029.44%20-18.35Q29.44%20-17.32%2029.91%20-16.65Q30.39%20-15.99%2031.62%20-15.49Q32.85%20-15%2035.07%20-14.51Q38.42%20-13.77%2040.39%20-12.69Q42.36%20-11.62%2043.2%20-10.18Q44.05%20-8.73%2044.05%20-6.87Q44.05%20-4.58%2042.87%20-2.9Q41.69%20-1.23%2039.6%20-0.33Q37.5%200.56%2034.65%200.56Z%20M55.95%200.42Q53.13%200.42%2051.06%20-0.79Q48.98%20-2.01%2047.85%20-4.23Q46.73%20-6.44%2046.73%20-9.4Q46.73%20-12.36%2047.85%20-14.58Q48.98%20-16.8%2051.04%20-18.01Q53.1%20-19.23%2055.85%20-19.23Q58.52%20-19.23%2060.53%20-18.03Q62.54%20-16.83%2063.64%20-14.58Q64.75%20-12.32%2064.75%20-9.15V-8.13H51.41Q51.51%20-5.67%2052.75%20-4.42Q53.98%20-3.17%2055.99%20-3.17Q59.05%20-3.17%2059.89%20-5.77L64.51%20-5.49Q63.73%20-2.75%2061.46%20-1.16Q59.19%200.42%2055.95%200.42ZM51.41%20-11.16H60.11Q59.93%20-13.45%2058.79%20-14.56Q57.64%20-15.67%2055.85%20-15.67Q54.01%20-15.67%2052.85%20-14.51Q51.69%20-13.35%2051.41%20-11.16Z%20M76.62%200.42Q73.8%200.42%2071.73%20-0.79Q69.65%20-2.01%2068.52%20-4.23Q67.39%20-6.44%2067.39%20-9.4Q67.39%20-12.36%2068.52%20-14.58Q69.65%20-16.8%2071.71%20-18.01Q73.77%20-19.23%2076.51%20-19.23Q79.19%20-19.23%2081.2%20-18.03Q83.2%20-16.83%2084.31%20-14.58Q85.42%20-12.32%2085.42%20-9.15V-8.13H72.08Q72.18%20-5.67%2073.42%20-4.42Q74.65%20-3.17%2076.65%20-3.17Q79.72%20-3.17%2080.56%20-5.77L85.18%20-5.49Q84.4%20-2.75%2082.13%20-1.16Q79.86%200.42%2076.62%200.42ZM72.08%20-11.16H80.77Q80.6%20-13.45%2079.45%20-14.56Q78.31%20-15.67%2076.51%20-15.67Q74.68%20-15.67%2073.52%20-14.51Q72.36%20-13.35%2072.08%20-11.16Z%22/%3E%3C/svg%3E%0A";
 
 export async function GET() {
   return new ImageResponse(
     (
       <div
         style={{
-          background: "#050d1a",
           width: "100%",
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-          fontFamily: "system-ui, sans-serif",
-          padding: "60px",
-          position: "relative",
+          justifyContent: "space-between",
+          padding: "72px 80px",
+          background: "#070B14",
+          color: "#F5F7FA",
+          fontFamily: "sans-serif",
         }}
       >
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            backgroundImage:
-              "linear-gradient(rgba(255,45,120,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,45,120,0.05) 1px, transparent 1px)",
-            backgroundSize: "40px 40px",
-          }}
-        />
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "16px",
-            marginBottom: "32px",
-            position: "relative",
-          }}
-        >
-          <div
-            style={{
-              width: "56px",
-              height: "56px",
-              border: "2px solid #ff2d78",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: "28px",
-              color: "#ff2d78",
-              fontWeight: 900,
-            }}
-          >
-            X
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={LOGO} width={223} height={72} alt="" />
+        <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
+          <div style={{ fontSize: "72px", fontWeight: 700, lineHeight: 1.05, letterSpacing: "-0.03em", maxWidth: "900px" }}>
+            From connected exposures to an informed next step.
           </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ color: "white", fontSize: "32px", fontWeight: 900, letterSpacing: "4px" }}>XSEE</span>
-            <span
-              style={{
-                color: "#64748b",
-                fontSize: "12px",
-                letterSpacing: "3px",
-                textTransform: "uppercase",
-              }}
-            >
-              Cloud Attack Intelligence
-            </span>
+          <div style={{ fontSize: "28px", color: "#A9B1C3" }}>
+            AWS attack-path validation with evidence your team can act on.
           </div>
         </div>
-        <div
-          style={{
-            color: "white",
-            fontSize: "48px",
-            fontWeight: 800,
-            textAlign: "center",
-            lineHeight: 1.2,
-            marginBottom: "24px",
-            position: "relative",
-            maxWidth: "1000px",
-          }}
-        >
-          Prove Every Attack Path is Real
-        </div>
-        <div
-          style={{
-            color: "#94a3b8",
-            fontSize: "22px",
-            textAlign: "center",
-            maxWidth: "800px",
-            position: "relative",
-          }}
-        >
-          Discover what matters · Prove what is reachable · Verify the outcome
-        </div>
-        <div
-          style={{
-            display: "flex",
-            gap: "32px",
-            marginTop: "48px",
-            flexWrap: "wrap",
-            justifyContent: "center",
-            position: "relative",
-          }}
-        >
-          {STATS.map((stat) => (
-            <div
-              key={stat}
-              style={{
-                background: "rgba(255,45,120,0.1)",
-                border: "1px solid rgba(255,45,120,0.3)",
-                borderRadius: "8px",
-                padding: "12px 20px",
-                color: "#ff2d78",
-                fontSize: "16px",
-                fontWeight: 700,
-              }}
-            >
-              {stat}
-            </div>
-          ))}
-        </div>
+        <div style={{ display: "flex", height: "4px", width: "120px", background: "#FF1B8D" }} />
       </div>
     ),
-    { width: 1200, height: 630 }
+    { width: 1200, height: 630 },
   );
 }

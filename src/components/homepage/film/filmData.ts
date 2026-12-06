@@ -19,7 +19,7 @@ export const FILM_ACTS: FilmAct[] = [
     step: "Context",
     title: "Connected cloud context",
     summary:
-      "Explore resources, identities and attack paths in the Prism concept interface.",
+      "Explore resources, identities and attack paths in the illustrative product view.",
   },
   {
     id: "paths",
@@ -61,7 +61,7 @@ export const FILM_ACTS: FilmAct[] = [
     id: "xsee",
     start: 36.6,
     end: 42.1,
-    step: "Xsee",
+    step: "XSee",
     title: "Know your next move",
     summary: "See the risk. Know your next move.",
   },
@@ -74,7 +74,7 @@ export const FILM_CAPTIONS: FilmCaption[] = [
   {
     start: 3.299,
     end: 4.01,
-    text: "Meet Xsee.",
+    text: "Meet XSee.",
   },
   {
     start: 4.401,
@@ -119,7 +119,7 @@ export const FILM_CAPTIONS: FilmCaption[] = [
   {
     start: 37.84,
     end: 38.423,
-    text: "Xsee.",
+    text: "XSee.",
   },
   {
     start: 38.778,

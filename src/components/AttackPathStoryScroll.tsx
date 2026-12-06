@@ -19,18 +19,18 @@ const STEPS = [
   },
   {
     step: 2,
-    title: "Xsee Maps Your Infrastructure",
+    title: "XSee Maps Your Infrastructure",
     body: "Every resource and connection discovered. Edges show how access flows.",
   },
   {
     step: 3,
     title: "Attack Path Discovery",
-    body: "Xsee highlights the path attackers would take: Internet → IAM → EC2 → Database.",
+    body: "XSee highlights the path attackers would take: Internet → IAM → EC2 → Database.",
   },
   {
     step: 4,
     title: "Breach Prevention",
-    body: "Xsee recommends and tracks remediation. The attack path is closed.",
+    body: "XSee recommends and tracks remediation. The attack path is closed.",
   },
 ] as const;
 
@@ -102,7 +102,7 @@ export default function AttackPathStoryScroll() {
             From Breach to Prevention
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-base text-slate-400 md:text-lg">
-            One flow: how breaches happen, how Xsee maps and highlights the path, then blocks it.
+            One flow: how breaches happen, how XSee maps and highlights the path, then blocks it.
           </p>
         </div>
 

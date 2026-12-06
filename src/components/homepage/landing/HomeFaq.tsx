@@ -7,7 +7,7 @@ export const FAQ_ITEMS = [
   {
     question: "What is XSee?",
     answer:
-      "Xsee is a cloud attack validation platform that connects exposures, evaluates attack paths with evidence, and helps security teams prioritize remediation and reassess risk after changes.",
+      "XSee is a cloud attack validation platform that connects exposures, evaluates attack paths with evidence, and helps security teams prioritize remediation and reassess risk after changes.",
   },
   {
     question: "What does XSee help teams understand?",

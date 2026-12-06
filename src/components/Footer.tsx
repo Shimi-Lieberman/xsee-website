@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import BrandLogo from "@/components/BrandLogo";
 import { Linkedin, Youtube } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
 
@@ -15,59 +15,9 @@ export default function Footer() {
     >
       <div className="ft-grid max-w-6xl mx-auto w-full px-6 py-12 grid grid-cols-1 gap-10 footer-inner sm:grid-cols-2 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)]">
         <div>
-          <Link
-            href="/"
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: "12px",
-              marginBottom: "20px",
-              textDecoration: "none",
-            }}
-          >
-            <span className="nav-logo-mark-wrap">
-              <Image
-                src="/logo-symbol-only.svg"
-                width={44}
-                height={44}
-                alt=""
-                className="nav-logo-mark"
-                style={{ background: "transparent" }}
-              />
-            </span>
-            <div
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                lineHeight: 1,
-              }}
-            >
-              <span
-                style={{
-                  color: "#0b1220",
-                  fontWeight: 800,
-                  fontSize: "18px",
-                  letterSpacing: "0.16em",
-                  fontFamily: "var(--font-sans)",
-                }}
-              >
-                XSee
-              </span>
-              <span
-                style={{
-                  color: "#6B7688",
-                  fontSize: "7px",
-                  letterSpacing: "0.22em",
-                  textTransform: "uppercase",
-                  marginTop: "3px",
-                }}
-              >
-                Trust Nothing. Prove Everything.
-              </span>
-            </div>
-          </Link>
+          <BrandLogo href="/" tone="auto" height={36} tagline className="mb-5" />
           <p className="text-base leading-relaxed max-w-md mb-5 text-[#3A4658]">
-            Xsee is a cloud attack validation platform.
+            XSee is a cloud attack validation platform.
           </p>
           <Link
             href="/security"

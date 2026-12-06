@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import BrandLogo from "@/components/BrandLogo";
 import { useEffect, useState } from "react";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
@@ -86,26 +86,7 @@ export default function HomeNav({ initialDark = false }: { initialDark?: boolean
         data-tone={dark ? "dark" : "light"}
       >
         <div className="mx-auto box-border flex h-[64px] max-w-[1400px] items-center justify-between gap-3 px-6 max-[420px]:px-4 lg:px-10">
-          <Link
-            href="/#top"
-            className="inline-flex shrink-0 items-center gap-2 rounded-md"
-            aria-label="XSee home"
-          >
-            <Image
-              src="/logo-symbol-only.svg"
-              width={30}
-              height={30}
-              alt=""
-              priority
-              className="h-[30px] w-[30px] shrink-0"
-            />
-            <span
-              className="text-[23px] font-semibold leading-none tracking-[-0.045em]"
-              style={{ color: dark ? "#f7f3fb" : "#2d2539" }}
-            >
-              Xsee
-            </span>
-          </Link>
+          <BrandLogo href="/#top" tone={dark ? "dark" : "light"} height={28} />
 
           <nav
             className="hidden items-center gap-4 md:flex lg:gap-9"

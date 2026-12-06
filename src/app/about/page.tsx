@@ -47,7 +47,7 @@ export default function AboutPage() {
   return (
     <div className="hp-page min-h-screen">
       <HomeNav />
-      <main className="hp-page-main mx-auto w-full max-w-[100vw]">
+      <main className="hp-page-main xsee-about-page mx-auto w-full max-w-[100vw]">
         <section className="xsee-journey-section" aria-labelledby="about-title">
           <div className="hp-container">
             <div className="xsee-section-heading">

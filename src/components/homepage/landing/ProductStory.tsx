@@ -71,7 +71,7 @@ export default function ProductStory() {
           </h2>
           <p>
             Follow an illustrative AWS permission escalation scenario through
-            the Xsee workflow.
+            the XSee workflow.
           </p>
         </div>
         <div className="pr-step-nav" aria-label="Product story steps">

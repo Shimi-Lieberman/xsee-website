@@ -2012,7 +2012,7 @@
 }
 
 .xsee-request-copy h1,
-.xsee-about-title {
+.xsee-about-title { margin-bottom: 20px !important;
   margin: 16px 0 0;
   color: var(--hp-ink);
   font-size: clamp(32px, 5vw, 52px);
@@ -2308,3 +2308,9 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.brand-on-dark { display: none; }
+.hp-film-credits .brand-on-light { display: none; }
+.hp-film-credits .brand-on-dark { display: block; }
+.xsee-about-page .hp-container { padding-inline: clamp(20px, 4vw, 40px); max-width: 1160px; }
+@media (prefers-reduced-motion: reduce) { .hp-page *, .hp-page *::before, .hp-page *::after { scroll-behavior: auto !important; } }
