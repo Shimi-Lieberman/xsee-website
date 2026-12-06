@@ -21,7 +21,7 @@ const BADGE_STYLE = {
   fontFamily: "var(--font-mono)",
   letterSpacing: "0.02em",
   background: "rgba(234, 179, 8, 0.12)",
-  color: "#b45309",
+  color: "#92400e",
   border: "1px solid rgba(234, 179, 8, 0.3)",
 } as const;
 

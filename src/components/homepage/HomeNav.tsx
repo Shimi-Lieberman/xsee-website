@@ -124,6 +124,7 @@ export default function HomeNav({ initialDark = false }: { initialDark?: boolean
           style={{
             maxHeight: menuOpen ? 400 : 0,
             opacity: menuOpen ? 1 : 0,
+            visibility: menuOpen ? "visible" : "hidden",
             borderTopWidth: menuOpen ? 1 : 0,
             // Fully opaque: a translucent panel let hero content show through the links.
             background: "#FFFFFF",

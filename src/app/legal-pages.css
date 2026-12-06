@@ -49,7 +49,7 @@
   gap: 6px;
   background: rgba(255, 27, 141, 0.08);
   border: 1px solid rgba(255, 27, 141, 0.2);
-  color: #d4006e;
+  color: #b8005e;
   border-radius: 20px;
   padding: 4px 14px;
   font-size: 11px;
@@ -119,7 +119,7 @@
 }
 
 .legal-toc-head {
-  color: #6B7688;
+  color: #566073;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -149,7 +149,7 @@
 .legal-toc-link.active {
   background: rgba(255, 27, 141, 0.08);
   border-left-color: #D4006E;
-  color: #d4006e;
+  color: #b8005e;
   padding-left: 8px;
 }
 
@@ -171,7 +171,7 @@
 }
 
 .legal-toc-other {
-  color: #6B7688;
+  color: #566073;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -422,7 +422,7 @@
 .legal-right-pill {
   background: rgba(255, 27, 141, 0.08);
   border: 1px solid rgba(255, 27, 141, 0.2);
-  color: #d4006e;
+  color: #b8005e;
   border-radius: 20px;
   padding: 5px 14px;
   font-size: 12px;
