@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import ValueReveal from "./ValueReveal";
 import { ConnectedArt, EvidenceArt, ReassessArt } from "./ValueArt";
 
 const POINTS = [
@@ -34,9 +35,9 @@ export default function ValueSection() {
         <ul className="lp-vx-list">
           {POINTS.map(({ title, body, Art }) => (
             <li key={title} className="lp-vx-item">
-              <div className="lp-vx-art" aria-hidden="true">
+              <ValueReveal>
                 <Art />
-              </div>
+              </ValueReveal>
               <div className="lp-vx-copy">
                 <h3>{title}</h3>
                 <p className="text-pretty">{body}</p>

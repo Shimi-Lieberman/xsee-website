@@ -52,6 +52,14 @@ const STEPS = [
   },
 ];
 
+const PATH_NODES: [string, string, string, string?][] = [
+  ["CI", "ci-deploy", "IAM role", "/aws-icons/Res_AWS-Identity-Access-Management_Role_48.svg"],
+  ["↗", "PassRole", "Permission"],
+  ["λ", "CreateFunction", "Lambda action", "/aws-icons/Arch_AWS-Lambda_64.svg"],
+  ["◇", "production-role", "Target identity", "/aws-icons/Res_AWS-Identity-Access-Management_Role_48.svg"],
+];
+const LIT: number[][] = [[0, 1, 2, 3], [1, 2], [1], [0, 1, 2, 3]];
+
 export default function ProductStory() {
   const [active, setActive] = useState(0);
   const step = STEPS[active];
@@ -129,15 +137,20 @@ export default function ProductStory() {
               className="pr-path"
               aria-label="Deployment role through PassRole and Lambda creation to a production role"
             >
-              {[
-                ["CI", "ci-deploy", "IAM role"],
-                ["↗", "PassRole", "Permission"],
-                ["λ", "CreateFunction", "Lambda action"],
-                ["◇", "production-role", "Target identity"],
-              ].map(([symbol, name, type], i) => (
-                <div className="pr-path-item" key={name}>
-                  <div className={`pr-resource pr-resource-${i}`}>
-                    <span>{symbol}</span>
+              {PATH_NODES.map(([symbol, name, type, icon], i) => (
+                <div
+                  className={`pr-path-item${LIT[active].includes(i) ? "" : " is-dim"}`}
+                  key={name}
+                >
+                  <div
+                    className={`pr-resource pr-resource-${i}${icon ? " pr-resource-icon" : ""}`}
+                  >
+                    {icon ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={icon} alt="" width={44} height={44} />
+                    ) : (
+                      <span>{symbol}</span>
+                    )}
                   </div>
                   <strong>{name}</strong>
                   <small>{type}</small>
@@ -151,7 +164,7 @@ export default function ProductStory() {
                 </div>
               ))}
             </div>
-            <div className="pr-review-content">
+            <div className="pr-review-content" key={active}>
               {active < 2 ? (
                 <>
                   <div className="pr-review-row">

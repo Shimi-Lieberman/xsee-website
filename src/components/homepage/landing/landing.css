@@ -337,3 +337,24 @@
   .lp-vx-art { flex: 0 0 440px; }
   .lp-vx-copy { flex: 1; }
 }
+
+/* Value illustrations: one-shot entrance, armed only when JS runs and motion is allowed */
+.lp-vx-svg { overflow: visible; }
+.lp-vx-art { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.lp-vx-art[data-motion="armed"] .vx-draw { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.lp-vx-art[data-motion="armed"] .vx-pop { opacity: 0; transform: scale(0.82); transform-box: fill-box; transform-origin: center; }
+.lp-vx-art.is-in .vx-draw { animation: vx-draw 0.9s cubic-bezier(0.4, 0, 0.2, 1) both; animation-delay: var(--d, 0s); }
+.lp-vx-art.is-in .vx-pop { animation: vx-pop 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) both; animation-delay: var(--d, 0s); }
+.lp-vx-art.is-in .vx-pulse { transform-box: fill-box; transform-origin: center; animation: vx-pulse 0.7s ease-out both; animation-delay: var(--d, 0s); }
+@keyframes vx-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes vx-pop { from { opacity: 0; transform: scale(0.82); } to { opacity: 1; transform: scale(1); } }
+@keyframes vx-pulse { 0% { transform: scale(1); } 50% { transform: scale(1.35); } 100% { transform: scale(1); } }
+@media (hover: hover) {
+  .lp-vx-item:hover .lp-vx-art { transform: translateY(-4px) rotate(-0.6deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp-vx-art, .lp-vx-art * { animation: none !important; transition: none !important; }
+  .lp-vx-art .vx-draw { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
+  .lp-vx-art .vx-pop { opacity: 1 !important; transform: none !important; }
+  .lp-vx-item:hover .lp-vx-art { transform: none !important; }
+}
