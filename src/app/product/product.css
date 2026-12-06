@@ -205,3 +205,29 @@
   .xe-panel { animation: none; }
   .pv-steps::before, .pv-step { animation: none; }
 }
+
+/* connected path diagram */
+.cp { width: 100%; max-width: 540px; margin-inline: auto; }
+.cp-path { list-style: none; margin: 0; padding: 0; }
+.cp-row { display: flex; align-items: stretch; gap: 12px; }
+.cp-node { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left; cursor: pointer; border: 1px solid var(--xp-line-d); border-radius: 14px; background: rgba(255, 255, 255, 0.04); color: #f5f7fa; padding: 16px 18px; font: inherit; transition: border-color 0.2s, background 0.2s; }
+.cp-node:hover { border-color: rgba(255, 79, 168, 0.5); }
+.cp-node[aria-pressed="true"] { border-color: var(--xp-mag-l); background: rgba(255, 79, 168, 0.1); }
+.cp-node:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.cp-kind { font: 500 12px/1.2 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: #c3c8d4; }
+.cp-name { font-size: 17px; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em; }
+.cp-tag { display: inline-block; border-radius: 999px; padding: 3px 10px; font: 500 12px/1.4 var(--font-mono); letter-spacing: 0.04em; }
+.cp-tag--obs { background: rgba(94, 205, 150, 0.16); color: var(--xp-obs); }
+.cp-tag--sim { background: rgba(255, 91, 175, 0.18); color: var(--xp-sim); }
+.cp-tag--unt { background: rgba(160, 166, 181, 0.18); color: var(--xp-unt); }
+.cp-faint { display: none; align-self: center; width: 130px; flex-shrink: 0; border: 1px dashed rgba(255, 255, 255, 0.14); border-radius: 10px; padding: 10px 12px; font-size: 13px; line-height: 1.35; color: rgba(195, 200, 212, 0.5); }
+.cp-link { display: flex; align-items: center; gap: 14px; min-height: 76px; padding-left: 28px; }
+.cp-line { align-self: stretch; width: 0; border-left: 2px solid var(--xp-mag-l); }
+.cp-link--unt .cp-line { border-left-style: dashed; border-left-color: rgba(255, 79, 168, 0.55); }
+.cp-link-text { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 0; }
+.cp-note { font-size: 14px; line-height: 1.4; color: #c3c8d4; }
+.cp-detail { margin: 20px 0 0; border-top: 1px solid var(--xp-line-d); padding-top: 16px; font-size: 15px; line-height: 1.6; color: #e4e7ee; }
+.cp-detail strong { color: #fff; font-weight: 600; }
+.cp-caption { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: #aeb4c2; }
+@media (min-width: 640px) { .cp-faint { display: block; } }
+@media (prefers-reduced-motion: reduce) { .cp-node { transition: none; } }

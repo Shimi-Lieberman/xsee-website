@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { pageMetadata } from "@/lib/pageMetadata";
@@ -8,6 +7,7 @@ import "./product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import AttackGraphCinematic from "@/components/homepage/AttackGraphCinematic";
 import ProductHeroVisual from "@/components/product/ProductHeroVisual";
+import ConnectedPathDiagram from "@/components/product/ConnectedPathDiagram";
 import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
 
@@ -81,23 +81,10 @@ export default function ProductPage() {
           <div className="xp-wrap xp-row">
             <div className="xp-copy">
               <p className="hp-eyebrow">1 · Connected AWS exposures</p>
-              <h2 id="xp-connect">Understand which exposures matter together.</h2>
-              <p>Xsee assesses your AWS environment and shows how individual exposures link into one path, so you can reason about a path rather than a pile of alerts.</p>
+              <h2 id="xp-connect">See how separate exposures connect.</h2>
+              <p>Xsee reads your AWS environment and links individual exposures into one path, so your team reviews a path instead of a pile of alerts.</p>
             </div>
-            <figure className="xp-figure">
-              <div className="xp-visual xp-visual--image">
-                <Image
-                  src="/images/exposure-path.webp"
-                  alt="Abstract network of resources with one highlighted path connecting several nodes"
-                  width={848}
-                  height={1264}
-                  sizes="(max-width: 900px) 92vw, 540px"
-                />
-              </div>
-              <figcaption className="xp-caption">
-                <strong>Concept illustration</strong> · not customer data
-              </figcaption>
-            </figure>
+            <ConnectedPathDiagram />
           </div>
         </section>
 
