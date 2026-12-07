@@ -70,7 +70,7 @@ body .sg-under-attack .sg-motif { float:right; width:38%; margin:-15px -20px 20p
 body .sg-under-attack h1 { color:#251b32; font-weight:560; font-size:clamp(38px,4.5vw,58px); letter-spacing:-.05em; }
 body .sg-under-attack main section { clear:both; }
 body .sg-under-attack ol li { border-color:#dac9e0!important; border-radius:16px; padding:23px; }
-body .sg-under-attack a[href^="mailto:"] { border-radius:999px; background:#bd0063!important; }
+body .sg-under-attack main a[href^="mailto:"] { border-radius:999px; background:#bd0063!important; }
 body .sg-changelog main>div { max-width:1000px!important; position:relative; }
 body .sg-changelog main h1 { font-size:clamp(42px,5vw,68px)!important; font-weight:560!important; letter-spacing:-.05em!important; }
 body .sg-changelog main>.sg-motif { float:right; }
