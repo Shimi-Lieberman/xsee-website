@@ -3,7 +3,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { ArrowRight, Play, ShieldCheck } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
-import HeroPathArt from "./HeroPathArt";
+import SignalWorld from "@/components/signal/SignalWorld";
 import FilmDialog from "../film/FilmDialog";
 import "../film/xsee-film.css";
 import "./prism-home.css";
@@ -62,7 +62,7 @@ export default function PrismHero() {
           </div>
         </div>
         <div id="experience" className="pr-product-stage">
-          <HeroPathArt />
+          <SignalWorld />
           <button
             type="button"
             className="pr-tour-thumb"

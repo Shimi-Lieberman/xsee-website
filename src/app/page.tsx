@@ -5,7 +5,7 @@ import "./film.css";
 import "@/components/homepage/landing/landing.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import PrismHero from "@/components/homepage/landing/PrismHero";
-import ProductStory from "@/components/homepage/landing/ProductStory";
+import EvidenceLab from "@/components/signal/EvidenceLab";
 import ValueSection from "@/components/homepage/landing/ValueSection";
 import FounderSection from "@/components/homepage/FounderSection";
 import HomeFaq from "@/components/homepage/landing/HomeFaq";
@@ -14,6 +14,8 @@ import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
 import JourneyNav from "@/components/journey/JourneyNav";
 import "@/components/journey/journey-polish.css";
+
+import "@/components/signal/signal-preview.css";
 
 const HOME_STOPS = [
   { label: "Connect", target: "experience" },
@@ -65,7 +67,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Home() {
   return (
-    <div className="hp-page lp-root min-h-screen">
+    <div className="hp-page lp-root sw-preview min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -81,7 +83,7 @@ export default function Home() {
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <PrismHero />
         <SignalBridge focus={0} aperture />
-        <ProductStory />
+        <EvidenceLab />
         <SignalBridge steps={["Decide", "Reassess"]} focus={1} aperture />
         <ValueSection />
         <SignalBridge quiet />

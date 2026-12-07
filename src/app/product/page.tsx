@@ -4,10 +4,12 @@ import "../homepage.css";
 import "./product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import AttackGraphCinematic from "@/components/homepage/AttackGraphCinematic";
-import ProductHero from "@/components/product/ProductHero";
+import ProductHero from "@/components/signal/SignalProductHero";
 import "@/components/product/product-hero.css";
 import ConnectedPathDiagram from "@/components/product/ConnectedPathDiagram";
-import EvidenceExplorer from "@/components/product/EvidenceExplorer";
+import EvidenceLab from "@/components/signal/EvidenceLab";
+import "@/components/signal/signal-preview.css";
+import "@/components/homepage/landing/prism-home.css";
 import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
 import JourneyNav from "@/components/journey/JourneyNav";
@@ -43,7 +45,7 @@ const RECEIVE = [
 
 export default function ProductPage() {
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page xsee-product-page sw-preview min-h-screen">
       <HomeNav />
       <JourneyNav stops={PRODUCT_STOPS} showAfter="j-connect" hideAt="journey-close" />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
@@ -80,16 +82,7 @@ export default function ProductPage() {
         </section>
 
         <SignalBridge steps={["Connect", "Inspect"]} focus={1} aperture />
-        <section id="j-inspect" className="xp-section" aria-labelledby="xp-evidence">
-          <div className="xp-wrap">
-            <div className="xp-head xp-head--split">
-              <p className="hp-eyebrow">2 · Evidence with clear scope</p>
-              <h2 id="xp-evidence">See the gaps as clearly as the findings.</h2>
-            </div>
-            <p className="xp-lede-sm">Every step carries one of three labels. Choose one to see what it means in the sample scenario, and what it does not prove.</p>
-            <EvidenceExplorer />
-          </div>
-        </section>
+        <EvidenceLab id="j-inspect" />
 
         <SignalBridge steps={["Inspect", "Decide"]} focus={1} aperture />
         <section id="j-decide" className="xp-section xp-section--tint" aria-labelledby="xp-decide">
