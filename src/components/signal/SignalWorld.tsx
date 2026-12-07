@@ -1,5 +1,6 @@
 "use client";
 import { useId, useState } from "react";
+import Image from "next/image";
 import { ArrowRight, Focus, Layers3 } from "lucide-react";
 
 const nodes = [
@@ -29,7 +30,7 @@ export default function SignalWorld() {
           <g key={`${selected}-${focused}`} className="sw-spark" fill="#d0006b"><circle cx={selected===0?119:selected===1?350:581} cy={selected===1?134:235} r="7"/><circle cx={selected===0?119:selected===1?350:581} cy={selected===1?134:235} r="18" fill="none" stroke="#d0006b" opacity=".3"/></g>
         </svg>
         <div className="sw-cloud-caption sw-background" aria-hidden="true">AWS / SAMPLE ESTATE</div>
-        {nodes.map((n,i)=><button key={n.name} className="sw-node" data-active={selected===i} style={{left:`${n.x}%`,top:`${n.y}%`}} aria-pressed={selected===i} onClick={()=>{setSelected(i);setFocused(true);}} onKeyDown={e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;e.preventDefault();const next=(i+(e.key==="ArrowRight"?1:2))%3;setSelected(next);setFocused(true);const buttons=e.currentTarget.parentElement?.querySelectorAll<HTMLButtonElement>(".sw-node");buttons?.[next].focus();}}><span className="sw-node-tile">{/* eslint-disable-next-line @next/next/no-img-element */}<img src={`/aws-icons/${n.icon}`} alt="" width="52" height="52"/></span><small>{n.service}</small><strong>{n.name}</strong></button>)}
+        {nodes.map((n,i)=><button key={n.name} className="sw-node" data-active={selected===i} style={{left:`${n.x}%`,top:`${n.y}%`}} aria-pressed={selected===i} onClick={()=>{setSelected(i);setFocused(true);}} onKeyDown={e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;e.preventDefault();const next=(i+(e.key==="ArrowRight"?1:2))%3;setSelected(next);setFocused(true);const buttons=e.currentTarget.parentElement?.querySelectorAll<HTMLButtonElement>(".sw-node");buttons?.[next].focus();}}><span className="sw-node-tile"><Image src={`/aws-icons/${n.icon}`} alt="" width="52" height="52"/></span><small>{n.service}</small><strong>{n.name}</strong></button>)}
         <span className="sw-orbit-label sw-background" aria-hidden="true">Connected context.<br/>A clearer next move.</span>
       </div>
       <div className="sw-world-bottom"><div className="sw-view-switch" aria-label="Diagram view"><button type="button" aria-pressed={!focused} onClick={()=>setFocused(false)}><Layers3 size={14}/> Context</button><button type="button" aria-pressed={focused} onClick={()=>setFocused(true)}><Focus size={14}/> Follow the path</button></div><span>SELECT A RESOURCE <ArrowRight size={13}/></span></div>
