@@ -1,7 +1,7 @@
 /**
  * Fictional, simulated scenario for the hero Evidence Console.
  * All identifiers are invented; nothing here connects to a real account.
- * The workflow mirrors the verified product boundary: XSEE assesses with
+ * The workflow mirrors the verified product boundary: Xsee assesses with
  * read-only access, the customer's team approves and applies any change.
  */
 
@@ -61,7 +61,7 @@ export const CONSOLE_SCRIPT: ConsoleEvent[] = [
   { kind: "line", status: "pending", text: "CR-118 sent to platform-security", delay: 500 },
   { kind: "line", tone: "event", text: "event  CR-118 approved by owner team", delay: 1800 },
   { kind: "line", tone: "event", text: "event  Change applied by customer pipeline", delay: 900 },
-  { kind: "line", tone: "muted", text: "XSEE holds no write access", delay: 400 },
+  { kind: "line", tone: "muted", text: "Xsee holds no write access", delay: 400 },
 
   { kind: "command", text: "xsee recheck AP-07", delay: 1500 },
   { kind: "line", status: "verified", text: "app-runtime can no longer read exports", delay: 1000 },
@@ -93,4 +93,4 @@ export const CONSOLE_STATIC_SNAPSHOT: ConsoleEvent[] = [
 ];
 
 export const CONSOLE_ACCESSIBLE_SUMMARY =
-  "Automated demo in a simulated environment with fictional resources. XSEE runs a read-only assessment, finds candidate attack path AP-07 from a public web server through an IAM role to a billing-exports bucket, and validates it with observed, simulated, and untested checks. It proposes a scoped policy change; the customer's team approves and applies it. A re-check verifies the path is closed, and later configuration drift flags that closure for reassessment.";
+  "Automated demo in a simulated environment with fictional resources. Xsee runs a read-only assessment, finds candidate attack path AP-07 from a public web server through an IAM role to a billing-exports bucket, and validates it with observed, simulated, and untested checks. It proposes a scoped policy change; the customer's team approves and applies it. A re-check verifies the path is closed, and later configuration drift flags that closure for reassessment.";

@@ -19,7 +19,7 @@ export const FILM_ACTS: FilmAct[] = [
     step: "Context",
     title: "Connected cloud context",
     summary:
-      "Explore resources, identities and attack paths in the Prism concept interface.",
+      "Explore resources, identities and attack paths in the illustrative product view.",
   },
   {
     id: "paths",

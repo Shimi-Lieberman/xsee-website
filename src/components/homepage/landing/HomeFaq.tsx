@@ -1,28 +1,28 @@
 export const FAQ_ITEMS = [
   {
-    question: "What is next for Xsee?",
+    question: "Which cloud environments does Xsee support?",
     answer:
-      "Our roadmap expands Xsee’s attack validation capabilities to Google Cloud (GCP), Microsoft Azure, and air-gapped environments.",
+      "Xsee currently supports AWS. Contact us to discuss your environment and assessment needs.",
   },
   {
-    question: "What is XSEE?",
+    question: "What is Xsee?",
     answer:
-      "Xsee is a cloud attack validation platform that connects exposures, evaluates attack paths with evidence, and helps security teams prioritize remediation and reassess risk after changes.",
+      "Xsee is an AWS attack-path assessment. It connects exposures into paths, shows the evidence and gaps behind each one, and reassesses the path after your team makes a change.",
   },
   {
-    question: "What does XSEE help teams understand?",
+    question: "What will my team see?",
     answer:
-      "XSEE helps teams understand how AWS identities, permissions and network exposures connect, so they can prioritize paths to review.",
+      "How AWS identities, permissions and network exposures connect, so you can pick which path to review first.",
   },
   {
-    question: "Does XSEE require agents?",
+    question: "Does Xsee require agents?",
     answer:
-      "XSEE uses a read-only IAM role for assessment and does not require agents on your workloads.",
+      "Xsee uses a read-only IAM role for assessment and does not require agents on your workloads.",
   },
   {
-    question: "Does XSEE make changes in my AWS account?",
+    question: "Does Xsee make changes in my AWS account?",
     answer:
-      "Your team decides on and applies remediation. XSEE can reassess the relevant path after a change.",
+      "Your team decides on and applies remediation. Xsee can reassess the relevant path after a change.",
   },
 ] as const;
 
@@ -32,7 +32,6 @@ export default function HomeFaq() {
       id="faq"
       className="lp-value lp-faq"
       aria-labelledby="lp-faq-title"
-      data-nav-tone="dark"
     >
       <div className="lp-value-inner">
         <div className="lp-value-head">

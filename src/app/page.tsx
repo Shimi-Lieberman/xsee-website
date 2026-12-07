@@ -11,6 +11,16 @@ import FounderSection from "@/components/homepage/FounderSection";
 import HomeFaq from "@/components/homepage/landing/HomeFaq";
 import ClosingInvite from "@/components/homepage/landing/ClosingInvite";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
+import JourneyNav from "@/components/journey/JourneyNav";
+import "@/components/journey/journey-polish.css";
+
+const HOME_STOPS = [
+  { label: "Connect", target: "experience" },
+  { label: "Inspect", target: "product-story" },
+  { label: "Decide", target: "value" },
+  { label: "Reassess", target: "reassess" },
+];
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -18,11 +28,11 @@ const structuredData = {
     {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      name: "XSEE",
+      name: "Xsee",
       url: SITE_URL,
       logo: `${SITE_URL}/icon-512.png`,
       slogan: "Trust Nothing. Prove Everything.",
-      description: "Xsee is a cloud attack validation platform.",
+      description: "Xsee is an AWS attack-path assessment for lean security teams.",
       sameAs: [
         "https://www.linkedin.com/company/xsee-cybersecurity/",
         "https://www.youtube.com/@xseecybersecurity",
@@ -39,7 +49,7 @@ const structuredData = {
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
-      name: "XSEE",
+      name: "Xsee",
       url: SITE_URL,
       publisher: { "@id": `${SITE_URL}/#organization` },
     },
@@ -47,9 +57,9 @@ const structuredData = {
 };
 
 export const metadata: Metadata = pageMetadata({
-  title: "Xsee | Cloud Attack Validation Platform",
+  title: "Xsee | AWS Attack-Path Assessment",
   description:
-    "Xsee is a cloud attack validation platform. Understand connected exposures, validate attack paths with evidence, and make confident remediation decisions.",
+    "Small team. Bigger security impact. Connect AWS exposures, inspect the evidence and gaps, and focus your next fix. Your team makes the change; Xsee reassesses the path.",
   path: "/",
 });
 
@@ -63,16 +73,22 @@ export default function Home() {
         }}
       />
       <HomeNav />
+      <JourneyNav
+        stops={HOME_STOPS}
+        showAfter="experience"
+        hideAt="journey-close"
+      />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <PrismHero />
+        <SignalBridge focus={0} aperture />
         <ProductStory />
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} aperture />
         <ValueSection />
+        <SignalBridge quiet />
         <FounderSection />
         <HomeFaq />
         <ClosingInvite />
-        <div className="hp-film-credits" data-nav-tone="dark">
-          <Footer />
-        </div>
+        <Footer />
       </main>
     </div>
   );

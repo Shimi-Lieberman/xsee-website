@@ -146,7 +146,7 @@ export async function POST(request: Request) {
         ? [`Role ARN you sent: ${awsRoleArn}`, `Region: ${awsRegion}`, ``]
         : [`We'll send you instructions to connect a read-only IAM role when we schedule.`, ``]),
       ``,
-      `— The XSEE Team`,
+      `— The Xsee Team`,
       `sales@xsee.io`,
     ].join("\n");
 

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
-import Nav from "@/components/Nav";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
 import GlobalScripts from "@/components/GlobalScripts";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Responding to an AWS incident — XSEE",
+  title: "Responding to an AWS incident — Xsee",
   description:
-    "If you are responding to a suspected AWS incident, XSEE can help your team map which identities and resources are reachable. Contact our team to discuss.",
+    "If you are responding to a suspected AWS incident, Xsee can help your team map which identities and resources are reachable. Contact our team to discuss.",
   path: "/under-attack",
 });
 
@@ -17,7 +18,7 @@ const CONTACT_URL = "mailto:security@xsee.io?subject=AWS%20incident%20%E2%80%94%
 const STEPS = [
   {
     title: "Contact our team",
-    detail: "Email us with what you can share. We will reply to discuss whether XSEE is a fit for your situation.",
+    detail: "Email us with what you can share. We will reply to discuss whether Xsee is a fit for your situation.",
   },
   {
     title: "Connect a read-only IAM role",
@@ -26,11 +27,11 @@ const STEPS = [
   {
     title: "Review reachable paths",
     detail:
-      "XSEE maps identities, permissions and network exposure, and labels each step by what was checked. It is not a forensic or intrusion-detection tool.",
+      "Xsee maps identities, permissions and network exposure, and labels each step by what was checked. It is not a forensic or intrusion-detection tool.",
   },
   {
     title: "Your team decides on containment",
-    detail: "XSEE does not make changes in your account. Your responders choose and apply any actions.",
+    detail: "Xsee does not make changes in your account. Your responders choose and apply any actions.",
   },
 ];
 
@@ -44,13 +45,12 @@ const CONTAINMENT_STEPS = [
 
 export default function UnderAttackPage() {
   return (
-    <>
-      <ScrollProgressBar />
+    <div className="hp-page xsee-product-page min-h-screen">
       <GlobalScripts />
-      <Nav />
-      <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: "80px" }}>
+      <HomeNav />
+      <main style={{ background: "#f7f9fc", minHeight: "100vh" }}>
         <div className="page-container-md">
-          <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#b45309" }}>
+          <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#b4005f" }}>
             Incident support
           </p>
 
@@ -59,7 +59,7 @@ export default function UnderAttackPage() {
           </h1>
 
           <p className="text-lg text-[#475569] mb-10 leading-relaxed text-pretty">
-            XSEE can help your team see which identities, permissions and resources are reachable in the affected
+            Xsee can help your team see which identities, permissions and resources are reachable in the affected
             account, using a read-only IAM role. Contact us to discuss your situation.
           </p>
 
@@ -67,7 +67,7 @@ export default function UnderAttackPage() {
             <a
               href={CONTACT_URL}
               className="flex min-h-11 items-center justify-center gap-2 font-bold text-white px-7 py-3.5 rounded-xl text-base"
-              style={{ background: "#0b1220" }}
+              style={{ background: "#d6006f", color: "#ffffff" }}
             >
               Contact our team
             </a>
@@ -77,7 +77,7 @@ export default function UnderAttackPage() {
             <h2
               id="how-we-help"
               className="text-xs font-bold uppercase tracking-widest font-mono mb-6"
-              style={{ color: "#7c8aa0" }}
+              style={{ color: "#566174" }}
             >
               How we can help
             </h2>
@@ -103,7 +103,7 @@ export default function UnderAttackPage() {
             <h2
               id="general-steps"
               className="text-xs font-bold uppercase tracking-widest font-mono mb-2"
-              style={{ color: "#7c8aa0" }}
+              style={{ color: "#566174" }}
             >
               General first steps
             </h2>
@@ -121,6 +121,6 @@ export default function UnderAttackPage() {
         </div>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

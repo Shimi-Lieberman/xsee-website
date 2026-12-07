@@ -8,10 +8,10 @@ import { Analytics } from "@/lib/analytics";
 import PilotSection from "@/components/homepage/PilotSection";
 
 const WORKFLOW = [
-  { title: "Proposed", copy: "XSEE proposes the smallest change that breaks the path, with the evidence behind it." },
+  { title: "Proposed", copy: "Xsee proposes the smallest change that breaks the path, with the evidence behind it." },
   { title: "Approved by your team", copy: "A person on your team decides whether to make the change.", approval: true },
-  { title: "Applied by your pipeline", copy: "Your team applies it in its own AWS workflow, outside XSEE." },
-  { title: "Verified closed", copy: "XSEE re-checks the same path and records what it found." },
+  { title: "Applied by your pipeline", copy: "Your team applies it in its own AWS workflow, outside Xsee." },
+  { title: "Verified closed", copy: "Xsee re-checks the same path and records what it found." },
   { title: "Validity re-assessed on change", copy: "When ongoing monitoring is configured, a relevant change prompts a fresh review." },
 ] as const;
 
@@ -95,7 +95,7 @@ function WorkflowSection() {
         <div className="xsee-section-heading">
           <p className="hp-eyebrow">From exposure to outcome</p>
           <h2 id="workflow-title">A path is closed when it is verified, not when a ticket is.</h2>
-          <p>Human approval stays with your team. Remediation is handed back to your AWS workflow; XSEE does not apply the change.</p>
+          <p>Human approval stays with your team. Remediation is handed back to your AWS workflow; Xsee does not apply the change.</p>
           <BeforeAfter />
           <p className="xsee-workflow-footnote"><Check size={15} aria-hidden /> Lifecycle coverage varies by technique and environment.</p>
         </div>
@@ -148,7 +148,7 @@ const RECORD = [
   { term: "What was checked", value: "Path XP-0142: public endpoint to customer data bucket, four steps." },
   { term: "When", value: "Re-checked after your team reported the change as applied." },
   { term: "Against which configuration", value: "The read-only snapshot collected at verification time." },
-  { term: "What was not tested", value: "Runtime behaviour, and any account XSEE was not granted read access to." },
+  { term: "What was not tested", value: "Runtime behaviour, and any account Xsee was not granted read access to." },
   { term: "When it stops being valid", value: "When a relevant identity, trust or network change is detected, if monitoring is configured." },
 ] as const;
 
@@ -193,7 +193,7 @@ function BeyondSection() {
         <h2 id="beyond-title" className="text-balance">
           Beyond detection. Toward continuous assurance.
         </h2>
-        <p className="text-pretty">Where XSEE goes next is a conversation we have in person.</p>
+        <p className="text-pretty">Where Xsee goes next is a conversation we have in person.</p>
       </div>
     </section>
   );

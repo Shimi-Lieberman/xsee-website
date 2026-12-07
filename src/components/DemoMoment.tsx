@@ -57,7 +57,7 @@ function AttackPathDemo() {
   return (
     <div className="flex flex-col gap-8 px-6 py-8 md:px-10 md:py-10">
       <p className="text-center text-sm font-medium text-slate-500">
-        XSEE automatically discovers the full attack path from internet entry to crown jewel.
+        Xsee automatically discovers the full attack path from internet entry to crown jewel.
       </p>
       <div className="relative w-full">
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row md:gap-4">
@@ -163,7 +163,7 @@ export default function DemoMoment() {
             href="#contact"
             className="mt-10 inline-flex h-12 items-center justify-center rounded-xl bg-[#FF1B8D] px-8 text-base font-semibold text-white shadow-[0_4px_14px_rgba(255, 27, 141,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(255, 27, 141,0.45)]"
           >
-            Request Demo
+            Book a walkthrough
           </Link>
         </motion.div>
 
@@ -218,7 +218,7 @@ export default function DemoMoment() {
                 <>
                   <Image
                     src="/platform-screenshot.png"
-                    alt="XSEE Cloud Attack Intelligence Platform - Overview dashboard"
+                    alt="Xsee Cloud Attack Intelligence Platform - Overview dashboard"
                     fill
                     className="object-contain object-top"
                     sizes="(max-width: 1280px) 100vw, 1280px"

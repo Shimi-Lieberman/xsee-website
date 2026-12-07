@@ -124,7 +124,7 @@ export default function FilmDialog({ open, onClose }: { open: boolean; onClose: 
             onEnded={() => setPlaying(false)}
             onVolumeChange={(e) => setMuted(e.currentTarget.muted)}
             onLoadedMetadata={(e) => setDuration(e.currentTarget.duration)}
-            aria-label="Xsee Prism product demo"
+            aria-label="Xsee product demo"
           />
           <p className="xf-caption" aria-live="off">
             {caption ? <span>{caption.text}</span> : null}

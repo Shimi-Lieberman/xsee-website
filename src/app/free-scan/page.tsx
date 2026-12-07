@@ -2,12 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ShieldCheck } from "lucide-react";
-import Nav from "@/components/Nav";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import { Analytics } from "@/lib/analytics";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
 import Footer from "@/components/Footer";
-
-const TRUST_ACCOUNT_ID = "722375386510";
+import SignalBridge from "@/components/SignalBridge";
 
 export default function FreeScanPage() {
   const [formData, setFormData] = useState({
@@ -23,10 +23,6 @@ export default function FreeScanPage() {
   useEffect(() => {
     Analytics.freeScanViewed();
   }, []);
-
-  async function copyToClipboard(text: string) {
-    await navigator.clipboard.writeText(text);
-  }
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -58,110 +54,58 @@ export default function FreeScanPage() {
   }
 
   return (
-    <>
-      <ScrollProgressBar />
-      <Nav />
-      <main className="page-container-sm min-w-0 block">
-        <div className="free-scan-page w-full min-w-0">
-        <section className="section sec-navy free-scan-hero">
-          <div className="container">
-            <div className="free-scan-hero-inner">
-              <span className="section-eyebrow mb-3 block text-center">Free attack-path assessment</span>
-              <h1 className="display-lg">Request your free attack-path assessment.</h1>
-              <p className="free-scan-sub">
-                Connect a read-only IAM role. Our team runs the assessment on your account and sends you the ranked report.
-              </p>
-              <div className="hero-proof-strip" style={{ marginTop: 24 }}>
-                <div className="hps-item">
-                  <div className="hps-dot" style={{ background: "var(--green)" }} />
-                  Read-only IAM boundary
-                </div>
-                <div className="hps-item">
-                  <div className="hps-dot" style={{ background: "var(--sky)" }} />
-                  No agents
-                </div>
-              </div>
-              <div className="my-8 grid grid-cols-1 gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-6 sm:grid-cols-3">
-                {[
-                  {
-                    title: "Read-only IAM",
-                    body: "Connect an IAM role with read-only permissions, under your control.",
-                  },
-                  {
-                    title: "No agents",
-                    body: "Nothing to install or deploy in your AWS account.",
-                  },
-                  {
-                    title: "Ranked report",
-                    body: "Our team sends your ranked assessment findings.",
-                  },
-                ].map(({ title, body }) => (
-                  <div key={title} className="text-center">
-                    <div className="text-lg font-bold text-white">{title}</div>
-                    <div className="mt-2 text-xs text-white/40 leading-relaxed">{body}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
+    <div className="hp-page xsee-product-page min-h-screen">
+      <HomeNav />
+      <main className="hp-page-main mx-auto w-full max-w-[100vw]">
+        <section className="xp-hero" aria-labelledby="fs-title">
+          <div className="xp-wrap">
+            <p className="hp-eyebrow">Free AWS attack-path assessment</p>
+            <h1 id="fs-title">Request your free AWS attack-path assessment.</h1>
+            <p className="xp-lede">
+              Tell us about your team. We agree scope and access with you first, then run the assessment and send a ranked report of connected paths and their evidence.
+            </p>
           </div>
         </section>
 
-        <section className="section sec-navy free-scan-steps">
-          <div className="container">
-            <h2 className="free-scan-section-title">How to connect your AWS account</h2>
-
-            <div className="free-scan-step">
-              <div className="free-scan-step-num">1</div>
-              <div>
-                <h3>Create read-only IAM role</h3>
-                <ul>
-                  <li>In your AWS Console, go to <strong>IAM → Roles → Create Role</strong></li>
-                  <li>Select <strong>Another AWS account</strong></li>
-                  <li>Account ID to trust: <code className="free-scan-code">{TRUST_ACCOUNT_ID}</code>
-                    <button type="button" onClick={() => copyToClipboard(TRUST_ACCOUNT_ID)} className="free-scan-copy">Copy</button>
-                  </li>
-                  <li>Attach policy: <strong>ReadOnlyAccess</strong> (AWS managed)</li>
-                  <li>Role name: <code className="free-scan-code">xsee-free-scan-role</code></li>
-                </ul>
-              </div>
+        <SignalBridge quiet />
+        <section className="xp-section" aria-labelledby="fs-flow">
+          <div className="xp-wrap">
+            <div className="xp-head xp-head--split">
+              <p className="hp-eyebrow">How it works</p>
+              <h2 id="fs-flow">Three steps, with your team in control.</h2>
             </div>
-
-            <div className="free-scan-step">
-              <div className="free-scan-step-num">2</div>
-              <div>
-                <h3>Copy the Role ARN</h3>
-                <p>After creating the role, click on it and copy the Role ARN. It looks like:</p>
-                <code className="free-scan-code-block">arn:aws:iam::YOUR_ACCOUNT_ID:role/xsee-free-scan-role</code>
-              </div>
-            </div>
-
-            <div className="free-scan-step">
-              <div className="free-scan-step-num">3</div>
-              <div>
-                <h3>Request your scan</h3>
-                <p>
-                  Submit the form below with your work details. We&apos;ll email you secure onboarding steps and can
-                  collect your Role ARN when you&apos;re ready.
-                </p>
-              </div>
-            </div>
-
-            <div className="free-scan-callout" style={{ marginTop: 32 }}>
-              <strong style={{ color: "var(--text-primary)" }}>About ReadOnlyAccess</strong>
-              <ul style={{ margin: "10px 0 0", paddingLeft: 20 }}>
-                <li>The AWS-managed ReadOnlyAccess policy grants no write actions.</li>
-                <li>
-                  It does include some data-read permissions (for example, reading S3 objects). If you need a narrower
-                  scope, ask us about a custom policy before you create the role.
+            <ol className="fs-flow">
+              {[
+                { title: "Request", text: "Submit the short form below with your work details." },
+                {
+                  title: "Scope and access review",
+                  text: "We go through scope and access with you directly. Secure onboarding details are shared with you privately, not on this page.",
+                },
+                { title: "Assessment and report", text: "Our team runs the assessment and sends you the ranked findings." },
+              ].map(({ title, text }) => (
+                <li key={title}>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
                 </li>
-                <li>XSEE does not apply changes in your account. Your team decides on and applies any fix.</li>
-                <li>You can revoke access at any time by deleting the role.</li>
+              ))}
+            </ol>
+            <aside className="fs-note" aria-label="About assessment access">
+              <h3>About assessment access</h3>
+              <ul>
+                <li>Access is read-only and no agents are installed in your AWS account.</li>
+                <li>
+                  Read-only access can include some data-read permissions (for example, reading S3 objects). If you need
+                  a narrower scope, tell us during the scope review.
+                </li>
+                <li>Xsee does not apply changes in your account. Your team decides on and applies any fix.</li>
+                <li>You can revoke access at any time.</li>
               </ul>
-            </div>
+            </aside>
           </div>
         </section>
 
-        <section className="section sec-navy free-scan-form-section">
+        <SignalBridge steps={["Connect", "Inspect"]} focus={1} />
+        <section className="xp-band xp-band--navy free-scan-form-section" aria-label="Request form">
           <div className="container">
             <div className="form-box free-scan-form-box">
               <h3 className="form-title">Request Your Free Risk Assessment</h3>
@@ -180,7 +124,7 @@ export default function FreeScanPage() {
                     }
                   }}
                 >
-                  <p className="text-sm text-white/50 text-center mb-6">We&apos;ll contact you to schedule the assessment.</p>
+                  <p className="free-scan-form-sub">We&apos;ll contact you to schedule the assessment.</p>
                   <div className="honeypot" aria-hidden="true">
                     <label htmlFor="freescan-website">Website</label>
                     <input
@@ -236,22 +180,21 @@ export default function FreeScanPage() {
                   </button>
                   <div
                     className="mt-3 flex items-start justify-center gap-2 text-center"
-                    style={{ fontSize: 13, color: "rgba(255,255,255,0.35)", lineHeight: 1.5 }}
+                    style={{ fontSize: 13, color: "#444b5c", lineHeight: 1.5 }}
                   >
-                    <ShieldCheck size={12} color="#4ade80" className="mt-0.5 shrink-0" aria-hidden />
-                    <span>You create the role. You can revoke access by deleting it.</span>
+                    <ShieldCheck size={12} color="#0b5d36" className="mt-0.5 shrink-0" aria-hidden />
+                    <span>You control access and can revoke it at any time.</span>
                   </div>
                   <p className="free-scan-note mt-4">
-                    No commitment · Read-only IAM
+                    No commitment · Read-only access
                   </p>
                 </form>
               )}
             </div>
           </div>
         </section>
-        <Footer />
-        </div>
       </main>
-    </>
+      <Footer />
+    </div>
   );
 }

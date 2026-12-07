@@ -5,12 +5,13 @@ import { ArrowRight } from "lucide-react";
 import "../homepage.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
 import { DEMO_HREF, SALES_EMAIL } from "@/lib/navigation";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About XSEE | AWS Cloud Security",
+  title: "About Xsee | AWS Attack-Path Assessment",
   description:
-    "XSEE is an early-stage cloud security company founded by Shimi Lieberman, focused on evidence-led attack-path validation for AWS.",
+    "Xsee is an early-stage cloud security company founded by Shimi Lieberman, building AWS attack-path assessment for lean security teams.",
   path: "/about",
 });
 
@@ -19,20 +20,20 @@ const mail = (subject: string) => `mailto:${SALES_EMAIL}?subject=${encodeURIComp
 const CONTACTS = [
   {
     title: "Enterprise evaluation",
-    copy: "Book a demo or discuss a focused pilot in your AWS environment.",
+    copy: "Book a walkthrough or discuss a focused pilot in your AWS environment.",
     href: DEMO_HREF,
-    action: "Book a demo",
+    action: "Book a walkthrough",
   },
   {
     title: "Investment conversations",
-    copy: "For investor inquiries, email the XSEE team directly.",
+    copy: "For investor inquiries, email the Xsee team directly.",
     href: mail("Investment conversation"),
     action: SALES_EMAIL,
   },
   {
     title: "Joining the team",
     copy: "We don't list open roles on this site. If you'd like to work with us, send a short note.",
-    href: mail("Joining the XSEE team"),
+    href: mail("Joining the Xsee team"),
     action: SALES_EMAIL,
   },
   {
@@ -47,22 +48,19 @@ export default function AboutPage() {
   return (
     <div className="hp-page min-h-screen">
       <HomeNav />
-      <main className="hp-page-main mx-auto w-full max-w-[100vw]">
+      <main className="hp-page-main xsee-about-page mx-auto w-full max-w-[100vw]">
         <section className="xsee-journey-section" aria-labelledby="about-title">
           <div className="hp-container">
             <div className="xsee-section-heading">
-              <p className="hp-eyebrow">About XSEE</p>
+              <p className="hp-eyebrow">About <span className="brand-name">Xsee</span></p>
               <h1 id="about-title" className="xsee-about-title">
-                Attack-path validation for AWS security teams.
+                AWS attack-path assessment for lean security teams.
               </h1>
               <p>
-                XSEE helps security teams validate whether AWS attack paths are reachable, prioritize what to review,
-                and re-check a path after their team applies a change, with evidence they can revisit as the
-                environment evolves.
+                Xsee shows which AWS attack paths connect, what evidence supports each one, and where the gaps are. Your team picks the next fix and applies it; Xsee reassesses the path afterward.
               </p>
               <p>
-                Founded by Shimi Lieberman, XSEE is developing an evidence-led approach to AWS attack-path validation,
-                helping security teams understand connected exposures and prioritize what to review.
+                Founded by Shimi Lieberman, Xsee is built for lean security teams that need clear priorities backed by visible evidence.
               </p>
             </div>
             <ul className="xsee-about-facts">
@@ -73,11 +71,12 @@ export default function AboutPage() {
           </div>
         </section>
 
+        <SignalBridge quiet />
         <section className="xsee-journey-section xsee-about-contact" aria-labelledby="about-contact-title">
           <div className="hp-container">
             <div className="xsee-section-heading">
               <p className="hp-eyebrow">Contact</p>
-              <h2 id="about-contact-title">Talk with the XSEE team.</h2>
+              <h2 id="about-contact-title">Talk with the Xsee team.</h2>
             </div>
             <ul className="xsee-contact-grid">
               {CONTACTS.map((c) => (

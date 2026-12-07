@@ -6,6 +6,8 @@ import "./globals.css";
 import "./xsee-elite.css";
 import "./legal-pages.css";
 import "./polish-v2-foundation.css";
+import "./site-signature.css";
+import "./site-light.css";
 import ChatWidget from "@/components/ChatWidget";
 import { ClarityInit } from "@/components/ClarityInit";
 import { PostHogProvider } from "@/components/PostHogProvider";
@@ -36,9 +38,9 @@ export const metadata: Metadata = {
   verification: {
     google: "pXNBoP04Acdko2NmE4Ks-ssGEPFuPCubz79TPxjMW8Q",
   },
-  title: "Xsee | Cloud Attack Validation Platform",
+  title: "Xsee | AWS Attack-Path Assessment",
   description:
-    "Xsee is a cloud attack validation platform. Assess attack paths with evidence and reassess them after changes.",
+    "Small team. Bigger security impact. Connect AWS exposures, inspect the evidence and gaps, and focus your next fix. Xsee reassesses the path after your team changes it.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "48x48" },
@@ -53,17 +55,17 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.webmanifest",
   openGraph: {
-    title: "Xsee | Cloud Attack Validation Platform",
+    title: "Xsee | AWS Attack-Path Assessment",
     description:
-      "Xsee is a cloud attack validation platform. Read-only assessment, with evidence labeled by what was checked.",
+      "AWS attack-path assessment. Read-only access, evidence labeled observed, simulated or untested, and reassessment after your team makes a change.",
     url: "https://www.xsee.io",
-    siteName: "XSEE",
+    siteName: "Xsee",
     images: [
       {
         url: "/og",
         width: 1200,
         height: 630,
-        alt: "XSEE — Trust Nothing. Prove Everything.",
+        alt: "Xsee — Trust Nothing. Prove Everything.",
       },
     ],
     locale: "en_US",
@@ -71,9 +73,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Xsee | Cloud Attack Validation Platform",
+    title: "Xsee | AWS Attack-Path Assessment",
     description:
-      "Xsee is a cloud attack validation platform. Explore attack paths, evidence, and proposed fixes.",
+      "Explore a sample AWS attack path: connected context, clear priorities, your team's change, then reassessment.",
     images: ["/og"],
   },
 };

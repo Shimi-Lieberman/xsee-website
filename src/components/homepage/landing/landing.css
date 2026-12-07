@@ -253,7 +253,7 @@
 }
 .lp-closing-title { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 650; }
 .lp-closing-lede { margin: 0 0 6px; max-width: 40ch; font-size: 17px; line-height: 1.55; color: var(--lp-ink2); }
-@media (min-width: 900px) { .lp-closing { padding: 112px 40px; } }
+@media (min-width: 900px) { .lp-closing { padding: 80px 40px; } }
 
 /* Compact footer on the homepage */
 .lp-root footer .ft-grid { padding-top: 40px !important; padding-bottom: 24px !important; gap: 28px !important; }
@@ -274,4 +274,87 @@
 @media (min-width: 900px) {
   .lp-faq { padding-top: 0; }
   .lp-value-list.lp-faq-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Value: warm editorial section with original Xsee line illustrations */
+.lp-vx {
+  padding: 72px 24px;
+  background: #fbf3ef;
+  color: #0b1220;
+  border-top: 1px solid #f0dcd6;
+  border-bottom: 1px solid #f0dcd6;
+}
+.lp-vx-inner { display: flex; flex-direction: column; gap: 40px; max-width: 1120px; margin: 0 auto; }
+.lp-vx-head { display: flex; flex-direction: column; gap: 14px; }
+.lp-vx-eyebrow {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b0005f;
+}
+.lp-vx-title {
+  margin: 0;
+  max-width: 20ch;
+  font-size: clamp(1.875rem, 5vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 650;
+  color: #0b1220;
+}
+.lp-vx-list { display: flex; flex-direction: column; gap: 40px; margin: 0; padding: 0; list-style: none; }
+.lp-vx-item { display: flex; flex-direction: column; gap: 20px; }
+.lp-vx-art { width: 100%; max-width: 440px; }
+.lp-vx-svg { display: block; width: 100%; height: auto; }
+.lp-vx-copy { display: flex; flex-direction: column; gap: 10px; max-width: 46ch; }
+.lp-vx-copy h3 { margin: 0; font-size: 22px; line-height: 1.25; font-weight: 650; color: #0b1220; }
+.lp-vx-copy p { margin: 0; font-size: 17px; line-height: 1.6; color: #3a4658; }
+.lp-vx-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #0b1220;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+.lp-vx-link:hover { transform: translateY(-1px); }
+.lp-vx-link:focus-visible { outline: 2px solid #d4006e; outline-offset: 3px; }
+@media (min-width: 900px) {
+  .lp-vx { padding: 112px 40px; }
+  .lp-vx-inner { gap: 64px; }
+  .lp-vx-list { gap: 72px; }
+  .lp-vx-item { flex-direction: row; align-items: center; gap: 72px; }
+  .lp-vx-item:nth-child(even) { flex-direction: row-reverse; }
+  .lp-vx-item:nth-child(2) { padding-left: 48px; }
+  .lp-vx-art { flex: 0 0 440px; }
+  .lp-vx-copy { flex: 1; }
+}
+
+/* Value illustrations: one-shot entrance, armed only when JS runs and motion is allowed */
+.lp-vx-svg { overflow: visible; }
+.lp-vx-art { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.lp-vx-art[data-motion="armed"] .vx-draw { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.lp-vx-art[data-motion="armed"] .vx-pop { opacity: 0; transform: scale(0.82); transform-box: fill-box; transform-origin: center; }
+.lp-vx-art.is-in .vx-draw { animation: vx-draw 0.9s cubic-bezier(0.4, 0, 0.2, 1) both; animation-delay: var(--d, 0s); }
+.lp-vx-art.is-in .vx-pop { animation: vx-pop 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) both; animation-delay: var(--d, 0s); }
+.lp-vx-art.is-in .vx-pulse { transform-box: fill-box; transform-origin: center; animation: vx-pulse 0.7s ease-out both; animation-delay: var(--d, 0s); }
+@keyframes vx-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes vx-pop { from { opacity: 0; transform: scale(0.82); } to { opacity: 1; transform: scale(1); } }
+@keyframes vx-pulse { 0% { transform: scale(1); } 50% { transform: scale(1.35); } 100% { transform: scale(1); } }
+@media (hover: hover) {
+  .lp-vx-item:hover .lp-vx-art { transform: translateY(-4px) rotate(-0.6deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp-vx-art, .lp-vx-art * { animation: none !important; transition: none !important; }
+  .lp-vx-art .vx-draw { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
+  .lp-vx-art .vx-pop { opacity: 1 !important; transform: none !important; }
+  .lp-vx-item:hover .lp-vx-art { transform: none !important; }
 }

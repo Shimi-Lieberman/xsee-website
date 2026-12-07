@@ -6,7 +6,6 @@ export default function FounderSection() {
       id="founder"
       className="xsee-founder-section"
       aria-labelledby="xsee-founder-heading"
-      data-nav-tone="dark"
     >
       <div className="xsee-founder-inner">
         <div className="xsee-founder-intro">
@@ -14,12 +13,12 @@ export default function FounderSection() {
             <p className="xsee-founder-eyebrow">A message from our founder</p>
             <h2 id="xsee-founder-heading">Cloud security should be proven, not assumed.</h2>
             <p className="xsee-founder-description">
-              Shimi Lieberman, Founder of XSEE, believes cloud security should be evidence-led:
+              Shimi Lieberman, Founder of Xsee, believes cloud security should be evidence-led:
               connect real exposures to clear action, then verify each fix.
             </p>
           </div>
           <div className="xsee-founder-identity">
-            <span>Founder of XSEE</span>
+            <span>Founder of <span className="brand-name">Xsee</span></span>
             <strong>Shimi Lieberman</strong>
           </div>
         </div>
@@ -33,7 +32,7 @@ export default function FounderSection() {
             poster="/videos/xsee-founder-poster.jpg"
             width={910}
             height={512}
-            aria-label="Shimi Lieberman, Founder of XSEE, shares the vision for evidence-led cloud security"
+            aria-label="Shimi Lieberman, Founder of Xsee, shares the vision for evidence-led cloud security"
           >
             <source src="/videos/xsee-founder-intro.mp4" type="video/mp4" />
             Your browser does not support HTML video. You can also download the video at{" "}
@@ -41,7 +40,7 @@ export default function FounderSection() {
           </video>
           <figcaption>
             <span>Shimi Lieberman</span>
-            <span>Founder of XSEE</span>
+            <span>Founder of <span className="brand-name">Xsee</span></span>
           </figcaption>
         </figure>
       </div>

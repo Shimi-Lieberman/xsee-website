@@ -1,54 +1,204 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
+import "./product.css";
 import HomeNav from "@/components/homepage/HomeNav";
 import AttackGraphCinematic from "@/components/homepage/AttackGraphCinematic";
+import ProductHero from "@/components/product/ProductHero";
+import "@/components/product/product-hero.css";
+import ConnectedPathDiagram from "@/components/product/ConnectedPathDiagram";
+import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
+import SignalBridge from "@/components/SignalBridge";
+import JourneyNav from "@/components/journey/JourneyNav";
+import PathCta from "@/components/journey/PathCta";
+import "@/components/journey/journey-polish.css";
+
+const PRODUCT_STOPS = [
+  { label: "Connect", target: "j-connect" },
+  { label: "Inspect", target: "j-inspect" },
+  { label: "Decide", target: "j-decide" },
+  { label: "Reassess", target: "j-reassess" },
+];
 
 export const metadata: Metadata = pageMetadata({
-  title: "XSEE Product | AWS Attack-Path Validation",
+  title: "Xsee Product | AWS Attack-Path Assessment",
   description:
-    "Explore XSEE product demonstrations for attack path analysis, evidence review, and verification. Demonstration data is illustrative and not a live customer environment.",
+    "From connected AWS exposures to an informed next step. Xsee shows the evidence behind each path, leaves remediation decisions to your team, and reassesses after changes.",
   path: "/product",
 });
+
+const FLOW = [
+  { n: "01", title: "Connect", text: "Grant read-only assessment access to your AWS environment." },
+  { n: "02", title: "Inspect", text: "Review connected exposures and the evidence behind each path." },
+  { n: "03", title: "Decide", text: "Your team chooses what to fix and applies the changes." },
+  { n: "04", title: "Reassess", text: "Check whether the path is closed after the change." },
+];
+
+const RECEIVE = [
+  { title: "Prioritized paths", text: "Connected exposures grouped as paths, so you can see what links together." },
+  { title: "Labeled evidence", text: "Each step shows whether it was observed, simulated or untested." },
+  { title: "Reassessment results", text: "A follow-up view after your team makes changes." },
+];
 
 export default function ProductPage() {
   return (
     <div className="hp-page xsee-product-page min-h-screen">
       <HomeNav />
+      <JourneyNav stops={PRODUCT_STOPS} showAfter="j-connect" hideAt="journey-close" />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
-        <section className="xsee-product-page-intro px-5 pb-10 pt-14 sm:px-6 lg:px-10">
-          <div className="mx-auto max-w-[1400px]">
-            <p className="hp-eyebrow">Product demonstrations</p>
-            <h1 className="text-balance">Inspect the path. Review the evidence.</h1>
-            <p>
-              The technical views below use illustrative scenarios and sample data. They do not show a live customer environment or represent actions taken in an AWS account.
-            </p>
-          </div>
-        </section>
-        <section className="hp-section" aria-labelledby="attack-graph-title">
-          <div className="hp-container">
-            <div className="xsee-product-section-heading">
-              <p className="hp-eyebrow">Illustrative AWS scenario</p>
-              <h2 id="attack-graph-title">A path, assembled from connected resources.</h2>
-              <p>Sample resource names and events are shown for explanation only. Validation and closure states in this view are not live results.</p>
+        <ProductHero />
+        <SignalBridge focus={0} aperture />
+
+        <section id="j-connect" className="xp-section xp-section--flow" aria-labelledby="xp-how">
+          <div className="xp-wrap">
+            <div className="xp-head xp-head--split">
+              <p className="hp-eyebrow">How it works</p>
+              <h2 id="xp-how">Four steps, one sample path.</h2>
             </div>
-            <AttackGraphCinematic />
+            <ol className="xp-flow">
+              {FLOW.map((s) => (
+                <li key={s.n}>
+                  <i>{s.n}</i>
+                  <b>{s.title}</b>
+                  <span>{s.text}</span>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
-        <section className="hp-section" aria-labelledby="evidence-states-title">
-          <div className="hp-container">
-            <div className="xsee-product-section-heading">
-              <p className="hp-eyebrow">Evidence states</p>
-              <h2 id="evidence-states-title">Each step on a path is labeled by what was checked.</h2>
-              <p>
-                <strong>Configuration observation</strong> — a setting read from AWS metadata, such as a security group rule.{" "}
-                <strong>Permission simulation</strong> — an IAM policy evaluation result for a principal and action; it shows what policy allows, not that an action was performed.{" "}
-                <strong>Untested</strong> — no validation result is implied. A recorded request ID or hash shows that evidence was collected and has not been altered; on its own it does not show an attack succeeds.
-              </p>
+
+        <section className="xp-band xp-band--navy" aria-labelledby="xp-connect">
+          <div className="xp-wrap xp-row">
+            <div className="xp-copy">
+              <p className="hp-eyebrow">1 · Connected AWS exposures</p>
+              <h2 id="xp-connect">See how separate exposures connect.</h2>
+              <p>Xsee reads your AWS environment and links individual exposures into one path, so your team reviews a path instead of a pile of alerts.</p>
+            </div>
+            <ConnectedPathDiagram />
+          </div>
+        </section>
+
+        <SignalBridge steps={["Connect", "Inspect"]} focus={1} aperture />
+        <section id="j-inspect" className="xp-section" aria-labelledby="xp-evidence">
+          <div className="xp-wrap">
+            <div className="xp-head xp-head--split">
+              <p className="hp-eyebrow">2 · Evidence with clear scope</p>
+              <h2 id="xp-evidence">See the gaps as clearly as the findings.</h2>
+            </div>
+            <p className="xp-lede-sm">Every step carries one of three labels. Choose one to see what it means in the sample scenario, and what it does not prove.</p>
+            <EvidenceExplorer />
+          </div>
+        </section>
+
+        <SignalBridge steps={["Inspect", "Decide"]} focus={1} aperture />
+        <section id="j-decide" className="xp-section xp-section--tint" aria-labelledby="xp-decide">
+          <div className="xp-wrap xp-row xp-row--top">
+            <div className="xp-copy">
+              <p className="hp-eyebrow">3 · Team-controlled decisions</p>
+              <h2 id="xp-decide">Focus effort without surprise changes.</h2>
+              <p>Xsee does not make changes in your AWS account. It gives your team the context to choose a priority and apply remediation through your own process.</p>
+            </div>
+            <div className="xp-lanes" role="group" aria-label="Who does what">
+              <div className="xp-lane">
+                <h3 style={{ textTransform: 'none' }}>Xsee</h3>
+                <ul>
+                  <li>Assesses with read-only access</li>
+                  <li>Connects exposures into paths</li>
+                  <li>Shows the evidence behind each step</li>
+                </ul>
+              </div>
+              <div className="xp-lane xp-lane--team">
+                <h3>Your team</h3>
+                <ul>
+                  <li>Chooses what to fix first</li>
+                  <li>Applies the change in AWS</li>
+                  <li>Owns every change, end to end</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>
+
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} aperture />
+        <section id="j-reassess" className="xp-band xp-band--navy" aria-labelledby="xp-reassess">
+          <div className="xp-wrap">
+            <div className="xp-head xp-head--split">
+              <p className="hp-eyebrow">4 · Post-change reassessment</p>
+              <h2 id="xp-reassess">Reassess the path after your team changes it.</h2>
+            </div>
+            <div className="xp-compare">
+              <div className="xp-compare-col">
+                <span className="xp-compare-k">Before the change</span>
+                <ol className="xp-chain">
+                  <li>Public-facing resource</li>
+                  <li>Permission link</li>
+                  <li>Sensitive data store</li>
+                </ol>
+                <p>Every step connects to the next, so the path is present.</p>
+              </div>
+              <div className="xp-compare-mid" aria-hidden="true">
+                <span>Your team applies a change</span>
+              </div>
+              <div className="xp-compare-col xp-compare-col--after">
+                <span className="xp-compare-k">Reassessment of the same path</span>
+                <ol className="xp-chain xp-chain--open">
+                  <li>Public-facing resource</li>
+                  <li className="xp-changed">
+                    Permission link
+                    <b>Changed</b>
+                  </li>
+                  <li className="xp-detached">Sensitive data store</li>
+                </ol>
+                <p>The link no longer connects to the data store, so this path is shown as broken.</p>
+              </div>
+            </div>
+            <ul className="xp-legend" aria-label="Legend">
+              <li><i className="xp-key xp-key--solid" aria-hidden="true" />Connection present</li>
+              <li><i className="xp-key xp-key--gap" aria-hidden="true" />Connection not present</li>
+              <li><i className="xp-key xp-key--changed" aria-hidden="true" />Step your team changed</li>
+            </ul>
+            <p className="xp-compare-note">Illustrative comparison, not a live result. In a real reassessment, Xsee reports what it finds in your environment.</p>
+          </div>
+        </section>
+
+        <section className="xp-section" aria-labelledby="xp-receive">
+          <div className="xp-wrap xp-row xp-row--top">
+            <div className="xp-copy">
+              <p className="hp-eyebrow">What teams receive</p>
+              <h2 id="xp-receive">Outputs a small team can act on.</h2>
+            </div>
+            <ul className="xp-receive">
+              {RECEIVE.map((r) => (
+                <li key={r.title}>
+                  <h3>{r.title}</h3>
+                  <p>{r.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section id="sample-scenario" className="xp-section xp-section--tint" aria-labelledby="xp-sample">
+          <div className="xp-wrap">
+            <div className="xp-head">
+              <p className="hp-eyebrow">Sample scenario</p>
+              <h2 id="xp-sample">A path, assembled from connected resources.</h2>
+              <p>Sample resource names and events for explanation only. Not a live customer environment.</p>
+            </div>
+            <div className="xp-sample" style={{ marginTop: 28 }}>
+              <AttackGraphCinematic />
+            </div>
+          </div>
+        </section>
+
+        <PathCta
+          id="journey-close"
+          headingId="xp-cta"
+          lede="Book a walkthrough to see how Xsee fits your AWS environment and the questions your team is asking."
+          exploreHref="#sample-scenario"
+          exploreLabel="Explore the sample path"
+        />
         <Footer />
       </main>
     </div>

@@ -31,7 +31,7 @@ const STEPS = [
     body: "Review the policy observation and permission simulation behind the route. Keep the gap visible: permission to perform an action is not proof that an attacker successfully performed it.",
     focus: "The evidence",
     takeaway:
-      "Configuration observed. Permission simulated. Runtime execution untested.",
+      "Configuration observed. Permission simulated. Runtime conditions untested.",
   },
   {
     label: "Review the fix",
@@ -43,14 +43,22 @@ const STEPS = [
       "A proposed change, with its tradeoffs visible. Your team remains in control.",
   },
   {
-    label: "Verify the outcome",
+    label: "Reassess the path",
     icon: ShieldCheck,
-    title: "A proposed fix is the start of verification.",
+    title: "Your team changes it. Xsee reassesses the path.",
     body: "After your team changes the policy, reassess the relevant path. Record what was checked, what changed, and anything still unresolved before treating the work as complete.",
-    focus: "The outcome",
+    focus: "The reassessment",
     takeaway: "This example is awaiting reassessment. Closure is not assumed.",
   },
 ];
+
+const PATH_NODES: [string, string, string, string?][] = [
+  ["CI", "ci-deploy", "IAM role", "/aws-icons/Res_AWS-Identity-Access-Management_Role_48.svg"],
+  ["↗", "PassRole", "Permission"],
+  ["λ", "CreateFunction", "Lambda action", "/aws-icons/Arch_AWS-Lambda_64.svg"],
+  ["◇", "production-role", "Target identity", "/aws-icons/Res_AWS-Identity-Access-Management_Role_48.svg"],
+];
+const LIT: number[][] = [[0, 1, 2, 3], [1, 2], [1], [0, 1, 2, 3]];
 
 export default function ProductStory() {
   const [active, setActive] = useState(0);
@@ -63,7 +71,7 @@ export default function ProductStory() {
     >
       <div className="pr-section-inner">
         <div className="pr-section-heading">
-          <p className="pr-kicker">One path. A clearer decision.</p>
+          <p className="pr-kicker">One sample path. Four steps.</p>
           <h2 id="pr-story-title">
             From connected permissions
             <br />
@@ -129,15 +137,20 @@ export default function ProductStory() {
               className="pr-path"
               aria-label="Deployment role through PassRole and Lambda creation to a production role"
             >
-              {[
-                ["CI", "ci-deploy", "IAM role"],
-                ["↗", "PassRole", "Permission"],
-                ["λ", "CreateFunction", "Lambda action"],
-                ["◇", "production-role", "Target identity"],
-              ].map(([symbol, name, type], i) => (
-                <div className="pr-path-item" key={name}>
-                  <div className={`pr-resource pr-resource-${i}`}>
-                    <span>{symbol}</span>
+              {PATH_NODES.map(([symbol, name, type, icon], i) => (
+                <div
+                  className={`pr-path-item${LIT[active].includes(i) ? "" : " is-dim"}`}
+                  key={name}
+                >
+                  <div
+                    className={`pr-resource pr-resource-${i}${icon ? " pr-resource-icon" : ""}`}
+                  >
+                    {icon ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={icon} alt="" width={44} height={44} />
+                    ) : (
+                      <span>{symbol}</span>
+                    )}
                   </div>
                   <strong>{name}</strong>
                   <small>{type}</small>
@@ -151,7 +164,7 @@ export default function ProductStory() {
                 </div>
               ))}
             </div>
-            <div className="pr-review-content">
+            <div className="pr-review-content" key={active}>
               {active < 2 ? (
                 <>
                   <div className="pr-review-row">
@@ -183,7 +196,7 @@ export default function ProductStory() {
                       <CircleHelp size={17} aria-hidden="true" />
                     </span>
                     <div>
-                      <strong>Successful runtime execution</strong>
+                      <strong>Runtime conditions</strong>
                       <small>Additional conditions require investigation</small>
                     </div>
                     <span className="pr-status pr-status-pending">

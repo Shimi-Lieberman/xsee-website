@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/pageMetadata";
-import Nav from "@/components/Nav";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
+import "../homepage.css";
+import "../product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Changelog — XSEE",
+  title: "Changelog — Xsee",
   description:
-    "What shipped in XSEE. Public shiplog of platform releases.",
+    "What shipped in Xsee. Public shiplog of platform releases.",
   path: "/changelog",
 });
 
@@ -20,7 +21,7 @@ const BADGE_STYLE = {
   fontFamily: "var(--font-mono)",
   letterSpacing: "0.02em",
   background: "rgba(234, 179, 8, 0.12)",
-  color: "#b45309",
+  color: "#92400e",
   border: "1px solid rgba(234, 179, 8, 0.3)",
 } as const;
 
@@ -47,7 +48,7 @@ const releases: Release[] = [
       },
       {
         title: "Closure records",
-        body: "After your team applies a fix, XSEE can re-check the same path and record the conditions tested and the time of the check. A record covers that path only.",
+        body: "After your team applies a fix, Xsee can re-check the same path and record the conditions tested and the time of the check. A record covers that path only.",
       },
     ],
   },
@@ -83,14 +84,13 @@ const releases: Release[] = [
 
 export default function ChangelogPage() {
   return (
-    <>
-      <ScrollProgressBar />
-      <Nav />
+    <div className="hp-page xsee-product-page min-h-screen">
+      <HomeNav />
       <main
         style={{
           background: "#f7f9fc",
           minHeight: "100vh",
-          paddingTop: 88,
+          paddingTop: 24,
           paddingBottom: 48,
         }}
       >
@@ -103,6 +103,9 @@ export default function ChangelogPage() {
             boxSizing: "border-box",
           }}
         >
+          <p style={{ fontFamily: "var(--font-mono, ui-monospace, monospace)", fontSize: 12, letterSpacing: "0.12em", textTransform: "uppercase", color: "#d6006f", margin: "0 0 14px" }}>
+            Shipped
+          </p>
           <h1
             style={{
               color: "#0b1220",
@@ -124,7 +127,7 @@ export default function ChangelogPage() {
               maxWidth: 560,
             }}
           >
-            What shipped. New capabilities and improvements to the XSEE platform.
+            What shipped. New capabilities and improvements to the Xsee platform.
           </p>
 
           {releases.map((release, releaseIndex) => (
@@ -192,6 +195,6 @@ export default function ChangelogPage() {
         </div>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

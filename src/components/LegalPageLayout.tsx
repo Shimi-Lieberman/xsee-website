@@ -3,8 +3,9 @@
 import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Mail } from "lucide-react";
-import Nav from "@/components/Nav";
-import ScrollProgressBar from "@/components/ScrollProgressBar";
+import "@/app/homepage.css";
+import "@/app/product/product.css";
+import HomeNav from "@/components/homepage/HomeNav";
 import Footer from "@/components/Footer";
 
 export type LegalTocItem = { id: string; num: string; label: string };
@@ -52,10 +53,9 @@ export default function LegalPageLayout({ tag, headline, subtitle, tocItems, cur
   const others = OTHER_PAGES.filter((p) => p.key !== current);
 
   return (
-    <>
-      <ScrollProgressBar />
-      <Nav />
-      <main className="legal-page-root" style={{ paddingTop: 64 }}>
+    <div className="hp-page xsee-product-page min-h-screen">
+      <HomeNav />
+      <main className="legal-page-root" style={{ paddingTop: 24 }}>
         <header className="legal-hero">
           <div className="legal-hero-glow" aria-hidden />
           <div className="legal-hero-inner">
@@ -111,6 +111,6 @@ export default function LegalPageLayout({ tag, headline, subtitle, tocItems, cur
 
         <Footer />
       </main>
-    </>
+    </div>
   );
 }

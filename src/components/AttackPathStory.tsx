@@ -18,7 +18,7 @@ const STEPS = [
   { title: "Bastion host discovered", nodeId: "ec2" },
   { title: "IAM privilege escalation", nodeId: "iam" },
   { title: "Crown jewel at risk", nodeId: "rds" },
-  { title: "XSEE remediation applied", nodeId: "remediation" },
+  { title: "Xsee remediation applied", nodeId: "remediation" },
 ];
 
 const NODES = [
@@ -77,7 +77,7 @@ export default function AttackPathStory() {
             Attack Path Intelligence
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-base text-slate-400 md:text-lg">
-            Watch how XSEE discovers and stops real cloud attack paths.
+            Watch how Xsee discovers and stops real cloud attack paths.
           </p>
         </div>
 
