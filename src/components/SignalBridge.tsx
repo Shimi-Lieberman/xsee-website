@@ -10,6 +10,8 @@ type Props = {
   focus?: number;
   /** Decorative hairline only: no labels, no motion. */
   quiet?: boolean;
+  /** Angular corner brackets drawn from the Xsee symbol (home and product only). */
+  aperture?: boolean;
 };
 
 const DEFAULT_STEPS = ["Connect", "Inspect", "Decide", "Reassess"];
@@ -18,7 +20,7 @@ const DEFAULT_STEPS = ["Connect", "Inspect", "Decide", "Reassess"];
  * Subtle magenta path that links two marketing sections. Text is always
  * readable; only the path draw and one node pulse play, once, on entering view.
  */
-export default function SignalBridge({ steps = DEFAULT_STEPS, focus = 0, quiet = false }: Props) {
+export default function SignalBridge({ steps = DEFAULT_STEPS, focus = 0, quiet = false, aperture = false }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const [seen, setSeen] = useState(false);
 
@@ -51,7 +53,17 @@ export default function SignalBridge({ steps = DEFAULT_STEPS, focus = 0, quiet =
   }
 
   return (
-    <div ref={ref} className={`sb${seen ? " is-in" : ""}`} role="group" aria-label={steps.join(", then ")}>
+    <div ref={ref} className={`sb${aperture ? " sb--ap" : ""}${seen ? " is-in" : ""}`} role="group" aria-label={steps.join(", then ")}>
+      {aperture && (
+        <>
+          <svg className="sb-ap sb-ap--l" viewBox="0 0 22 22" aria-hidden="true" focusable="false">
+            <path pathLength={1} d="M20 2 H8 L2 8 V20" />
+          </svg>
+          <svg className="sb-ap sb-ap--r" viewBox="0 0 22 22" aria-hidden="true" focusable="false">
+            <path pathLength={1} d="M20 2 H8 L2 8 V20" />
+          </svg>
+        </>
+      )}
       <ol className="sb-track">
         {steps.map((label, i) => (
           <Fragment key={label}>

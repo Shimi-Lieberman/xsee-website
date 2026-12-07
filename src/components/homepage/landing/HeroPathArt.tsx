@@ -69,13 +69,33 @@ export default function HeroPathArt() {
     el.dataset.motion = "play";
   }, []);
 
+  const [signal, setSignal] = useState<{ key: number; seg: "a" | "b" } | null>(null);
   const current = NODES.find((n) => n.id === active) ?? NODES[0];
+
+  const select = (id: NodeId) => {
+    if (id === active) return;
+    setActive(id);
+    if (id === "identity") setSignal((s) => ({ key: (s?.key ?? 0) + 1, seg: "a" }));
+    else if (id === "data") setSignal((s) => ({ key: (s?.key ?? 0) + 1, seg: "b" }));
+    else setSignal(null);
+  };
+
+  const onKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const dir = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
+    if (!dir) return;
+    e.preventDefault();
+    const buttons = Array.from(e.currentTarget.querySelectorAll<HTMLButtonElement>(".hp-node"));
+    const i = buttons.findIndex((b) => b === document.activeElement);
+    const next = buttons[(Math.max(i, 0) + dir + buttons.length) % buttons.length];
+    next.focus();
+    select(NODES[buttons.indexOf(next)].id);
+  };
 
   return (
     <div className="hp" ref={rootRef}>
       <p className="hp-label">Illustrative sample path</p>
 
-      <div className="hp-art">
+      <div className="hp-art" role="group" aria-label="Sample path stages. Use arrow keys to move between stages." onKeyDown={onKeyDown}>
         <svg
           className="hp-lines"
           viewBox="0 0 600 350"
@@ -97,6 +117,18 @@ export default function HeroPathArt() {
             pathLength={1}
             d="M300 95 C 380 95, 425 220, 495 220"
           />
+          {signal && (
+            <path
+              key={signal.key}
+              className="hp-signal"
+              pathLength={1}
+              d={
+                signal.seg === "a"
+                  ? "M105 231 C 175 231, 225 95, 300 95"
+                  : "M300 95 C 380 95, 425 220, 495 220"
+              }
+            />
+          )}
         </svg>
 
         <span
@@ -123,7 +155,7 @@ export default function HeroPathArt() {
               ["--i" as string]: index,
             }}
             aria-pressed={active === node.id}
-            onClick={() => setActive(node.id)}
+            onClick={() => select(node.id)}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={node.icon} alt={node.alt} width={64} height={64} />
@@ -139,7 +171,7 @@ export default function HeroPathArt() {
         <span className="hp-chip" data-status={current.status.label}>
           {current.status.label}
         </span>
-        <p>
+        <p key={current.id}>
           <strong>{current.label}.</strong> {current.text}
           <small>{current.status.note}. Sample data; no access is proven.</small>
         </p>

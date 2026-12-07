@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
 import "./product.css";
@@ -12,6 +10,16 @@ import ConnectedPathDiagram from "@/components/product/ConnectedPathDiagram";
 import EvidenceExplorer from "@/components/product/EvidenceExplorer";
 import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
+import JourneyNav from "@/components/journey/JourneyNav";
+import PathCta from "@/components/journey/PathCta";
+import "@/components/journey/journey-polish.css";
+
+const PRODUCT_STOPS = [
+  { label: "Connect", target: "j-connect" },
+  { label: "Inspect", target: "j-inspect" },
+  { label: "Decide", target: "j-decide" },
+  { label: "Reassess", target: "j-reassess" },
+];
 
 export const metadata: Metadata = pageMetadata({
   title: "Xsee Product | AWS Attack-Path Assessment",
@@ -37,11 +45,12 @@ export default function ProductPage() {
   return (
     <div className="hp-page xsee-product-page min-h-screen">
       <HomeNav />
+      <JourneyNav stops={PRODUCT_STOPS} showAfter="j-connect" hideAt="journey-close" />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <ProductHero />
-        <SignalBridge focus={0} />
+        <SignalBridge focus={0} aperture />
 
-        <section className="xp-section xp-section--flow" aria-labelledby="xp-how">
+        <section id="j-connect" className="xp-section xp-section--flow" aria-labelledby="xp-how">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">How it works</p>
@@ -70,8 +79,8 @@ export default function ProductPage() {
           </div>
         </section>
 
-        <SignalBridge steps={["Connect", "Inspect"]} focus={1} />
-        <section className="xp-section" aria-labelledby="xp-evidence">
+        <SignalBridge steps={["Connect", "Inspect"]} focus={1} aperture />
+        <section id="j-inspect" className="xp-section" aria-labelledby="xp-evidence">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">2 · Evidence with clear scope</p>
@@ -82,8 +91,8 @@ export default function ProductPage() {
           </div>
         </section>
 
-        <SignalBridge steps={["Inspect", "Decide"]} focus={1} />
-        <section className="xp-section xp-section--tint" aria-labelledby="xp-decide">
+        <SignalBridge steps={["Inspect", "Decide"]} focus={1} aperture />
+        <section id="j-decide" className="xp-section xp-section--tint" aria-labelledby="xp-decide">
           <div className="xp-wrap xp-row xp-row--top">
             <div className="xp-copy">
               <p className="hp-eyebrow">3 · Team-controlled decisions</p>
@@ -111,8 +120,8 @@ export default function ProductPage() {
           </div>
         </section>
 
-        <SignalBridge steps={["Decide", "Reassess"]} focus={1} />
-        <section className="xp-band xp-band--navy" aria-labelledby="xp-reassess">
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} aperture />
+        <section id="j-reassess" className="xp-band xp-band--navy" aria-labelledby="xp-reassess">
           <div className="xp-wrap">
             <div className="xp-head xp-head--split">
               <p className="hp-eyebrow">4 · Post-change reassessment</p>
@@ -183,20 +192,13 @@ export default function ProductPage() {
           </div>
         </section>
 
-        <section className="xp-section" aria-labelledby="xp-cta">
-          <div className="xp-wrap">
-            <div className="xp-close">
-              <h2 id="xp-cta">See it with your team.</h2>
-              <p>Book a walkthrough to see how Xsee fits your AWS environment and the questions your team is asking.</p>
-              <div className="xp-actions">
-                <Link href="/demo" className="xp-btn xp-btn--primary">
-                  Book a walkthrough <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-                <Link href="/security" className="xp-btn xp-btn--secondary">Review security</Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <PathCta
+          id="journey-close"
+          headingId="xp-cta"
+          lede="Book a walkthrough to see how Xsee fits your AWS environment and the questions your team is asking."
+          exploreHref="#sample-scenario"
+          exploreLabel="Explore the sample path"
+        />
         <Footer />
       </main>
     </div>

@@ -50,7 +50,27 @@ const NODES: PathNode[] = [
 
 export default function ProductHero() {
   const [active, setActive] = useState<NodeId>("workload");
+  const [signal, setSignal] = useState<{ key: number; seg: "a" | "b" } | null>(null);
   const current = NODES.find((n) => n.id === active) ?? NODES[0];
+
+  const select = (id: NodeId) => {
+    if (id === active) return;
+    setActive(id);
+    if (id === "identity") setSignal((s) => ({ key: (s?.key ?? 0) + 1, seg: "a" }));
+    else if (id === "data") setSignal((s) => ({ key: (s?.key ?? 0) + 1, seg: "b" }));
+    else setSignal(null);
+  };
+
+  const onKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const dir = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
+    if (!dir) return;
+    e.preventDefault();
+    const buttons = Array.from(e.currentTarget.querySelectorAll<HTMLButtonElement>(".ph-node"));
+    const i = buttons.findIndex((b) => b === document.activeElement);
+    const next = buttons[(Math.max(i, 0) + dir + buttons.length) % buttons.length];
+    next.focus();
+    select(NODES[buttons.indexOf(next)].id);
+  };
 
   return (
     <section className="ph" aria-labelledby="xp-title">
@@ -76,7 +96,7 @@ export default function ProductHero() {
         </div>
 
         <figure className="ph-scene" aria-label="Illustrative AWS path with three labeled stages">
-          <div className="ph-canvas">
+          <div className="ph-canvas" role="group" aria-label="Path stages. Use arrow keys to move between stages." onKeyDown={onKeyDown}>
             <svg className="ph-art" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
               <g className="ph-geo">
                 <circle cx="500" cy="190" r="170" />
@@ -94,6 +114,14 @@ export default function ProductHero() {
               </g>
               <path className="ph-track" d="M160 255 C 300 255, 360 120, 500 120 C 640 120, 700 255, 840 255" />
               <path className="ph-trace" pathLength={1} d="M160 255 C 300 255, 360 120, 500 120" />
+              {signal && (
+                <path
+                  key={signal.key}
+                  className="ph-signal"
+                  pathLength={1}
+                  d={signal.seg === "a" ? "M160 255 C 300 255, 360 120, 500 120" : "M500 120 C 640 120, 700 255, 840 255"}
+                />
+              )}
             </svg>
 
             <svg className="ph-art ph-art--m" viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -114,7 +142,7 @@ export default function ProductHero() {
                 data-active={active === node.id}
                 aria-pressed={active === node.id}
                 style={{ ["--i" as string]: i }}
-                onClick={() => setActive(node.id)}
+                onClick={() => select(node.id)}
               >
                 <span className="ph-tile">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -135,7 +163,7 @@ export default function ProductHero() {
 
           <div className="ph-detail" aria-live="polite">
             <span className="ph-chip" data-status={current.status}>{current.status}</span>
-            <p>
+            <p key={current.id}>
               <strong>{current.label}.</strong> {current.context}
             </p>
           </div>

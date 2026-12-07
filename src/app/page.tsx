@@ -12,6 +12,15 @@ import HomeFaq from "@/components/homepage/landing/HomeFaq";
 import ClosingInvite from "@/components/homepage/landing/ClosingInvite";
 import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
+import JourneyNav from "@/components/journey/JourneyNav";
+import "@/components/journey/journey-polish.css";
+
+const HOME_STOPS = [
+  { label: "Connect", target: "experience" },
+  { label: "Inspect", target: "product-story" },
+  { label: "Decide", target: "value" },
+  { label: "Reassess", target: "reassess" },
+];
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -64,11 +73,16 @@ export default function Home() {
         }}
       />
       <HomeNav />
+      <JourneyNav
+        stops={HOME_STOPS}
+        showAfter="experience"
+        hideAt="journey-close"
+      />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <PrismHero />
-        <SignalBridge focus={0} />
+        <SignalBridge focus={0} aperture />
         <ProductStory />
-        <SignalBridge steps={["Decide", "Reassess"]} focus={1} />
+        <SignalBridge steps={["Decide", "Reassess"]} focus={1} aperture />
         <ValueSection />
         <SignalBridge quiet />
         <FounderSection />

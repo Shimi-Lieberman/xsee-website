@@ -34,7 +34,7 @@ export default function ValueSection() {
 
         <ul className="lp-vx-list">
           {POINTS.map(({ title, body, Art }) => (
-            <li key={title} className="lp-vx-item">
+            <li key={title} className="lp-vx-item" id={title.startsWith("Reassess") ? "reassess" : undefined}>
               <ValueReveal>
                 <Art />
               </ValueReveal>
