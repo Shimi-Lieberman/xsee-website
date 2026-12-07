@@ -45,7 +45,7 @@ const RECEIVE = [
 
 export default function ProductPage() {
   return (
-    <div className="hp-page xsee-product-page sw-preview min-h-screen">
+    <div className="hp-page xsee-product-page sg-site sg-product sw-preview min-h-screen">
       <HomeNav />
       <JourneyNav stops={PRODUCT_STOPS} showAfter="j-connect" hideAt="journey-close" />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">

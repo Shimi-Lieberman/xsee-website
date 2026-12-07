@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
 import "./demo.css";
 import HomeNav from "@/components/homepage/HomeNav";
+import SignalMotif from "@/components/signal/SignalMotif";
 import Footer from "@/components/Footer";
 import DemoRequestForm, { type RequestType } from "@/components/DemoRequestForm";
 import { PILOT_STAGES } from "@/components/homepage/PilotSection";
@@ -24,7 +25,7 @@ export default async function DemoPage({
   const isPilot = requestType === "pilot";
 
   return (
-    <div className="hp-page xsee-demo-page min-h-screen">
+    <div className="hp-page sg-site sg-demo xsee-demo-page min-h-screen">
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xsee-request-section" aria-labelledby="request-title">
@@ -39,6 +40,7 @@ export default async function DemoPage({
                   ? "Tell us what your team wants to validate. We'll use it to start the scoping conversation."
                   : "Tell us about your team and the AWS questions you want answered. The Xsee team follows up by email."}
               </p>
+              <SignalMotif variant="demo" />
               {isPilot ? (
                 <ol className="xsee-request-stages">
                   {PILOT_STAGES.map((stage, index) => (

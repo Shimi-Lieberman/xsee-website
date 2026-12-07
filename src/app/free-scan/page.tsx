@@ -5,6 +5,7 @@ import { ShieldCheck } from "lucide-react";
 import "../homepage.css";
 import "../product/product.css";
 import HomeNav from "@/components/homepage/HomeNav";
+import SignalMotif from "@/components/signal/SignalMotif";
 import { Analytics } from "@/lib/analytics";
 import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
@@ -54,16 +55,18 @@ export default function FreeScanPage() {
   }
 
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-free-scan xsee-product-page min-h-screen">
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xp-hero" aria-labelledby="fs-title">
-          <div className="xp-wrap">
+          <div className="xp-wrap sg-assessment-hero">
+            <div>
             <p className="hp-eyebrow">Free AWS attack-path assessment</p>
             <h1 id="fs-title">Request your free AWS attack-path assessment.</h1>
             <p className="xp-lede">
               Tell us about your team. We agree scope and access with you first, then run the assessment and send a ranked report of connected paths and their evidence.
             </p>
+            </div><SignalMotif variant="assessment" />
           </div>
         </section>
 
@@ -138,33 +141,33 @@ export default function FreeScanPage() {
                     />
                   </div>
                   <div className="form-group">
-                    <label className="form-label">Name</label>
+                    <label className="form-label" htmlFor="assessment-name">Name</label>
                     <input
                       type="text"
                       className="form-input"
-                      placeholder="Alex Johnson"
+                      id="assessment-name" placeholder="Alex Johnson"
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                       required
                     />
                   </div>
                   <div className="form-group">
-                    <label className="form-label">Work email</label>
+                    <label className="form-label" htmlFor="assessment-email">Work email</label>
                     <input
                       type="email"
                       className="form-input"
-                      placeholder="alex@company.com"
+                      id="assessment-email" placeholder="alex@company.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       required
                     />
                   </div>
                   <div className="form-group">
-                    <label className="form-label">Company</label>
+                    <label className="form-label" htmlFor="assessment-company">Company</label>
                     <input
                       type="text"
                       className="form-input"
-                      placeholder="Your company"
+                      id="assessment-company" placeholder="Your company"
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                       required

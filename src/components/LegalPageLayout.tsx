@@ -53,7 +53,7 @@ export default function LegalPageLayout({ tag, headline, subtitle, tocItems, cur
   const others = OTHER_PAGES.filter((p) => p.key !== current);
 
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-refunds xsee-product-page min-h-screen">
       <HomeNav />
       <main className="legal-page-root" style={{ paddingTop: 24 }}>
         <header className="legal-hero">

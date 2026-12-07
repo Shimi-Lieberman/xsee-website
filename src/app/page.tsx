@@ -67,7 +67,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Home() {
   return (
-    <div className="hp-page lp-root sw-preview min-h-screen">
+    <div className="hp-page lp-root sg-site sw-preview min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

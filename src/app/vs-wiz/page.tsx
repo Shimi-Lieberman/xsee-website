@@ -36,7 +36,7 @@ const STEPS = [
 
 export default function AlongsidePage() {
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-vs-wiz xsee-product-page min-h-screen">
       <HomeNav />
       <main id="main" className="w-full" style={{ paddingTop: 0 }}>
         <section className="alongside-hero">

@@ -8,6 +8,7 @@ import "./legal-pages.css";
 import "./polish-v2-foundation.css";
 import "./site-signature.css";
 import "./site-light.css";
+import "@/components/signal/signal-site.css";
 import ChatWidget from "@/components/ChatWidget";
 import { ClarityInit } from "@/components/ClarityInit";
 import { PostHogProvider } from "@/components/PostHogProvider";

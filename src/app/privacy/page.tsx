@@ -26,7 +26,7 @@ const p = { fontSize: 15, lineHeight: 1.65, color: "#48526b", margin: "0 0 12px"
 
 export default function PrivacyPage() {
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-privacy xsee-product-page min-h-screen">
       <HomeNav />
       <main style={{ background: "#f7f9fc", minHeight: "100vh", paddingTop: 24, paddingBottom: 64 }}>
         <article style={wrap}>

@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
 import "../product/product.css";
 import HomeNav from "@/components/homepage/HomeNav";
+import SignalMotif from "@/components/signal/SignalMotif";
 import Footer from "@/components/Footer";
 import GlobalScripts from "@/components/GlobalScripts";
 
@@ -45,11 +46,12 @@ const CONTAINMENT_STEPS = [
 
 export default function UnderAttackPage() {
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-under-attack xsee-product-page min-h-screen">
       <GlobalScripts />
       <HomeNav />
       <main style={{ background: "#f7f9fc", minHeight: "100vh" }}>
         <div className="page-container-md">
+          <SignalMotif variant="incident" />
           <p className="text-xs font-bold uppercase tracking-widest font-mono mb-6" style={{ color: "#b4005f" }}>
             Incident support
           </p>

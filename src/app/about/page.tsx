@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import "../homepage.css";
 import HomeNav from "@/components/homepage/HomeNav";
+import SignalMotif from "@/components/signal/SignalMotif";
 import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
 import { DEMO_HREF, SALES_EMAIL } from "@/lib/navigation";
@@ -46,11 +47,11 @@ const CONTACTS = [
 
 export default function AboutPage() {
   return (
-    <div className="hp-page min-h-screen">
+    <div className="hp-page sg-site sg-about min-h-screen">
       <HomeNav />
       <main className="hp-page-main xsee-about-page mx-auto w-full max-w-[100vw]">
         <section className="xsee-journey-section" aria-labelledby="about-title">
-          <div className="hp-container">
+          <div className="hp-container sg-about-hero">
             <div className="xsee-section-heading">
               <p className="hp-eyebrow">About <span className="brand-name">Xsee</span></p>
               <h1 id="about-title" className="xsee-about-title">
@@ -63,6 +64,7 @@ export default function AboutPage() {
                 Founded by Shimi Lieberman, Xsee is built for lean security teams that need clear priorities backed by visible evidence.
               </p>
             </div>
+            <SignalMotif variant="about" />
             <ul className="xsee-about-facts">
               <li>Read-only AWS access for assessment</li>
               <li>No agents or code deployment in your environment</li>

@@ -7,7 +7,7 @@ import { Analytics } from "@/lib/analytics";
 
 export default function Footer() {
   return (
-    <footer
+    <footer className="sg-footer" data-nav-tone="light"
       style={{
         background: "#eef2f8",
         borderTop: "1px solid rgba(11,18,32,0.08)",

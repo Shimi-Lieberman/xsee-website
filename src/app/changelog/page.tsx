@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
 import "../product/product.css";
 import HomeNav from "@/components/homepage/HomeNav";
+import SignalMotif from "@/components/signal/SignalMotif";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = pageMetadata({
@@ -84,7 +85,7 @@ const releases: Release[] = [
 
 export default function ChangelogPage() {
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-changelog xsee-product-page min-h-screen">
       <HomeNav />
       <main
         style={{
@@ -103,6 +104,7 @@ export default function ChangelogPage() {
             boxSizing: "border-box",
           }}
         >
+          <SignalMotif variant="journal" />
           <p style={{ fontFamily: "var(--font-mono, ui-monospace, monospace)", fontSize: 12, letterSpacing: "0.12em", textTransform: "uppercase", color: "#d6006f", margin: "0 0 14px" }}>
             Shipped
           </p>
@@ -131,7 +133,7 @@ export default function ChangelogPage() {
           </p>
 
           {releases.map((release, releaseIndex) => (
-            <article
+            <article className="sg-release"
               key={release.version}
               style={{
                 borderBottom:

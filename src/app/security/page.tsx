@@ -5,6 +5,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 import "../homepage.css";
 import "../product/product.css";
 import HomeNav from "@/components/homepage/HomeNav";
+import SignalMotif from "@/components/signal/SignalMotif";
 import Footer from "@/components/Footer";
 import SignalBridge from "@/components/SignalBridge";
 import CopyEmailButton from "@/components/CopyEmailButton";
@@ -25,7 +26,7 @@ const PRINCIPLES = [
 
 export default function SecurityPage() {
   return (
-    <div className="hp-page xsee-product-page min-h-screen">
+    <div className="hp-page sg-site sg-security xsee-product-page min-h-screen">
       <HomeNav />
       <main className="hp-page-main mx-auto w-full max-w-[100vw]">
         <section className="xp-hero" aria-labelledby="sec-title">
@@ -48,6 +49,7 @@ export default function SecurityPage() {
               </div>
             </div>
             <aside className="sx-note" aria-label="Current scope">
+              <SignalMotif variant="security" />
               <h3>Current scope</h3>
               <p>
                 Xsee currently supports AWS. If your team needs a narrower access scope, contact us before onboarding and we will work through it with you.
