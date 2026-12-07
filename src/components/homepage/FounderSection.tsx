@@ -1,4 +1,5 @@
 import "./founder-section.css";
+import FounderPlayer from "./FounderPlayer";
 
 export default function FounderSection() {
   return (
@@ -24,20 +25,7 @@ export default function FounderSection() {
         </div>
 
         <figure className="xsee-founder-film">
-          <video
-            className="xsee-founder-video"
-            controls
-            playsInline
-            preload="none"
-            poster="/videos/xsee-founder-poster.jpg"
-            width={910}
-            height={512}
-            aria-label="Shimi Lieberman, Founder of Xsee, shares the vision for evidence-led cloud security"
-          >
-            <source src="/videos/xsee-founder-intro.mp4" type="video/mp4" />
-            Your browser does not support HTML video. You can also download the video at{" "}
-            <a href="/videos/xsee-founder-intro.mp4">this link</a>.
-          </video>
+          <FounderPlayer />
           <figcaption>
             <span>Shimi Lieberman</span>
             <span>Founder of <span className="brand-name">Xsee</span></span>

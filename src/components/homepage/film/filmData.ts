@@ -1,4 +1,4 @@
-export const FILM_SRC = "/videos/xsee-prism-demo.mp4";
+export const FILM_SRC = "/videos/xsee-product-tour-refined-v2.mp4";
 export const FILM_POSTER = "/videos/xsee-prism-poster.jpg";
 export const FILM_DURATION = 42.1;
 
@@ -113,22 +113,22 @@ export const FILM_CAPTIONS: FilmCaption[] = [
   },
   {
     start: 35.48,
-    end: 36.45,
+    end: 36.60,
     text: "and what to do next.",
   },
   {
-    start: 37.84,
-    end: 38.423,
+    start: 36.64,
+    end: 37.223,
     text: "Xsee.",
   },
   {
-    start: 38.778,
-    end: 39.45,
+    start: 37.578,
+    end: 38.25,
     text: "See the risk.",
   },
   {
-    start: 39.674,
-    end: 40.85,
+    start: 38.474,
+    end: 39.65,
     text: "Know your next move.",
   },
 ];
