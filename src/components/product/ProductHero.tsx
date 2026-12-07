@@ -131,6 +131,14 @@ export default function ProductHero() {
               </g>
               <path className="ph-track" d="M90 90 C 90 150, 310 150, 310 260 C 310 340, 90 340, 90 430" />
               <path className="ph-trace" pathLength={1} d="M90 90 C 90 150, 310 150, 310 260" />
+              {signal && (
+                <path
+                  key={signal.key}
+                  className="ph-signal"
+                  pathLength={1}
+                  d={signal.seg === "a" ? "M90 90 C 90 150, 310 150, 310 260" : "M310 260 C 310 340, 90 340, 90 430"}
+                />
+              )}
             </svg>
 
             {NODES.map((node, i) => (
