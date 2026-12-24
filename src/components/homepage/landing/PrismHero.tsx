@@ -51,7 +51,7 @@ export default function PrismHero() {
               aria-haspopup="dialog"
             >
               <Play size={15} fill="currentColor" aria-hidden="true" /> Watch
-              product tour <span>0:42</span>
+              product tour <span>0:38</span>
             </button>
           </div>
           <div className="pr-hero-assurance">
@@ -67,12 +67,12 @@ export default function PrismHero() {
             type="button"
             className="pr-tour-thumb"
             onClick={watch}
-            aria-label="Watch the 42-second Xsee product concept demo"
+            aria-label="Watch the 38-second Xsee product concept demo"
             aria-haspopup="dialog"
           >
             <span className="pr-tour-image">
               <Image
-                src="/videos/prism-attack-intelligence.jpg"
+                src="/videos/prism-attack-intelligence-v2.jpg"
                 alt=""
                 width={160}
                 height={100}
