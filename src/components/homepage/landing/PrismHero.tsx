@@ -72,7 +72,7 @@ export default function PrismHero() {
           >
             <span className="pr-tour-image">
               <Image
-                src="/videos/prism-attack-intelligence.jpg"
+                src="/videos/prism-attack-intelligence-v2.jpg"
                 alt=""
                 width={160}
                 height={100}
