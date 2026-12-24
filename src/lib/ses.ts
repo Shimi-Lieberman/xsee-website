@@ -28,7 +28,7 @@ export async function sendEmail(params: EmailParams): Promise<void> {
     process.env.RESEND_FROM_EMAIL || "notifications@xsee.io";
 
   const { error } = await getResendClient().emails.send({
-    from: `XSEE <${from}>`,
+    from: `Xsee <${from}>`,
     to: params.to,
     subject: params.subject,
     html: params.html,

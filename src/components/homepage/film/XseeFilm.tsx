@@ -64,10 +64,10 @@ export default function XseeFilm() {
             <span className="xf-watch-disc" aria-hidden="true">
               <Play />
             </span>
-            Watch the demo
+            Watch product tour
             <span className="xf-watch-time">{formatFilmTime(FILM_DURATION)}</span>
           </button>
-          <span className="xf-note">Prism concept demo · illustrative data</span>
+          <span className="xf-note">Concept demo · illustrative data</span>
         </div>
       </div>
 

@@ -395,6 +395,7 @@
 
 /* ---------- Footer (homepage only): the end credits ---------- */
 .hp-film-credits footer {
+  --ft-muted: #8d96ab;
   border-top: 1px solid var(--film-line) !important;
   background: var(--film-void) !important;
 }

@@ -74,12 +74,12 @@ export default function SeeWhatXSEEFinds() {
       <div className="mx-auto max-w-4xl">
         <SectionFadeIn>
           <h2 className="text-center text-4xl font-semibold tracking-tight text-white">
-            See What XSEE Would Discover in Your Cloud
+            See What Xsee Would Discover in Your Cloud
           </h2>
         </SectionFadeIn>
         <SectionFadeIn>
           <p className="mx-auto mt-4 max-w-2xl text-center text-slate-400">
-            Simulate how XSEE analyzes your infrastructure and identifies attack
+            Simulate how Xsee analyzes your infrastructure and identifies attack
             paths.
           </p>
         </SectionFadeIn>
@@ -242,14 +242,14 @@ export default function SeeWhatXSEEFinds() {
                 {/* Step 4 — CTA */}
                 <div className="mt-8 border-t border-slate-700/80 pt-8 text-center">
                   <p className="mb-4 text-lg text-slate-300">
-                    Run a real analysis with XSEE
+                    Run a real analysis with Xsee
                   </p>
                   <div className="flex flex-wrap justify-center gap-4">
                     <Link
                       href="#contact"
                       className="inline-flex h-12 min-w-[180px] items-center justify-center rounded-xl bg-[#FF1B8D] px-6 text-base font-semibold text-white shadow-[0_4px_14px_rgba(255, 27, 141,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D4006E] hover:shadow-[0_8px_24px_rgba(255, 27, 141,0.45)]"
                     >
-                      Request Demo
+                      Book a walkthrough
                     </Link>
                     <button
                       type="button"

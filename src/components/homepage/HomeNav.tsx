@@ -1,21 +1,19 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import BrandLogo from "@/components/BrandLogo";
 import { useEffect, useState } from "react";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { Analytics } from "@/lib/analytics";
 import { DEMO_HREF, LOGIN_URL, NAV_LINKS } from "@/lib/navigation";
 
-export default function HomeNav() {
-  const [scrolled, setScrolled] = useState(false);
+export default function HomeNav({ initialDark = false }: { initialDark?: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [darkTone, setDarkTone] = useState(true);
+  const [darkTone, setDarkTone] = useState(initialDark);
   const dark = darkTone && !menuOpen;
 
   useEffect(() => {
     const onScroll = () => {
-      setScrolled(window.scrollY > 20);
       const probe = 64;
       const dark = Array.from(
         document.querySelectorAll("[data-nav-tone='dark']"),
@@ -60,52 +58,14 @@ export default function HomeNav() {
         className="v2-polish fixed inset-x-0 z-50 transition-all duration-300"
         style={{
           top: 0,
-          backdropFilter:
-            scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
-          WebkitBackdropFilter:
-            scrolled || menuOpen ? "saturate(160%) blur(14px)" : "none",
-          // When the mobile panel is open the bar must be opaque so it reads as one surface with it.
-          background: menuOpen
-            ? "#FAFBFC"
-            : scrolled
-              ? dark
-                ? "rgba(5, 7, 12, 0.78)"
-                : "rgba(250, 251, 252, 0.9)"
-              : "transparent",
-          borderBottom:
-            scrolled && !menuOpen
-              ? dark
-                ? "1px solid rgba(255, 255, 255, 0.06)"
-                : "1px solid rgba(11, 18, 32, 0.08)"
-              : "1px solid transparent",
-          boxShadow:
-            !dark && (scrolled || menuOpen)
-              ? "0 4px 24px rgba(11, 18, 32, 0.06)"
-              : "none",
+          background: menuOpen || !dark ? "#FAFBFC" : "#070B14",
+          borderBottom: dark && !menuOpen ? "1px solid rgba(255, 255, 255, 0.08)" : "1px solid rgba(11, 18, 32, 0.1)",
+          boxShadow: dark && !menuOpen ? "none" : "0 1px 0 rgba(11, 18, 32, 0.03), 0 6px 16px -10px rgba(11, 18, 32, 0.18)",
         }}
         data-tone={dark ? "dark" : "light"}
       >
         <div className="mx-auto box-border flex h-[64px] max-w-[1400px] items-center justify-between gap-3 px-6 max-[420px]:px-4 lg:px-10">
-          <Link
-            href="/#top"
-            className="inline-flex shrink-0 items-center gap-2 rounded-md"
-            aria-label="XSEE home"
-          >
-            <Image
-              src="/logo-symbol-only.svg"
-              width={30}
-              height={30}
-              alt=""
-              priority
-              className="h-[30px] w-[30px] shrink-0"
-            />
-            <span
-              className="text-[23px] font-semibold leading-none tracking-[-0.045em]"
-              style={{ color: dark ? "#f7f3fb" : "#2d2539" }}
-            >
-              Xsee
-            </span>
-          </Link>
+          <BrandLogo href="/#top" tone={dark ? "dark" : "light"} height={28} />
 
           <nav
             className="hidden items-center gap-4 md:flex lg:gap-9"
@@ -131,10 +91,10 @@ export default function HomeNav() {
             </Link>
             <Link
               href={DEMO_HREF}
-              className="btn-pink inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4 text-[13px] font-medium text-[var(--v2-ink)] max-[420px]:px-3 max-[420px]:text-[12px]"
+              className="btn-pink inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4 text-[13px] font-medium text-white max-[420px]:px-3 max-[420px]:text-[12px]"
               onClick={() => Analytics.ctaClicked("nav", "request_demo")}
             >
-              <span>Request a demo</span>
+              <span>Book a walkthrough</span>
               <ArrowRight
                 className="h-3.5 w-3.5 shrink-0 max-[360px]:hidden"
                 aria-hidden
@@ -164,6 +124,7 @@ export default function HomeNav() {
           style={{
             maxHeight: menuOpen ? 400 : 0,
             opacity: menuOpen ? 1 : 0,
+            visibility: menuOpen ? "visible" : "hidden",
             borderTopWidth: menuOpen ? 1 : 0,
             // Fully opaque: a translucent panel let hero content show through the links.
             background: "#FFFFFF",

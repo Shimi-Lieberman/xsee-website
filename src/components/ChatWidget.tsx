@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import { MessageCircle, X, Send } from "lucide-react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 import {
   XSEE_ASSISTANT_OPENING as OPENING_MESSAGE,
@@ -34,6 +35,31 @@ export default function ChatWidget() {
   const [isLoading, setIsLoading] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
+  const pathname = usePathname();
+  const onRequestPage = pathname === "/demo";
+  const [formInView, setFormInView] = useState(false);
+
+  // The launcher yields to the request form, and on small screens to the About access pills,
+  // so it never sits over their content. It returns once they scroll out of view.
+  useEffect(() => {
+    let selector: string | null = null;
+    if (pathname === "/demo") selector = ".xsee-form-card";
+    else if (pathname === "/about" && window.matchMedia("(max-width: 767px)").matches) {
+      selector = ".xsee-about-facts";
+    }
+    if (!selector) {
+      setFormInView(false);
+      return;
+    }
+    const target = document.querySelector(selector);
+    if (!target) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setFormInView(entry.isIntersecting),
+      { threshold: 0 },
+    );
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [pathname]);
 
   useEffect(() => {
     if (open && messages.length === 0) {
@@ -120,8 +146,9 @@ export default function ChatWidget() {
         type="button"
         aria-label="Open chat"
         onClick={() => setOpen(true)}
-        className="chat-fab"
+        className={`chat-fab${onRequestPage ? " chat-fab--request" : ""}${formInView ? " chat-fab--yield" : ""}`}
         style={{ display: open ? "none" : "flex" }}
+        tabIndex={formInView ? -1 : undefined}
       >
         <MessageCircle size={24} strokeWidth={2} />
       </button>

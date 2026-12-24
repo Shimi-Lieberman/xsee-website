@@ -6,7 +6,7 @@ export const SALES_EMAIL = "sales@xsee.io";
 
 export const NAV_LINKS = [
   { href: "/product", label: "Product" },
-  { href: "/#value", label: "Why XSEE" },
+  { href: "/#value", label: "Why Xsee" },
   { href: "/#experience", label: "Demo" },
   { href: "/security", label: "Security" },
   { href: "/about", label: "About" },

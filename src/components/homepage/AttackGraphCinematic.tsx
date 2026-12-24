@@ -458,9 +458,9 @@ export default function AttackGraphCinematic() {
           </g>
         </svg>
 
-        <div className="v2-mono absolute bottom-4 left-5 flex items-center gap-3 text-[10.5px] tracking-wider text-[var(--v2-ink3)]">
+        <div className="v2-mono absolute bottom-4 left-5 flex items-center gap-3 text-xs tracking-wider text-[#566174]">
           <span>ILLUSTRATIVE PATH · 4 HOPS</span>
-          <span className="text-[var(--v2-ink4)]">·</span>
+          <span className="text-[#566073]" aria-hidden="true">·</span>
           <span>SAMPLE AWS EVENTS</span>
         </div>
       </div>

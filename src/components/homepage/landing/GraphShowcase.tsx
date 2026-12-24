@@ -36,7 +36,6 @@ export default function GraphShowcase() {
       ref={sectionRef}
       className={`lp-showcase${running ? "" : " is-paused"}`}
       aria-labelledby="lp-showcase-title"
-      data-nav-tone="dark"
     >
       <div className="lp-showcase-copy">
         <h2 id="lp-showcase-title" className="lp-showcase-title">

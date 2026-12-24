@@ -1,0 +1,97 @@
+.sb {
+  display: flex;
+  justify-content: center;
+  padding: 20px 20px;
+  background: transparent;
+}
+.sb-track {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: min(100%, 560px);
+}
+.sb-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.sb-node {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #b8005f;
+}
+.sb-step.is-focus .sb-node {
+  background: #b8005f;
+}
+.sb-label {
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  color: #444b5c;
+}
+.sb-step.is-focus .sb-label {
+  color: #8a0047;
+}
+.sb-link {
+  flex: 1 1 0;
+  min-width: 24px;
+  height: 12px;
+  margin-bottom: 22px;
+}
+.sb-link svg {
+  display: block;
+  width: 100%;
+  height: 12px;
+  overflow: visible;
+}
+.sb-link path {
+  fill: none;
+  stroke: #b8005f;
+  stroke-opacity: 0.55;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.9s ease-out;
+}
+.sb.is-in .sb-link path {
+  stroke-dashoffset: 0;
+}
+.sb.is-in .sb-step.is-focus .sb-node::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(184, 0, 95, 0.45);
+  animation: sb-pulse 1.1s ease-out 0.5s 1 both;
+}
+@keyframes sb-pulse {
+  from { transform: scale(0.5); opacity: 0.9; }
+  to { transform: scale(1.5); opacity: 0; }
+}
+
+.sb--quiet { padding: 14px 20px; }
+.sb-rule {
+  display: block;
+  width: min(100%, 560px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(184, 0, 95, 0.35), transparent);
+}
+
+@media (max-width: 480px) {
+  .sb-label { font-size: 12px; letter-spacing: 0.02em; }
+  .sb-link { min-width: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sb-link path { stroke-dashoffset: 0; transition: none; }
+  .sb.is-in .sb-step.is-focus .sb-node::after { animation: none; display: none; }
+}

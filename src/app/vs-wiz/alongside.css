@@ -1,0 +1,20 @@
+.alongside-hero{background:#070b14;color:#fff;padding:112px 0 40px}
+.alongside-hero-inner{max-width:1200px}.alongside-hero-inner>*{max-width:760px;margin-left:0;margin-right:auto}
+.alongside-label{font-family:var(--font-mono,ui-monospace,monospace);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ff4fa8;margin:0 0 16px}
+.alongside-title{font-size:clamp(2.25rem,6vw,4.25rem);line-height:1.02;letter-spacing:-.03em;font-weight:700;margin:0 0 20px}
+.alongside-lede{font-size:1.125rem;line-height:1.6;color:#aab3c5;max-width:60ch;margin:0}
+.alongside-flow{background:#070b14;color:#fff;padding:0 0 72px}
+.alongside-steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:1fr}
+.alongside-step{border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:22px;background:rgba(255,255,255,.03)}
+.alongside-step.is-xsee{border-color:#ff1f8e;background:rgba(255,31,142,.08)}
+.alongside-step-tag{font-family:var(--font-mono,ui-monospace,monospace);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#aab3c5}
+.alongside-step.is-xsee .alongside-step-tag{color:#ff4fa8}
+.alongside-step h3{font-size:1.25rem;line-height:1.2;margin:10px 0 8px;font-weight:650}
+.alongside-step p{margin:0;color:#aab3c5;line-height:1.55;font-size:.975rem}
+.alongside-note{margin:20px 0 0;font-size:.875rem;color:#8a93a6;max-width:60ch}
+.alongside-cta{background:#f6f7f9;color:#0b1220;padding:56px 0}
+.alongside-cta-inner{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.alongside-cta h2{font-size:clamp(1.75rem,4vw,2.5rem);letter-spacing:-.02em;line-height:1.1;margin:0;font-weight:700}
+.alongside-cta-actions{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.alongside-link{font-weight:600;color:#b4005f;text-decoration:underline;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:880px){.alongside-hero-inner>*{padding-left:24px}.alongside-steps{grid-template-columns:repeat(3,1fr)}.alongside-hero{padding-top:144px}.alongside-cta-inner{flex-direction:row;justify-content:space-between;align-items:center}}

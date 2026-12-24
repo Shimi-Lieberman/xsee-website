@@ -1,6 +1,6 @@
-export const FILM_SRC = "/videos/xsee-prism-demo.mp4";
-export const FILM_POSTER = "/videos/xsee-prism-poster.jpg";
-export const FILM_DURATION = 42.1;
+export const FILM_SRC = "/videos/xsee-product-tour-v3.mp4";
+export const FILM_POSTER = "/videos/xsee-product-tour-v3-poster.jpg";
+export const FILM_DURATION = 38.4;
 
 export type FilmAct = {
   id: string;
@@ -15,120 +15,116 @@ export const FILM_ACTS: FilmAct[] = [
   {
     id: "context",
     start: 0,
-    end: 7.3,
+    end: 7.68,
     step: "Context",
-    title: "Connected cloud context",
+    title: "Start with what matters most",
     summary:
-      "Explore resources, identities and attack paths in the Prism concept interface.",
+      "See the attack path that matters most in the illustrative product view.",
   },
   {
     id: "paths",
-    start: 7.3,
-    end: 12.5,
+    start: 7.68,
+    end: 13.44,
     step: "Paths",
     title: "Trace the attack path",
     summary:
-      "Follow the animated route through connected AWS resources. Illustrative data.",
+      "Follow one line from the internet to a sample bucket. Illustrative data.",
   },
   {
     id: "evidence",
-    start: 12.5,
-    end: 18.05,
+    start: 13.44,
+    end: 19.2,
     step: "Evidence",
     title: "Follow the evidence",
     summary:
-      "Inspect the evidence and conditions supporting the proposed attack path.",
+      "See the evidence behind a step, and what one fix would close. Illustrative data.",
   },
   {
     id: "decide",
-    start: 18.05,
-    end: 29.15,
+    start: 19.2,
+    end: 24,
     step: "Decide",
     title: "Review the proposed fix",
     summary:
-      "Review the proposed action and compare containment options before deciding.",
+      "Review the proposed fix, what it could break and the options before deciding.",
   },
   {
     id: "track",
-    start: 29.15,
-    end: 36.6,
+    start: 24,
+    end: 30.72,
     step: "Track",
     title: "Track the action record",
     summary:
-      "Follow the decision and verification status in the illustrative activity record.",
+      "Follow the decision and the second check in the illustrative record.",
   },
   {
     id: "xsee",
-    start: 36.6,
-    end: 42.1,
+    start: 30.72,
+    end: 38.4,
     step: "Xsee",
     title: "Know your next move",
-    summary: "See the risk. Know your next move.",
+    summary:
+      "See the risk. Know your next move.",
   },
 ];
 
 export type FilmCaption = { start: number; end: number; text: string };
 
-/** Narration alignment, including the 2.4-second branded intro offset. */
+/** Narration alignment, in seconds from the start of the film. */
 export const FILM_CAPTIONS: FilmCaption[] = [
   {
-    start: 3.299,
-    end: 4.01,
+    start: 0.8,
+    end: 2.05,
     text: "Meet Xsee.",
   },
   {
-    start: 4.401,
-    end: 6.75,
-    text: "Explore cloud resources, identities,",
+    start: 4.08,
+    end: 6.83,
+    text: "Start with the attack path that matters most.",
   },
   {
-    start: 6.961,
-    end: 9.179,
-    text: "and attack paths in one connected view.",
+    start: 8.15,
+    end: 11.16,
+    text: "Follow one line, from the internet to your data.",
   },
   {
-    start: 12.199,
-    end: 13.15,
-    text: "Follow the evidence.",
+    start: 13.05,
+    end: 15.03,
+    text: "Every step shows its evidence.",
   },
   {
-    start: 19.58,
-    end: 20.959,
-    text: "Review the proposed fix.",
+    start: 15.18,
+    end: 17.32,
+    text: "And see what one fix would close.",
   },
   {
-    start: 30.036,
-    end: 31.38,
-    text: "Track the journey from decision",
+    start: 19.45,
+    end: 22.75,
+    text: "Review the fix, and what it could break, before you decide.",
   },
   {
-    start: 31.657,
-    end: 32.55,
-    text: "to verification.",
+    start: 24.2,
+    end: 26.88,
+    text: "Once you approve, the path is checked again,",
   },
   {
-    start: 34.08,
-    end: 35.406,
-    text: "Clarity on what matters—",
+    start: 27.05,
+    end: 28.94,
+    text: "and the result goes on record.",
   },
   {
-    start: 35.48,
-    end: 36.45,
-    text: "and what to do next.",
-  },
-  {
-    start: 37.84,
-    end: 38.423,
+    start: 31.17,
+    end: 32.1,
     text: "Xsee.",
   },
   {
-    start: 38.778,
-    end: 39.45,
+    start: 32.16,
+    end: 33.2,
     text: "See the risk.",
   },
   {
-    start: 39.674,
-    end: 40.85,
+    start: 33.22,
+    end: 34.22,
     text: "Know your next move.",
   },
 ];

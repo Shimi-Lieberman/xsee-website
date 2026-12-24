@@ -1,0 +1,3 @@
+import SignalWorld from "./SignalWorld";
+import { ArrowRight } from "lucide-react";
+export default function SignalProductHero(){return <section className="sw-product-hero"><div className="sw-product-intro"><p className="sw-eyebrow">AWS ATTACK-PATH ASSESSMENT</p><h1>Your cloud.<br/><span>In context.</span></h1><p>Connect the exposures. Follow the evidence. Make your next move with the whole picture.</p><a href="#j-inspect" className="pr-button pr-button-primary">Explore the evidence <ArrowRight size={16}/></a><small>Read-only assessment. Your team controls changes.</small></div><SignalWorld/></section>}

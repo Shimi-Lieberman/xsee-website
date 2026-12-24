@@ -49,7 +49,7 @@ export default function SecurityBrain() {
       <div className="container-content mx-auto">
         <SectionFadeIn>
           <h2 className="text-center text-section-title tracking-tight text-slate-900">
-            XSEE Security Brain
+            Xsee Security Brain
           </h2>
         </SectionFadeIn>
         <SectionFadeIn>

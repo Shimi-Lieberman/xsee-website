@@ -156,7 +156,7 @@ export function NumbersMoment() {
       >
         The 3,997 others are noise.
         <br />
-        XSEE finds the three
+        Xsee finds the three
         <br />
         that will end your quarter.
       </div>

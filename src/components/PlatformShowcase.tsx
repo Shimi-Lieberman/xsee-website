@@ -174,12 +174,12 @@ export default function PlatformShowcase() {
       <div className="container-content mx-auto">
         <SectionFadeIn>
           <h2 className="text-center text-section-title tracking-tight text-slate-900">
-            Inside the XSEE Platform
+            Inside the Xsee Platform
           </h2>
         </SectionFadeIn>
         <SectionFadeIn>
           <p className="mx-auto mt-4 max-w-2xl text-center text-body-lg text-slate-600">
-            See how XSEE maps your cloud and stops breaches before they happen.
+            See how Xsee maps your cloud and stops breaches before they happen.
           </p>
         </SectionFadeIn>
 

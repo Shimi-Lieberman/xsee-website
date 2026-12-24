@@ -108,7 +108,7 @@ export default function HowBreachesHappen() {
 
         <SectionFadeIn>
           <p className="mx-auto mt-12 max-w-2xl text-center text-body-lg font-medium text-slate-600">
-            XSEE detects the entire attack path before attackers exploit it.
+            Xsee detects the entire attack path before attackers exploit it.
           </p>
         </SectionFadeIn>
       </div>

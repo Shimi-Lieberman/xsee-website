@@ -418,3 +418,12 @@
   .xf-player { justify-content: center; padding-top: 72px; }
   .xf-time { display: none; }
 }
+
+/* Captions have their own high-contrast rail, never covering product evidence. */
+.xf-frame { aspect-ratio: auto; max-height: none; overflow: hidden; border-radius: 12px; background: #25182f; }
+.xf-frame .xf-video { height: auto; aspect-ratio: 16 / 9; max-height: calc(100dvh - 280px); }
+.xf-frame .xf-caption { position: static; box-sizing: border-box; min-height: 50px; margin: 0; padding: 12px 18px; color: #fff; background: #25182f; font-size: clamp(13px, 1.5vw, 17px); line-height: 1.5; text-align: center; }
+.xf-frame .xf-caption span { padding: 0; color: #fff; background: transparent; border-radius: 0; font-size: inherit; line-height: inherit; }
+.xf-frame:fullscreen { display: flex; flex-direction: column; height: 100dvh; border-radius: 0; }
+.xf-frame:fullscreen .xf-video { flex: 1; min-height: 0; height: calc(100dvh - 56px); max-height: none; aspect-ratio: auto; object-fit: contain; }
+.xf-frame:fullscreen .xf-caption { flex: none; min-height: 56px; font-size: clamp(16px, 2vw, 24px); }

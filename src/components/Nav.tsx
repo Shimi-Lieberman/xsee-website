@@ -64,7 +64,7 @@ export default function Nav() {
                 className="nav-cta-demo inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white no-underline transition-opacity hover:opacity-90"
                 onClick={() => Analytics.ctaClicked("nav", "book_demo")}
               >
-                Book a demo
+                Book a walkthrough
               </Link>
             </div>
             <button
@@ -91,7 +91,7 @@ export default function Nav() {
           ))}
           <div className="nav-mobile-panel-actions">
             <Link href={DEMO_URL} onClick={closeMenu} className="nav-mobile-panel-cta">
-              Book a demo →
+              Book a walkthrough →
             </Link>
             <Link href={LOGIN_URL} onClick={closeMenu} className="nav-mobile-panel-link">
               Sign in

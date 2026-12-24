@@ -152,3 +152,16 @@
     font-size: 9px;
   }
 }
+
+/* Keep the brand visible whenever the founder video is idle. */
+.xsee-founder-player { position: relative; isolation: isolate; aspect-ratio: 16 / 9; }
+.xsee-founder-player .xsee-founder-video { aspect-ratio: 16 / 9; }
+.xsee-founder-cover { position: absolute; inset: 0; display: grid; place-items: center; background: #f8edf4; }
+.xsee-founder-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.xsee-founder-play { position: absolute; bottom: 9%; display: inline-flex; align-items: center; gap: 10px; max-width: 90%; border: 1px solid rgba(49,26,46,.13); border-radius: 999px; padding: 13px 22px; background: #25182f; color: #fff; font: 600 13px/1.3 var(--font-sans), sans-serif; cursor: pointer; box-shadow: 0 5px 18px rgba(49,26,46,.12); transition: background .2s, box-shadow .2s; }
+.xsee-founder-play:hover { background: #a50058; box-shadow: 0 7px 22px rgba(165,0,88,.18); }
+.xsee-founder-play:focus-visible { outline: 3px solid #b90064; outline-offset: 4px; }
+.xsee-founder-play:disabled { cursor: wait; opacity: .8; }
+.xsee-founder-error { position: absolute; bottom: 1%; margin: 0; color: #6b174b; font-size: 12px; }
+@media (max-width: 600px) { .xsee-founder-play { padding: 10px 15px; font-size: 11px; bottom: 7%; } }
+@media (prefers-reduced-motion: reduce) { .xsee-founder-play { transition: none; } }
